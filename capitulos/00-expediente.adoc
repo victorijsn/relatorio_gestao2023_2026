@@ -1,0 +1,37 @@
+[.detalhe]#GOVERNADOR# +
+*Ricardo de Rezende Ferraço*
+
+[.detalhe]#SECRETÁRIA DE TRABALHO, ASSISTÊNCIA E DESENVOLVIMENTO SOCIAL# +
+*Fernanda Mota Gonçallo*
+
+[.detalhe]#SUBSECRETÁRIA DE ASSISTÊNCIA E DESENVOLVIMENTO SOCIAL# +
+*Mariana Marangoni de Almeida*
+
+[.detalhe]#SUBSECRETÁRIO DE TRABALHO, EMPREGO E GERAÇÃO DE RENDA# +
+*André Pessoa dos Santos*
+
+[.detalhe]#SUBSECRETÁRIO DE ARTICULAÇÃO E POLÍTICAS INTERSETORIAIS# +
+*José Tadeu Marino*
+
+[.detalhe]#SUBSECRETÁRIO PARA ASSUNTOS ADMINISTRATIVOS# +
+*Gedson Queiroz Merizio*
+
+[.detalhe]#SUBSECRETÁRIO DE GESTÃO DE PROGRAMAS E PROJETOS# +
+*Gersílio Ribeiro Nascimento*
+
+'''
+
+// Substitua os nomes abaixo pela equipe técnica responsável pela elaboração e consolidação do relatório.
+[.detalhe]#EDIÇÃO E REVISÃO# +
+Victor Nunes Toscano +
+Mércia Andreza de Souza Mattos Conceição +
+João Matheus da Silva Souza
+
+'''
+
+_É permitida a reprodução do conteúdo deste material, desde que citada a fonte._
+
+*Como citar este material:* +
+ESPÍRITO SANTO. Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social. _Relatório de Gestão (2023–2026)_. 1. ed. Vitória: SETADES-ES, 2026. Disponível em: <inserir link>. Acesso em: dd/mm/aaaa.
+
+<<<

@@ -1,0 +1,130 @@
+[preface.notoc]
+== Lista de Siglas e Abreviaturas
+
+[.introducao]#SIGLAS E ABREVIATURAS UTILIZADAS NO RELATÓRIO DE GESTÃO (2023–2026)#
+
+[cols="1,4", options="header"]
+|===
+| Sigla | Significado
+
+| *ADERES* | Agência de Desenvolvimento das Micro e Pequenas Empresas e do Empreendedorismo do Estado do Espírito Santo
+| *AVK* | Associação Vianense de Karatê
+| *BANESTES* | Banco do Estado do Espírito Santo
+| *BPC* | Benefício de Prestação Continuada
+| *BPIC* | Boas Práticas pela Primeira Infância
+| *CA/ES* | Conselho de Administração do Fundo Estadual de Combate e Erradicação da Pobreza do Espírito Santo
+| *CADSUAS* | Sistema de Cadastro do Sistema Único de Assistência Social
+| *CAISAN* | Câmara Intersetorial de Segurança Alimentar e Nutricional
+| *CAPAZ* | Programa de Qualificação Social e Profissional (CAPAZ Indústria de Base)
+| *CapacitaSUAS* | Programa Nacional de Capacitação do Sistema Único de Assistência Social
+| *CDA / CDA-ES* | Programa Compra Direta de Alimentos (Espírito Santo)
+| *CDS* | Compra com Doação Simultânea (modalidade do PAA)
+| *CEAS/ES* | Conselho Estadual de Assistência Social do Espírito Santo
+| *CETER/ES* | Conselho Estadual do Trabalho, Emprego e Renda do Espírito Santo
+| *CFEAS* | Coordenação do Fundo Estadual de Assistência Social
+| *CIB/ES* | Comissão Intergestores Bipartite do Espírito Santo
+| *CNPJ* | Cadastro Nacional da Pessoa Jurídica
+| *COGEMASES* | Colegiado de Gestores Municipais de Assistência Social do Espírito Santo
+| *COMSEA* | Conselho Municipal de Segurança Alimentar e Nutricional
+| *CONSEA* | Conselho Estadual de Segurança Alimentar e Nutricional
+| *CRAS* | Centro de Referência de Assistência Social
+| *CREAS* | Centro de Referência Especializado de Assistência Social
+| *DHAA* | Direito Humano à Alimentação Adequada
+| *DPES* | Defensoria Pública do Estado do Espírito Santo
+| *EAD* | Educação a Distância
+| *EDOCS* | Sistema de Gestão Arquivística de Documentos do Governo do Estado do Espírito Santo
+| *ELPI* | Escritório Local de Processos e Inovação
+| *ES* | Espírito Santo
+| *ESESP* | Escola de Serviço Público do Espírito Santo
+| *FAPES* | Fundação de Amparo à Pesquisa e Inovação do Espírito Santo
+| *FAT* | Fundo de Amparo ao Trabalhador
+| *FEAS* | Fundo Estadual de Assistência Social
+| *FET* | Fundo Estadual do Trabalho
+| *FGV CLEAR* | Centro de Aprendizagem em Avaliação e Resultados para o Brasil e a África Lusófona da Fundação Getulio Vargas
+| *FMAS* | Fundo Municipal de Assistência Social
+| *FNAS* | Fundo Nacional de Assistência Social
+| *FOCO* | Programa de Formação dos Gestores e Profissionais da Assistência Social, Saúde e Educação
+| *FORSUAS* | Força de Proteção do Sistema Único de Assistência Social
+| *FUNCOP* | Fundo Estadual de Combate e Erradicação da Pobreza
+| *GA* | Grupo de Administração
+| *GADM* | Gerência Administrativa
+| *GAPSI* | Gerência de Articulação com Projetos Sociais Intersetoriais
+| *GBTR* | Gerência de Benefícios e Transferência de Renda
+| *GCAM* | Gerência de Capacitação, Articulação e Mobilização
+| *GEQP* | Gerência de Emprego e Qualificação Profissional
+| *GFS* | Grupo Financeiro Setorial
+| *GGCONV* | Gerência de Gestão de Convênios
+| *GOLD* | Associação Grupo Orgulho, Liberdade e Dignidade
+| *GPO* | Grupo de Planejamento e Orçamento
+| *GPSB* | Gerência de Proteção Social Básica
+| *GPSE* | Gerência de Proteção Social Especial
+| *GRH* | Grupo de Recursos Humanos
+| *GSAN* | Gerência de Segurança Alimentar e Nutricional
+| *GSUAS* | Gerência do Sistema Único de Assistência Social
+| *GTI* | Grupo de Tecnologia da Informação
+| *HUB-SETADES* | Projeto de Gestão do Conhecimento e Inovação da SETADES
+| *ICEPi* | Instituto Capixaba de Ensino, Pesquisa e Inovação em Saúde
+| *IDCRAS* | Indicador de Desenvolvimento dos Centros de Referência de Assistência Social
+| *IGES* | Instituto de Gestão Social
+| *IJSN* | Instituto Jones dos Santos Neves
+| *INCLUIR* | Programa Estadual de Superação da Extrema Pobreza (INCLUIR 2.0)
+| *INOVES* | Prêmio de Inovação na Gestão Pública do Espírito Santo
+| *IPM* | Índice de Pobreza Multidimensional (IPM Capixaba)
+| *MDS* | Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome
+| *MG* | Minas Gerais
+| *MTE* | Ministério do Trabalho e Emprego
+| *NAGI* | Núcleo de Avaliação e Gestão da Informação
+| *NCA* | Núcleo de Coordenação das Agências do Trabalhador
+| *NF-e* | Nota Fiscal Eletrônica
+| *NP* | Norma de Procedimento
+| *NUEP* | Núcleo de Educação Permanente do SUAS
+| *OCB/ES* | Organização das Cooperativas Brasileiras no Espírito Santo (Sistema OCB/ES)
+| *OPIC* | Observatório da Primeira Infância Capixaba
+| *OSC* | Organização da Sociedade Civil
+| *OTES* | Observatório do Trabalho do Espírito Santo
+| *PAA* | Programa de Aquisição de Alimentos
+| *PAEFI* | Serviço de Proteção e Atendimento Especializado a Famílias e Indivíduos
+| *PAIF* | Serviço de Proteção e Atendimento Integral à Família
+| *PAS* | Plano de Ações e Serviços
+| *PCMC* | Programa Capixaba de Mudanças Climáticas
+| *PEPI* | Plano Estadual pela Primeira Infância
+| *PETI* | Programa de Erradicação do Trabalho Infantil
+| *PGE* | Procuradoria-Geral do Estado do Espírito Santo
+| *PLANSAN-ES* | Plano Estadual de Segurança Alimentar e Nutricional do Espírito Santo
+| *PLOA* | Projeto de Lei Orçamentária Anual
+| *PMPI* | Plano Municipal pela Primeira Infância
+| *Centro POP* | Centro de Referência Especializado para População em Situação de Rua
+| *PRODEST* | Instituto de Tecnologia da Informação e Comunicação do Estado do Espírito Santo
+| *ProFort-SUAS* | Programa de Fortalecimento do Sistema Único de Assistência Social no Rio Doce
+| *PSE* | Proteção Social Especial
+| *QR Code* | _Quick Response Code_ (Código de Resposta Rápida)
+| *RH* | Recursos Humanos
+| *RMA* | Registro Mensal de Atendimentos
+| *SAA* | Sistema de Autenticação e Autorização (Rede SUAS)
+| *SAN* | Segurança Alimentar e Nutricional
+| *SEAMA* | Secretaria de Estado do Meio Ambiente e Recursos Hídricos
+| *SECONT* | Secretaria de Estado de Controle e Transparência
+| *SEGER* | Secretaria de Estado de Gestão e Recursos Humanos
+| *SENAI* | Serviço Nacional de Aprendizagem Industrial
+| *SEP* | Secretaria de Estado de Economia e Planejamento
+| *SERD* | Secretaria de Estado de Recuperação do Rio Doce
+| *SETADES* | Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social
+| *SGD* | Sistema de Geração Distribuída
+| *SINDIFER* | Sindicato das Indústrias Metalúrgicas e de Material Elétrico do Estado do Espírito Santo
+| *SINE / SINE-ES* | Sistema Nacional de Emprego (Espírito Santo)
+| *SISAN* | Sistema Nacional de Segurança Alimentar e Nutricional
+| *SISC* | Sistema de Informações do Serviço de Convivência e Fortalecimento de Vínculos
+| *SisCDA* | Sistema Informatizado do Programa Compra Direta de Alimentos
+| *SISPAA* | Sistema de Informação e Gestão do Programa de Aquisição de Alimentos
+| *SUAS* | Sistema Único de Assistência Social
+| *SUASweb / SUASWEB* | Sistema de Gestão do Sistema Único de Assistência Social na Web
+| *SUBAAD* | Subsecretaria de Estado para Assuntos Administrativos
+| *SUBADES* | Subsecretaria de Estado de Assistência e Desenvolvimento Social
+| *SUBAPI* | Subsecretaria de Estado de Articulação de Políticas Intersetoriais
+| *SUBGEP* | Subsecretaria de Estado de Gestão de Programas e Projetos
+| *SUBTRAB* | Subsecretaria de Estado de Trabalho, Emprego e Geração de Renda
+| *TCEES* | Tribunal de Contas do Estado do Espírito Santo
+| *UNAED* | Unidade de Atendimento ao Deficiente
+|===
+
+<<<

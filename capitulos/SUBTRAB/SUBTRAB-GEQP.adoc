@@ -1,0 +1,71 @@
+= GEQP - Gerência de Emprego e Qualificação Profissional
+
+.Identificação da Unidade
+[cols="1,3", options="header"]
+|===
+| Campo | Preenchimento
+| *Subsecretaria* | SUBTRAB - Subsecretaria de Trabalho, Emprego e Geração de Renda
+| *Gerência ou setor* | GEQP - Gerência de Emprego e Qualificação Profissional
+| *Responsável* | José Carlos Gomes Ferreira (Gerente)
+| *Contato* | subtrab@setades.es.gov.br Telefone: (27) 3636-6816
+|===
+
+'''
+
+== Qualificação Social e Profissional - CAPAZ Indústria de Base
+
+=== 1. Descrição
+// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+A ação CAPAZ Indústria de Base tem como objetivo promover a qualificação social e profissional, prioritariamente de pessoas em situação de vulnerabilidade social, para ampliar suas oportunidades de inserção no mercado de trabalho, especialmente em ocupações relacionadas à indústria de base.
+
+=== 2. Entregas realizadas no mandato (2023 a 2026)
+// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+Em 2024, foi celebrado o Contrato nº 2024.000003.47090.01 com o SENAI, em 26 de junho, para oferta de cursos nas regiões Norte, Sul e Grande Vitória, a partir de diagnóstico que identificou lacunas de mão de obra qualificada na indústria de base. Foram previstas 812 vagas para os anos de 2024 e 2025, com início das aulas em 5 de agosto de 2024.
+
+Ao final da execução, 649 participantes concluíram os cursos, incluindo as turmas realizadas como contrapartida, com certificação, o que corresponde a 78,95% das vagas previstas.
+
+Em 2026, com recursos do Fundo Estadual de Combate e Erradicação da Pobreza - FUNCOP, foram previstas 680 vagas, distribuídas em 34 turmas e abrangendo 24 municípios. Até o momento, 18 turmas foram concluídas, com 316 participantes certificados, de 370 vagas ofertadas, correspondendo a 85,40% de aproveitamento.
+
+Até dezembro de 2026, está prevista a realização de 30 das 34 turmas contratadas, ficando as quatro restantes para 2027.
+
+Na reunião extraordinária do FUNCOP, realizada em 18 de novembro de 2026, foi aprovado o montante de R$1.500.000,00 para ações de qualificação profissional em 2027.
+
+=== 3. Desafios para a continuidade da ação
+// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+Concluir, em 2027, as quatro turmas remanescentes da oferta de 2026.
+
+Acompanhar a execução e a certificação dos participantes, buscando ampliar a conclusão dos cursos.
+
+Assegurar recursos e planejamento para a continuidade da oferta de qualificação profissional, considerando as demandas territoriais e do mercado de trabalho.
+
+<<<
+
+== Observatório do Trabalho do Espírito Santo - OTES
+
+=== 1. Descrição
+// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+Instituído pela Portaria nº 033-S, de 27 de março de 2024, o Observatório do Trabalho do Espírito Santo - OTES é uma iniciativa de caráter técnico e consultivo voltada à produção, organização e análise de informações sobre o mercado de trabalho estadual. Suas atividades incluem seminários regionais, debates e articulação institucional, com o objetivo de subsidiar diagnósticos e políticas públicas de emprego, trabalho e renda.
+
+=== 2. Entregas realizadas no mandato (2023 a 2026)
+// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+2023: aprovação, pelo Conselho Estadual do Trabalho, Emprego e Renda - CETER/ES, do Plano de Ações e Serviços - PAS referente ao Bloco de Assessoramento Estatístico; realização, em 14 de dezembro, do seminário “O Espírito Santo no Mundo do Trabalho: A Constituição do Observatório no Mundo do Trabalho”, no auditório do SINDIFER.
+
+2024: realização de três seminários regionais, em Cachoeiro de Itapemirim (30 de abril), Linhares (31 de julho) e Vitória (26 de novembro). O último marcou a apresentação e consolidação institucional do OTES, com participação da Subsecretária de Estatísticas e Estudos do Trabalho do Ministério do Trabalho e Emprego. Representantes da SUBTRAB também participaram do Encontro Nacional de Observatórios do Trabalho, em Brasília, nos dias 12 e 13 de junho.
+
+2025: realização de três seminários regionais, em Santa Maria de Jetibá (28 de maio), Iúna (3 de setembro) e Viana (12 de novembro), abordando temas relacionados à indústria moveleira, turismo rural, agroindústria, indústria de base, logística, qualificação profissional e geração de renda.
+
+2026: planejamento de quatro seminários regionais, dos quais três foram realizados até o momento: Pedro Canário (29 de abril), São José do Calçado (28 de maio) e Anchieta (29 de julho), com debates sobre desenvolvimento produtivo, industrialização, qualificação profissional, turismo, inclusão social e sustentabilidade. Representantes da SUBTRAB participaram também do 3º Encontro Nacional de Observatórios do Trabalho, em Brasília, nos dias 15, 16 e 17 de junho.
+
+As discussões e os diagnósticos produzidos no âmbito do OTES subsidiaram a identificação de demandas por qualificação profissional e contribuíram para a elaboração do projeto CAPAZ Indústria de Base.
+
+=== 3. Desafios para a continuidade da ação
+// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+Consolidar a produção e a sistematização de dados e diagnósticos sobre o mercado de trabalho estadual.
+
+Dar continuidade aos seminários regionais e ampliar a participação de instituições, setores produtivos e representações territoriais.
+
+Encaminhar ao CETER/ES, até o final de fevereiro de 2027, a prestação de contas do PAS referente ao assessoramento estatístico do OTES, para apreciação do Conselho.
+
+Acompanhar a análise, pelo Ministério do Trabalho e Emprego, da prestação de contas do PAS do CAPAZ Indústria de Base, já aprovada pelo CETER/ES por meio da Resolução nº 042, de 28 de novembro de 2025, e encaminhada tempestivamente ao Ministério.
+
+<<<

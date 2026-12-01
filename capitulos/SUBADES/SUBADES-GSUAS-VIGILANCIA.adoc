@@ -4,7 +4,7 @@
 [cols="1,3", options="header"]
 |===
 | Campo | Preenchimento
-| *Subsecretaria* | SUBADES
+| *Subsecretaria* | SUBADES – Subsecretaria de Estado de Assistência e Desenvolvimento Social
 | *Gerência ou setor* | Coordenação Estadual de Vigilância Socioassistencial
 | *Responsável* | Rafael Duarte Oliveira – Coordenador
 | *Contato* | vigilancia@setades.es.gov.br Telefone: (27) 3636-6850
@@ -118,7 +118,7 @@ A continuidade da iniciativa depende da articulação entre as áreas técnicas 
 
 <<<
 
-== Diagnóstico Socioterritorial do Espírito Santo
+== Diagnóstico Socioterritorial
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
@@ -135,5 +135,35 @@ A elaboração possibilitou integrar diferentes bases de dados e fontes de infor
 Os principais desafios enfrentados foram a ausência de um escopo e de um processo de trabalho previamente definido. Inicialmente concebido como uma sistematização pontual de informações para apresentação às áreas técnicas, o diagnóstico teve seu conteúdo ampliado ao longo da elaboração, com a incorporação de novos temas e demandas. Esse movimento exigiu revisões metodológicas e adaptações nas ferramentas e nos formatos de apresentação, ocasionando retrabalho e ampliando a complexidade da execução.
 
 Para as próximas edições, recomenda-se definir previamente os objetivos, o escopo, os conteúdos, as fontes de dados, as ferramentas e a metodologia de elaboração, estabelecendo um fluxo de trabalho que confira maior previsibilidade ao processo. Permanece também como pendência a conclusão da publicação institucional do documento, cuja versão final está disponível na intranet.
+
+<<<
+
+== Censo SUAS
+
+=== 1. Descrição
+// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+O Censo do Sistema Único de Assistência Social - Censo SUAS é um levantamento nacional realizado anualmente pelo Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome - MDS, com o objetivo de coletar informações sobre a estrutura, o funcionamento, os serviços, a gestão e os recursos humanos da política de assistência social. Os dados constituem importante instrumento para o diagnóstico da rede socioassistencial, o planejamento e o aprimoramento da gestão do SUAS.
+
+=== 2. Entregas realizadas no mandato (2023 a 2026)
+// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+No período, a Vigilância Socioassistencial coordenou anualmente o processo de preenchimento do Censo SUAS no âmbito da gestão estadual, assegurando a articulação entre as áreas técnicas da SETADES e a consolidação das informações institucionais encaminhadas ao MDS.
+
+Entre as principais entregas e atividades desenvolvidas, destacam-se:
+
+Coordenação do preenchimento estadual: organização e distribuição dos questionários por área temática, encaminhamento às gerências e subsecretarias responsáveis pelas informações e consolidação das respostas no sistema do MDS.
+
+Orientação às gestões municipais: disponibilização de materiais orientativos e informações sobre os procedimentos e prazos para preenchimento dos questionários.
+
+Monitoramento da participação municipal: acompanhamento do andamento do preenchimento nos municípios, identificação de pendências e comunicação de inconsistências às equipes responsáveis.
+
+Assessoramento técnico e articulação institucional: prestação de orientações às equipes municipais e interlocução com o MDS para esclarecimento de dúvidas e encaminhamento de questões relacionadas ao processo.
+
+A atuação contribui para a produção e a atualização de informações sobre a organização e o funcionamento do SUAS no Espírito Santo, subsidiando o planejamento, o monitoramento e a tomada de decisões pela gestão estadual e municipal.
+
+=== 3. Desafios para a continuidade da ação
+// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+Os principais desafios estão relacionados à eventual indisponibilidade dos sistemas geridos pelo MDS, à conciliação das agendas e à priorização do preenchimento pelas gerências e subsecretarias da SETADES, além das dificuldades operacionais e técnicas enfrentadas por alguns municípios.
+
+Para os próximos ciclos, recomenda-se antecipar a organização dos questionários e a articulação com as áreas técnicas, estabelecer prazos internos para recebimento e revisão das informações e manter o monitoramento dos municípios e a interlocução com o MDS durante todo o período de preenchimento.
 
 <<<

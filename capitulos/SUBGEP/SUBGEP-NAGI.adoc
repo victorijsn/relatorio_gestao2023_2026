@@ -1,94 +1,102 @@
-= Núcleo de Avaliação e Gestão da Informação (NAGI)
+= NAGI - Núcleo de Avaliação e Gestão da Informação
 
 .Identificação da Unidade
 [cols="1,3", options="header"]
 |===
 | Campo | Preenchimento
-| *Subsecretaria* | Subsecretaria de Estado de Gestão de Programas e Projetos (SUBGEP)
-| *Gerência ou setor* | Núcleo de Avaliação e Gestão da Informação (NAGI)
+| *Subsecretaria* | SUBGEP - Subsecretaria de Gestão de Programas e Projetos
+| *Gerência ou setor* | NAGI - Núcleo de Avaliação e Gestão da Informação
 | *Responsável* | Victor Nunes Toscano (Gerente)
-| *Contato* | _A preencher (e-mail institucional e telefone/ramal)_
+| *Contato* | nagi@setades.es.gov.br Telefone: 3636-6814
 |===
 
 '''
 
-== HUB-SETADES - Projeto de gestão do conhecimento da secretaria
+== HUB - SETADES: Projeto de Gestão do Conhecimento da Secretaria
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
+O HUB SETADES é o portal de gestão do conhecimento da secretaria. Reúne, em um único ambiente, informações sobre as competências dos setores, atribuições dos servidores, formando uma base de conhecimento da secretaria que facilita a ambientação de novos servidores e a organização do trabalho. A ferramenta atende continuamente as áreas internas e possui arquitetura modular, permitindo a incorporação de novos módulos conforme as demandas institucionais.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
+A primeira versão do HUB-SETADES foi apresentada no dia 12/11/2026 para os servidores da secretaria, com boa recepção. Foram 30 pessoas com presenças confirmadas, com a presença dos pontos focais escolhidos pelos setores para iniciar a alimentação da ferramenta.
+
+Nos dias 24 e 25 de novembro de 2026, foram realizados dois encontros de imersão com os pontos focais indicados pelos setores, organizados em grupos de seis participantes por dia. As atividades tiveram como finalidade promover a ambientação dos participantes na plataforma e orientar o preenchimento correto das informações, contribuindo para a padronização e a qualidade dos dados inseridos.
+
+A iniciativa busca centralizar informações e serviços internos, viabilizando o acompanhamento integrado das atividades e a produção de indicadores relevantes para o aprimoramento da gestão institucional.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+O principal desafio está relacionado à complexidade do arcabouço normativo que define as competências e atribuições das diferentes áreas da Secretaria, o que pode ocasionar sobreposição de informações e dificuldades na delimitação das responsabilidades de cada unidade administrativa.
+
+A continuidade e a efetividade da ferramenta também dependem da indicação de responsáveis por setor para atualização periódica das informações, garantindo a manutenção e a confiabilidade da base de conhecimento.
+
+Outro ponto de atenção é a necessidade de disponibilidade de servidor com qualificação técnica no NAGI para priorizar e desenvolver novos módulos e funcionalidades, considerando que atualmente a equipe conta com apenas um servidor efetivo e dois trainees em Gestão Pública.
 
 <<<
 
-== Sistema de Gestão de Eventos da SETADES - Projeto
+== Sistema de Gestão de Eventos da SETADES
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
+O Sistema de Gestão de Eventos da SETADES centraliza todo o ciclo das ações de capacitação e encontros da secretaria, desde o planejamento até a emissão de certificados. A plataforma oferece como grande benefício o cadastro único para participantes em todos os eventos da instituição, além de padronizar fluxos, otimizar aprovações e ampliar a divulgação, resolvendo a sobreposição de agendas sem comprometer a autonomia das áreas.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
+Em sua primeira versão operacional, a ferramenta disponibiliza autocadastro, catálogo público, inscrições com lista de espera, check-in por QR Code, aferição de frequência por carga horária, avaliação anônima, emissão e validação de certificados e relatórios gerenciais.
+
+Para assegurar a confiabilidade técnica, o sistema conta com 162 testes automatizados e 337 verificações internas. Toda a documentação foi estruturada em 25 arquivos temáticos, compondo a base de conhecimento sobre a evolução do software e os tutoriais de uso e gestão.
+
+A plataforma já soma quase 600 usuários inscritos, com 5 eventos concluídos e cerca de 300 certificados emitidos.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+O principal desafio é consolidar a adoção da ferramenta na cultura organizacional e garantir a escalabilidade técnica. O valor estratégico do sistema se realiza plenamente à medida que é utilizado de forma ampla, gerando dados sobre participação e avaliação que orientem o aprimoramento dos eventos da secretaria.
+
+Também é essencial assegurar a manutenção contínua e suporte técnico especializado para acompanhar a evolução natural da solução.
 
 <<<
 
-== Comissão de aprimoramento do Programa Incluir 2.0
+== Caderno Teórico Metodológico para a Superação da Pobreza Extrema - Incluir 2.0
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
+O "https://setades.es.gov.br/incluir20[Caderno Teórico Metodológico]" constitui um instrumento de referência para a orientação e organização do Programa Estadual de Superação da Pobreza Extrema - INCLUIR 2.0, coordenado pela SETADES. O documento apresenta os fundamentos conceituais e as diretrizes de atuação do Programa, estruturado a partir de uma abordagem multidimensional da pobreza e da articulação de ações em quatro eixos: Acompanhamento Familiar e Acesso aos Serviços Socioassistenciais (PAIF/SUAS); Transferência de Renda (Projeto Bolsa Capixaba e Vale Gás Capixaba); Segurança Alimentar e Nutricional (Programa Compra Direta de Alimentos); e Inclusão Produtiva, Promoção do Trabalho e Economia Solidária.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
+Entre as principais entregas, destaca-se a elaboração e o lançamento do Caderno Teórico-Metodológico, consolidando a abordagem multidimensional da pobreza como referência para a organização e o desenvolvimento do Programa. Também foram realizados ciclos de debates sobre vulnerabilidades sociais, ampliando a discussão sobre os fatores que condicionam a pobreza e as estratégias para seu enfrentamento. No âmbito do fortalecimento da Proteção Social Básica, houve continuidade do repasse de recursos do Fundo Estadual de Assistência Social - FEAS para apoiar a atuação das equipes municipais do PAIF.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+Os principais desafios envolvem o fortalecimento da governança intersetorial do Programa, com formalização de instâncias de coordenação e maior articulação entre as secretarias estaduais parceiras, de modo a assegurar o alinhamento de responsabilidades e a integração das ações. Também se destaca a necessidade de aprimorar os instrumentos de monitoramento, com definição de indicadores de resultados e estabelecimento de fluxos para compartilhamento de informações entre as políticas envolvidas.
+
+Outro desafio consiste em avançar na construção e utilização do Índice de Pobreza Multidimensional Capixaba - IPM Capixaba, buscando traduzir seus resultados em subsídios práticos para o diagnóstico, a identificação de vulnerabilidades e o planejamento do acompanhamento familiar pelos serviços de proteção social. Para isso, será necessário assegurar suporte técnico continuado aos municípios, considerando suas diferentes capacidades institucionais e operacionais.
 
 <<<
 
-== Rotina de tratamento de Dados e Informações da SETADES
+== Plataforma Integrada de Dados e Inteligência Social
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
+A iniciativa consiste na criação e estruturação de um ambiente unificado para reunir, organizar, conferir e transformar em painéis de fácil leitura as principais informações produzidas e utilizadas pela Secretaria de Trabalho, Assistência e Desenvolvimento Social do Espírito Santo. Antes dispersos em planilhas e arquivos isolados, os dados sobre famílias em situação de vulnerabilidade, atendimentos realizados nos municípios, estrutura da rede de assistência social e programas de segurança alimentar passaram a ser concentrados em uma fonte única, confiável e com histórico preservado. O projeto tem como objetivo apoiar gestores e equipes técnicas no planejamento, no monitoramento contínuo e na tomada de decisões baseadas em evidências, garantindo transparência, agilidade nas análises e respeito permanente à privacidade e à proteção dos dados pessoais dos cidadãos nos setenta e oito municípios capixabas.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
+Durante o mandato, foi construída toda a estrutura tecnológica própria da secretaria para armazenar e atualizar as informações de forma automática e segura, com verificações contínuas de qualidade que reduzem falhas e retrabalho manual. Foram integrados e organizados os registros do Cadastro Único para Programas Sociais — abrangendo mais de 1.800.000 (um milhão e oitocentas mil) pessoas e cerca de 770.000 (setecentas e setenta mil) famílias em todo o estado —, além das informações de atendimentos mensais, do levantamento anual da rede socioassistencial e das aquisições da agricultura familiar.
+
+Com essa base consolidada, foram entregues painéis interativos para o acompanhamento dos prazos de revisão e averiguação cadastral, ajudando a mobilizar os municípios para evitar o cancelamento de benefícios de famílias vulneráveis; o mapeamento de grupos populacionais tradicionais e específicos, como povos indígenas, comunidades quilombolas e pessoas em situação de rua; o monitoramento mensal dos atendimentos nos centros de assistência social, acompanhado de alertas automáticos; catorze painéis temáticos com o retrato completo das unidades, equipes e conselhos a partir do Censo do Sistema Único de Assistência Social de 2025; e o painel de acompanhamento do programa Compra Direta de Alimentos, detalhando agricultores participantes, volumes de alimentos adquiridos e valores investidos. Também foram produzidas guias de uso, aplicadas melhorias de velocidade nas consultas e implantadas regras iniciais de proteção de informações sensíveis.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+Para consolidar os avanços alcançados e assegurar a continuidade da iniciativa, é necessário avançar no aperfeiçoamento das regras de controle de acesso e proteção de dados, garantindo a distinção entre informações anonimizadas, disponíveis aos servidores para estudos e acompanhamento, e informações restritas, acessíveis exclusivamente a profissionais formalmente autorizados, em conformidade com a legislação de proteção de dados pessoais.
 
-<<<
+Outro desafio consiste em desenvolver mecanismos seguros para que os gestores municipais consultem exclusivamente as informações referentes aos seus respectivos municípios, além de ampliar a integração de novas áreas da Secretaria, como trabalho, renda, benefícios e execução financeira.
 
-== Relatórios de gestão da SETADES
+Também será necessário assegurar a realização periódica de cópias de segurança, com testes de recuperação, e adequar a capacidade dos equipamentos ao crescimento do volume de dados armazenados.
 
-=== 1. Descrição
-// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
-
-=== 2. Entregas realizadas no mandato (2023 a 2026)
-// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
-
-=== 3. Desafios para a continuidade da ação
-// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+Por fim, a sustentabilidade da iniciativa depende da capacitação contínua das equipes para utilização autônoma dos painéis no cotidiano da gestão, bem como do fortalecimento de uma equipe técnica dedicada à manutenção e ao aprimoramento da plataforma.
 
 <<<
 
@@ -96,94 +104,152 @@ _Texto pendente de envio pela área técnica._
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
+A elaboração e consolidação do Relatório Anual de Prestação de Contas consiste no mapeamento e na organização detalhada de todas as ações, serviços e investimentos realizados pelos setores da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social. Essa iniciativa cumpre uma obrigação legal periódica, cujo envio ao Tribunal de Contas do Estado do Espírito Santo - TCEES deve ocorrer impreterivelmente até o dia 31 de março, sob risco de penalidades administrativas e legais para a gestão pública. O trabalho segue uma estrutura padronizada para articular dados de todas as áreas administrativas e operacionais, assegurando a transparência das entregas estaduais e a comprovação da aplicação dos recursos públicos.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
+Entre 2023 e 2026, a iniciativa articulou a atuação integrada das equipes técnicas na coleta e validação das entregas institucionais. Com a definição de roteiros e orientações padronizadas, viabilizou-se o acompanhamento e a consolidação sistemática dos avanços em áreas estratégicas, como assistência social, trabalho e renda, primeira infância, segurança alimentar e execução financeira. Esse planejamento estruturado assegurou a entrega pontual e consistente dos relatórios anuais de prestação de contas, garantindo a conformidade com as exigências do órgão de controle externo.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+O principal desafio para a sustentabilidade desse processo é a estruturação de um acervo de informações centralizado, como o HUB-SETADES, confiável e de fácil consulta, reduzindo o retrabalho e a dispersão de dados entre os setores. Além disso, busca-se aprimorar o fluxo de envio e a verificação técnica do conteúdo por parte das gerências, assegurando a precisão dos dados prestados sem sobrecarregar as equipes no período que antecede o prazo final. A modernização dessa coleta interna de informações é essencial para manter a agilidade, a qualidade e a segurança jurídica de todo o processo institucional.
 
 <<<
 
-== Ponto focal do Planejamento de Governo junto à SEP
+== Ponto Focal do Planejamento de Governo junto à Secretaria de Economia e Planejamento - SEP
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
+Esta iniciativa atua como o ponto central de articulação e apoio técnico entre a Secretaria de Economia e Planejamento - SEP e a Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social - SETADES. Seu objetivo principal é organizar, integrar e facilitar o acompanhamento de todas as ações e projetos estratégicos voltados ao desenvolvimento social do Estado. Por meio desse suporte à gestão, a equipe realiza o alinhamento das metodologias de trabalho, monitora o cumprimento dos indicadores de desempenho e oferece orientação contínua aos gestores, garantindo que o planejamento institucional seja executado de forma padronizada e alinhada às diretrizes do governo. Uma das atividades mais importantes é o treinamento contínuo na plataforma de gestão de projetos do governo, o OpenPMO.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
+Durante o período, a atuação da equipe de acompanhamento permitiu a consolidação de uma rotina contínua de monitoramento dos projetos sociais estratégicos. Entre as realizações, destacam-se a padronização dos processos de acompanhamento de metas, a realização periódica de diagnósticos de desempenho e a mediação constante entre o escritório central de planejamento e as equipes operacionais. Esse trabalho assegura maior transparência na evolução dos projetos, facilita a identificação de gargalos de execução e promove o alinhamento metodológico necessário para manter as entregas da assistência social dentro dos padrões pactuados.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+Para a continuidade da iniciativa, o principal desafio reside na evolução técnica da etapa inicial de proposição dos projetos estratégicos. Torna-se necessário aprimorar o desenho das propostas desde a sua concepção, definindo prazos e entregas mais factíveis e alinhados à realidade operacional dos órgãos. Ao fortalecer a maturidade no planejamento inicial, será possível tornar o gerenciamento dos projetos mais fluido, reduzir ajustes de percurso durante a execução e garantir maior previsibilidade e eficiência na entrega dos resultados à população.
 
 <<<
 
-== Condução do planejamento estratégico da SETADES
+== Condução do Planejamento Estratégico da SETADES
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
+Esta iniciativa corresponde ao trabalho de planejamento estratégico e acompanhamento de projetos no âmbito da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social - SETADES. O objetivo principal é organizar, orientar e monitorar as ações e os projetos desenvolvidos pelas diversas áreas do órgão, garantindo que as metas voltadas para a assistência social, para o trabalho e para a segurança alimentar sejam planejadas e executadas de forma estruturada. Por meio de apoio metodológico contínuo, a equipe orienta os gestores na definição de objetivos claros, prazos e formas de medição dos resultados, promovendo momentos periódicos de avaliação para melhorar o ritmo das entregas e a qualidade dos serviços prestados à população.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
+No período, foram aprimorados os processos de planejamento e acompanhamento da gestão, com a consolidação de ciclos anuais de planejamento e a realização de encontros periódicos de avaliação com as equipes técnicas. Essas iniciativas estabeleceram rotinas de monitoramento e revisão de metas, contribuindo para maior organização e integração entre as áreas.
+
+Entre as principais entregas, destacam-se o mapeamento dos riscos associados aos projetos, permitindo identificar possíveis fatores que possam comprometer sua execução; a estruturação do uso de ferramentas digitais para monitoramento das ações; e a elaboração de relatórios gerenciais e informativos, ampliando a sistematização das informações e a transparência no acompanhamento dos compromissos institucionais.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+A continuidade e o aprimoramento do planejamento estratégico dependem do fortalecimento de uma cultura institucional orientada ao planejamento, ao monitoramento e à avaliação de resultados. Nesse sentido, destacam-se os seguintes desafios:
+
+- Ampliar a integração entre o planejamento estratégico e as rotinas operacionais das áreas, de modo a assegurar maior continuidade na execução dos projetos e no cumprimento das metas.
+- Fortalecer as competências gerenciais relacionadas ao planejamento, ao monitoramento e à sistematização das informações.
+- Aprimorar a formalização dos processos de tomada de decisão, definição de responsabilidades e acompanhamento dos compromissos institucionais.
+- Ampliar o engajamento das equipes gestoras na execução e no monitoramento das entregas pactuadas.
+- Avançar na implementação de medidas de tratamento dos riscos identificados, fortalecendo a atuação preventiva e o apoio da liderança na superação de possíveis entraves à execução dos projetos.
 
 <<<
 
-== Gestão da parceria com Motriz, SEGER e Fapes para o programa de trainee
+== Gestão da Parceria com Motriz, Secretaria de Estado de Gestão e Recursos Humanos - SEGER e Fundação de Amparo à Pesquisa e Inovação do Espírito Santo - FAPES para o Programa de Trainee em Gestão da Inovação em Políticas Pública
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
+A iniciativa consiste na articulação e gestão da parceria entre a SETADES, a Motriz, a Secretaria de Estado de Gestão e Recursos Humanos - SEGER e a Fundação de Amparo à Pesquisa e Inovação do Espírito Santo - FAPES, voltada à implementação do Programa de Trainee em Gestão Pública e Inovação. A cooperação busca fortalecer as capacidades institucionais da Secretaria por meio da seleção e alocação de profissionais para atuação em projetos estratégicos, contribuindo para o aprimoramento dos processos de trabalho, o desenvolvimento de soluções inovadoras e a qualificação da gestão e das políticas públicas.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
+No período, a parceria possibilitou a estruturação e o fortalecimento do Núcleo de Gestão Pública e Inovação (NAGI), com a incorporação de profissionais para apoiar iniciativas prioritárias da Secretaria, especialmente nas áreas de planejamento, monitoramento, gestão de projetos e inovação institucional.
+
+Entre as principais entregas, destacam-se:
+
+- Celebração do Termo de Cooperação nº 003/2026, com valor total de R$133.000,00, sendo R$28.000,00 destinados ao exercício de 2026 e R$105.000,00 a 2027, com vigência de 1º de outubro de 2026 a 31 de dezembro de 2027.
+- Realização do processo seletivo e integração dos trainees, com ingresso de João Matheus em 3 de agosto de 2026 e de Mércia Mattos em 1º de outubro de 2026.
+- Estruturação de roteiro de acolhimento e integração dos profissionais, com orientações para ambientação sistematizada e organização das atividades.
+- Apoio técnico a iniciativas de planejamento estratégico, gestão de projetos, monitoramento e aprimoramento dos processos institucionais.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+A continuidade da iniciativa está relacionada à manutenção da parceria e à disponibilidade de recursos para assegurar a permanência dos profissionais que apoiam as atividades do NAGI. Atualmente, o núcleo conta com um servidor efetivo e os dois trainees bolsistas, o que reforça a importância do apoio complementar para ampliar sua capacidade de atuação.
+
+Nesse sentido, destacam-se como desafios a garantia de continuidade do financiamento, a manutenção dos fluxos de trabalho e a transferência de conhecimentos produzidos durante a execução do programa. Também será necessário planejar, com antecedência, a formalização de eventual termo aditivo antes de outubro de 2027, de modo a evitar descontinuidade na atuação dos trainees e assegurar a transição adequada entre os ciclos da parceria.
 
 <<<
 
-== Construção de instrumentos de monitoramento e avaliação das políticas da SETADES
+== Coordenação do Escritório Local de Processos e Inovação - ELPI
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
+Os Escritórios Locais de Processos e Inovação - ELPI, instituído pelo Decreto nº 5.898-R/2024, é uma política capitaneada pela Secretaria de Gestão e Recursos Humanos (SEGER) em todos os órgãos do governo estadual. Na SETADES o ELPI é composto por profissionais de diferentes setores e sua finalidade é apoiar o aprimoramento da gestão institucional, por meio da organização e simplificação dos processos de trabalho, da melhoria contínua das rotinas administrativas e do estímulo à adoção de soluções inovadoras.
+
+Entre suas atribuições estão o mapeamento e a análise de processos internos, o apoio ao acompanhamento de projetos institucionais e a articulação entre as diferentes áreas da Secretaria, contribuindo para maior integração, eficiência e qualidade das entregas públicas.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
+No período, o ELPI apoiou a estruturação do planejamento estratégico institucional, por meio de oficinas participativas com gestores e equipes técnicas, contribuindo para a organização e o acompanhamento de 26 projetos institucionais, dos quais 14 foram classificados como prioritários para a sociedade.
+
+Também foram realizadas as seguintes entregas:
+
+Elaboração de diagnóstico sobre o funcionamento interno da Secretaria, com identificação de aspectos relacionados à organização e aos processos de trabalho.
+
+Construção da identidade e da proposta de atuação do ELPI, fortalecendo sua organização e seu papel institucional.
+
+Realização de eventos periódicos voltados à integração, à troca de experiências e à capacitação dos servidores.
+
+Apoio à modernização de rotinas de trabalho, incluindo iniciativas de digitalização e aprimoramento de procedimentos internos.
+
+Essas ações contribuíram para fortalecer a cultura de planejamento, a integração entre as áreas e a disseminação de práticas de inovação na gestão pública.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+A continuidade e o fortalecimento do ELPI dependem da consolidação de condições institucionais e operacionais que permitam a atuação permanente da equipe. Entre os principais desafios estão a rotatividade de servidores, a sobreposição das atividades do Escritório com as atribuições regulares de seus integrantes e a ausência de dedicação exclusiva, fatores que podem limitar a capacidade de execução e acompanhamento das iniciativas.
+
+Também é necessário ampliar o apoio e o patrocínio da alta administração, de modo a conferir maior legitimidade e prioridade às ações propostas pelo Escritório. Esse respaldo é especialmente importante para viabilizar o mapeamento, a análise e o redesenho dos processos de trabalho considerados críticos, assegurando o envolvimento das áreas responsáveis e a implementação das melhorias identificadas.
 
 <<<
 
-== Coordenação do Escritório Local de Processos e Inovação (ELPI)
+== Relatórios de Gestão da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social - SETADES
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
+A iniciativa consiste na estruturação de uma metodologia permanente para levantamento, validação, sistematização e apresentação dos resultados, investimentos e desafios da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social - SETADES. Seu objetivo é qualificar os processos de prestação de contas e transparência institucional, por meio da produção de documentos claros, acessíveis e fundamentados em informações validadas pelas diferentes áreas da Secretaria.
+
+A metodologia pode ser aplicada a diferentes instrumentos de prestação de contas, como relatórios anuais, balanços de gestão, publicações temáticas e documentos de transição governamental, contribuindo para a preservação da memória institucional, o planejamento e a transparência das políticas públicas estaduais.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
+No período, foi estruturada uma dinâmica de trabalho integrada para coleta, conferência, validação e sistematização de informações junto às áreas da Secretaria, possibilitando a elaboração de documentos de prestação de contas e transparência institucional.
+
+Entre as principais entregas, destacam-se:
+
+Elaboração do relatório de entregas da gestão, contemplando resultados das políticas de assistência social, trabalho, renda e segurança alimentar.
+
+Produção de relatórios analíticos sobre a aplicação dos investimentos estaduais na assistência social nos 78 municípios capixabas.
+
+Elaboração do balanço geral da gestão referente ao quadriênio 2023–2026.
+
+Padronização de roteiros e procedimentos para coleta e validação de informações junto às áreas da Secretaria.
+
+Sistematização de registros e documentos institucionais, contribuindo para a preservação da memória administrativa e a elaboração de futuras publicações.
+
+Adoção de diretrizes de linguagem cidadã, visando tornar as informações sobre as políticas públicas e os resultados da gestão mais acessíveis à sociedade.
+
+Além dos documentos produzidos, a iniciativa contribuiu para estabelecer referências metodológicas que podem orientar a elaboração de novos relatórios e instrumentos de prestação de contas.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+Para assegurar que a elaboração desses relatórios permaneça ágil, precisa e facilmente replicável no futuro, o desafio central consiste em estruturar a coleta de informações como um fluxo contínuo ao longo de todo o ano, prevenindo o acúmulo de demandas ao final dos ciclos ou em situações emergenciais. Nesse sentido, torna-se essencial adotar as seguintes medidas:
+
+- Calendário permanente: Estabelecer uma rotina periódica de registro e atualização das entregas realizadas pelas áreas da Secretaria.
+- Capacitação das equipes: Treinar e orientar os pontos focais dos setores quanto à coleta, à sistematização e à validação das informações.
+- Integração com dados: Aproximar a elaboração dos relatórios dos instrumentos e painéis de monitoramento institucional, assegurando coerência entre informações qualitativas e quantitativas.
+- Gestão do conhecimento: Preservar os modelos, as metodologias e o histórico dos documentos elaborados.
+- Linguagem cidadã: Zelar por uma comunicação acessível e transparente para toda a sociedade.
+- Equipe de referência: Garantir um corpo técnico de referência encarregado da coordenação editorial e da melhoria contínua dos processos.
 
 <<<

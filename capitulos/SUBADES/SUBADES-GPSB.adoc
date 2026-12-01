@@ -1,4 +1,4 @@
-= Gerência de Proteção Social Básica (GPSB)
+= GPSB - Gerência de Proteção Social Básica
 
 .Identificação da Unidade
 [cols="1,3", options="header"]
@@ -165,11 +165,27 @@ Também será necessário avaliar continuamente as necessidades de estruturaçã
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-
+O cofinanciamento estadual das equipes do Programa Incluir 2.0 apoia os municípios capixabas na composição e manutenção de equipes técnicas complementares, responsáveis pelo acompanhamento familiar, pela articulação com as políticas públicas e pelos encaminhamentos para ações de inclusão produtiva. A iniciativa busca fortalecer a capacidade municipal de atendimento às famílias em situação de pobreza e extrema pobreza.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+Manutenção dos repasses estaduais aos municípios para apoio às equipes técnicas do Programa Incluir. Investimento acumulado de R$21.773.367,49 no período de 2023 a 2026, conforme distribuição anual:
 
+.Evolução das transferências fundo a fundo para equipes do programa Incluir 2.0
+[cols="1,1", options="header"]
+|===
+| Ano | Valor cofinanciado R$
+| 2023 | 5.250.000,00
+| 2024 | 5.213.619,37
+| 2025 | 7.425.000,00
+| 2026 | 3.884.748,12
+| Total | 21.773.367,49
+|===
+
+Em 2025, o valor cofinanciado aumentou 42,42% em relação a 2024. Já em 2026, houve redução de 47,68% em comparação ao exercício anterior, decorrente de deduções aplicadas aos municípios que não executaram as ações previstas, conforme os critérios do cofinanciamento.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+Assegurar a continuidade do cofinanciamento estadual das equipes do Programa Incluir, considerando a disponibilidade orçamentária e financeira, a manutenção da capacidade técnica dos municípios e a necessidade de acompanhamento da execução das ações pactuadas. Constituem desafios o aprimoramento dos mecanismos de monitoramento e avaliação dos resultados alcançados pelas equipes, o fortalecimento da articulação intersetorial e a adoção de estratégias que promovam a efetiva execução dos recursos e a qualificação do acompanhamento das famílias em situação de pobreza e extrema pobreza.
+
+<<<

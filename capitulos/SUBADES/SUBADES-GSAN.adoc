@@ -1,4 +1,4 @@
-= Gerência de Segurança Alimentar e Nutricional (GSAN)
+= GSAN - Gerência de Segurança Alimentar e Nutricional
 
 .Identificação da Unidade
 [cols="1,3", options="header"]
@@ -38,7 +38,7 @@ Implementar, coordenar e fortalecer os componentes do Sistema de Segurança Alim
 
 <<<
 
-== Programa Compra Direta de Alimentos (CDA)
+== Programa Compra Direta de Alimentos - CDA
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
@@ -99,18 +99,18 @@ A seguir, apresentam-se os dados consolidados do Relatório de Execução do CDA
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-* Infraestrutura tecnológica: acompanhamento do desenvolvimento do novo SisCDA pelo PRODEST, incluindo testes, validação de funcionalidades e migração de dados.
-* Suporte técnico: necessidade de profissionais especializados em Tecnologia da Informação para apoiar o desenvolvimento, a implantação e a manutenção dos sistemas.
-* Manutenção do sistema atual: continuidade dos serviços de manutenção corretiva, preventiva e evolutiva do SisCDA até a conclusão da transição, considerando o encerramento do contrato em 03/07/2027.
-* Equipe técnica: manutenção de equipe multidisciplinar, composta por profissionais das áreas de Nutrição, Serviço Social e Ciências Agrárias.
-* Pagamento aos agricultores familiares: serviço operacionalizado pelo Banestes, considerando o encerramento do contrato em 06/03/2029.
-* Recursos orçamentários: disponibilidade de recursos para manutenção da estrutura operacional, tecnológica e administrativa do Programa.
-* Governança: formalização da composição da Comissão Gestora do CDA, visando ao fortalecimento da gestão e do acompanhamento do Programa.
+- Infraestrutura tecnológica: acompanhamento do desenvolvimento do novo SisCDA pelo PRODEST, incluindo testes, validação de funcionalidades e migração de dados.
+- Suporte técnico: necessidade de profissionais especializados em Tecnologia da Informação para apoiar o desenvolvimento, a implantação e a manutenção dos sistemas.
+- Manutenção do sistema atual: continuidade dos serviços de manutenção corretiva, preventiva e evolutiva do SisCDA até a conclusão da transição, considerando o encerramento do contrato em 03/07/2027.
+- Equipe técnica: manutenção de equipe multidisciplinar, composta por profissionais das áreas de Nutrição, Serviço Social e Ciências Agrárias.
+- Pagamento aos agricultores familiares: serviço operacionalizado pelo Banestes, considerando o encerramento do contrato em 06/03/2029.
+- Recursos orçamentários: disponibilidade de recursos para manutenção da estrutura operacional, tecnológica e administrativa do Programa.
+- Governança: formalização da composição da Comissão Gestora do CDA, visando ao fortalecimento da gestão e do acompanhamento do Programa.
 
 
 <<<
 
-== Programa de Aquisição de Alimentos (PAA)
+== Programa de Aquisição de Alimentos - PAA
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
@@ -124,29 +124,29 @@ A adesão municipal ocorre por meio de editais, conforme a disponibilidade orça
 
 Foi realizado processo de adesão e seleção de municípios capixabas para execução do PAA, na modalidade Compra com Doação Simultânea. O resultado oficial apresentou 22 municípios selecionados, além de municípios classificados como suplentes.
 
-* 22 municípios selecionados;
-* Cariacica, Cachoeiro de Itapemirim e Vitória: R$ 300 mil previstos para cada município;
-* Demais municípios selecionados: R$ 100 mil previstos para cada um;
-* R$ 2.877.306,69 disponibilizados no edital, incluindo reserva de R$ 77.306,69 para utilização emergencial ou suplementar;
-* Termo de adesão encerrado.
+- 22 municípios selecionados;
+- Cariacica, Cachoeiro de Itapemirim e Vitória: R$ 300 mil previstos para cada município;
+- Demais municípios selecionados: R$ 100 mil previstos para cada um;
+- R$ 2.877.306,69 disponibilizados no edital, incluindo reserva de R$ 77.306,69 para utilização emergencial ou suplementar;
+- Termo de adesão encerrado.
 
 2025 – 2026 - Edital Estadual nº 001/2025
 
 A SETADES publicou novo edital de adesão em novembro de 2025, estabelecendo a continuidade da cooperação com o MDS.
 
-* R$ 3.207.760,14 previstos para execução;
-* 10 municípios habilitados
-* Valor por município a ser executado durante a vigência do PAA: R$320.776,00 (trezentos e vinte mil, setecentos e setenta e seis reais).
-* 10 municípios selecionados e 9 executando o Programa PAA;
-* Previsão de execução por 12 meses após a validação da proposta, prorrogáveis por igual período;
-* Pagamento dos agricultores familiares diretamente pelo MDS;
-* Acompanhamento, monitoramento e prestação de contas coordenadas pela SETADES/GSAN.
+- R$ 3.207.760,14 previstos para execução;
+- 10 municípios habilitados
+- Valor por município a ser executado durante a vigência do PAA: R$320.776,00 (trezentos e vinte mil, setecentos e setenta e seis reais).
+- 10 municípios selecionados e 9 executando o Programa PAA;
+- Previsão de execução por 12 meses após a validação da proposta, prorrogáveis por igual período;
+- Pagamento dos agricultores familiares diretamente pelo MDS;
+- Acompanhamento, monitoramento e prestação de contas coordenadas pela SETADES/GSAN.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-* Disponibilidade orçamentária: a continuidade e a ampliação do Programa dependem dos recursos financeiros disponibilizados pelo MDS.
-* Equipe técnica e gestão operacional: necessidade de profissional técnico exclusivo para a gestão do Programa, responsável pela articulação com os municípios, organização das propostas e acompanhamento da execução no SISPAA.
-* Adesão ao SISAN: a ampliação da participação dos municípios no PAA também depende da adesão ao Sistema Nacional de Segurança Alimentar e Nutricional (SISAN).
+- Disponibilidade orçamentária: a continuidade e a ampliação do Programa dependem dos recursos financeiros disponibilizados pelo MDS.
+- Equipe técnica e gestão operacional: necessidade de profissional técnico exclusivo para a gestão do Programa, responsável pela articulação com os municípios, organização das propostas e acompanhamento da execução no SISPAA.
+- Adesão ao SISAN: a ampliação da participação dos municípios no PAA também depende da adesão ao Sistema Nacional de Segurança Alimentar e Nutricional (SISAN).
 
 <<<
 
@@ -233,19 +233,19 @@ Entre 2023 e 2026, foram ofertados três cursos de formação continuada: “A P
 
 A execução das ações foi formalizada por meio dos seguintes instrumentos:
 
-* Termo de Cooperação Técnica nº 001/2023 (Processo nº 2023-3DF2R), com vigência de maio de 2023 a maio de 2025.
-* Termo de Cooperação Técnica nº 002/2025 (Processo nº 2025-T139M), com vigência de abril de 2025 a dezembro de 2026.
+- Termo de Cooperação Técnica nº 001/2023 (Processo nº 2023-3DF2R), com vigência de maio de 2023 a maio de 2025.
+- Termo de Cooperação Técnica nº 002/2025 (Processo nº 2025-T139M), com vigência de abril de 2025 a dezembro de 2026.
 
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-* Formalização da parceria: celebração de novo instrumento de cooperação técnica entre a SETADES e a ESESP para continuidade das ações formativas.
-* Corpo docente: contratação de profissional qualificado para ministrar os cursos previstos.
+- Formalização da parceria: celebração de novo instrumento de cooperação técnica entre a SETADES e a ESESP para continuidade das ações formativas.
+- Corpo docente: contratação de profissional qualificado para ministrar os cursos previstos.
 
 
 <<<
 
-== Manutenção Corretiva, Preventiva e Evolutiva do Sistema SisCDA (Contrato nº 2025.000022.47101.01 – Form's Informática LTDA)
+== Manutenção Corretiva, Preventiva e Evolutiva do Sistema SisCDA
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
@@ -253,21 +253,20 @@ Contratação de empresa especializada para prestação de serviços contínuos 
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-* Suporte técnico: atendimento às demandas operacionais e resolução de falhas identificadas durante a utilização do sistema.
-* Monitoramento: acompanhamento do funcionamento da plataforma, com identificação e correção de inconsistências.
-* Atualizações: implementação de ajustes e melhorias nas funcionalidades, conforme as necessidades da gestão estadual e municipal do Programa.
-* Continuidade operacional: suporte à utilização do sistema para registro, acompanhamento e controle dos Planos de Trabalho, aquisições, doações, estoques e pagamentos aos agricultores familiares.
-
+- Suporte técnico: atendimento às demandas operacionais e resolução de falhas identificadas durante a utilização do sistema.
+- Monitoramento: acompanhamento do funcionamento da plataforma, com identificação e correção de inconsistências.
+- Atualizações: implementação de ajustes e melhorias nas funcionalidades, conforme as necessidades da gestão estadual e municipal do Programa.
+- Continuidade operacional: suporte à utilização do sistema para registro, acompanhamento e controle dos Planos de Trabalho, aquisições, doações, estoques e pagamentos aos agricultores familiares.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-* Transição tecnológica: acompanhamento do desenvolvimento e da implantação do novo SisCDA pelo PRODEST, incluindo testes, validação das funcionalidades e migração dos dados.
-* Continuidade da manutenção: necessidade de manutenção e suporte técnico do sistema atual durante o período de transição, considerando o encerramento do contrato em 03/07/2027.
-* Suporte especializado: disponibilidade de profissionais de Tecnologia da Informação para acompanhamento técnico, resolução de inconsistências e apoio à implantação do novo sistema.
+- Transição tecnológica: acompanhamento do desenvolvimento e da implantação do novo SisCDA pelo PRODEST, incluindo testes, validação das funcionalidades e migração dos dados.
+- Continuidade da manutenção: necessidade de manutenção e suporte técnico do sistema atual durante o período de transição, considerando o encerramento do contrato em 03/07/2027.
+- Suporte especializado: disponibilidade de profissionais de Tecnologia da Informação para acompanhamento técnico, resolução de inconsistências e apoio à implantação do novo sistema.
 
 <<<
 
-== Execução Operacional do Pagamento aos Agricultores Beneficiados do Programa CDA (Contrato nº 2024.000004.47101.01 – BANESTES)
+== Execução Operacional do Pagamento aos Agricultores Beneficiados do Programa CDA
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
@@ -275,10 +274,10 @@ Contratação do Banco do Estado do Espírito Santo – BANESTES – para atuar 
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-* Recebimento, processamento e retorno do arquivo de cadastro bancário e abertura de conta de pagamento.
-* Emissão do cartão magnético bancário para os agricultores do Programa CDA.
-* Recebimento, processamento e retorno do arquivo de crédito bancário e disponibilização dos valores em conta bancária .
-* Disponibilização de saque avulso.
+- Recebimento, processamento e retorno do arquivo de cadastro bancário e abertura de conta de pagamento.
+- Emissão do cartão magnético bancário para os agricultores do Programa CDA.
+- Recebimento, processamento e retorno do arquivo de crédito bancário e disponibilização dos valores em conta bancária .
+- Disponibilização de saque avulso.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.

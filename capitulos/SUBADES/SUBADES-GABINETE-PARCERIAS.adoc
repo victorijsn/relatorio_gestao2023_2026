@@ -1,0 +1,44 @@
+= Gestão de Parcerias com Organizações da Sociedade Civil
+
+.Identificação da Unidade
+[cols="1,3", options="header"]
+|===
+| Campo | Preenchimento
+| *Subsecretaria* | SUBADES – Subsecretaria de Estado de Assistência e Desenvolvimento Social
+| *Gerência ou setor* | Gabinete SUBADES
+| *Responsável* | Euriana Sartorio Rangel (chefe de gabinete)
+| *Contato* | subades@setades.es.gov.br Telefone: (27) 3636-6881
+|===
+
+'''
+
+== 1. Descrição
+// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+Os Termos de Fomento e os Termos de Colaboração são instrumentos jurídicos utilizados pela Administração Pública para formalizar parcerias com Organizações da Sociedade Civil - OSCs, visando à consecução de finalidades de interesse público e recíproco, mediante a execução de atividades ou projetos previamente estabelecidos, com transferência de recursos financeiros, conforme disposto na Lei Federal nº 13.019/2014.
+
+Essas parcerias têm como objetivo fortalecer a atuação conjunta entre o Poder Público e as organizações da sociedade civil na implementação de ações, projetos e serviços de relevância social, contribuindo para o atendimento das demandas da população e o desenvolvimento das políticas públicas.
+
+Atualmente temos na SUBADES:
+
+- Termo de Fomento: utilizado quando a proposta de parceria é apresentada pela própria OSC, para a execução de projetos ou atividades de interesse público e recíproco, por meio de emendas parlamentares estaduais.
+- Termo de Colaboração: utilizado quando a proposta da parceria é concebida pela Administração Pública, para a execução de projetos ou atividades de interesse público e recíproco, por meio de EDITAL.
+
+== 2. Entregas realizadas no mandato (2023 a 2026)
+// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+Foram analisadas e/ou continuam em análise ou acompanhamento uma média de 655 processos administrativos de termos de fomento no período de 2023 a 2026; vale ressaltar que é uma ação contínua advindas de emendas parlamentares estaduais e federais.
+
+Relacionado aos termos de colaboração advindo de Edital estão em curso neste ano de 2026 o total de 99 processos autuados.
+
+Servidores envolvidos:
+
+- 07 (sete)  para os termos de fomento (acompanhamento em todas as fases da parceria (mérito – parecer técnico, aditivos, apostilamentos, monitoramentos e prestação de contas final);
+- 01 (um) para os termos de colaboração (acompanhamento em todas as fases da parceria (mérito – parecer técnico, aditivos, apostilamentos, monitoramentos e prestação de contas final).
+
+== 3. Desafios para a continuidade da ação
+// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+- Operacionais: elevado volume de processos administrativos, que demandam acompanhamento, monitoramento, aditivos, apostilamentos e análise de prestações de contas;
+- Pessoal: quantitativo insuficiente de servidores diante da demanda de trabalho, considerando a complexidade das atividades e a necessidade de profissionais com conhecimento técnico sobre a Lei Federal nº 13.019/2014, o que pode comprometer a celeridade das análises e o cumprimento dos prazos.
+
+Dessa forma, é de fundamental importância garantir a continuidade da equipe técnica, o fortalecimento da capacidade operacional do setor, a qualificação permanente dos servidores e o aprimoramento dos recursos tecnológicos, visando assegurar maior eficiência, transparência e efetividade na gestão das parcerias com as Organizações da Sociedade Civil.
+
+<<<

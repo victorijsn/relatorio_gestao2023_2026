@@ -1,13 +1,14 @@
-= Gerência do Sistema Único de Assistência Social (GSUAS)
+= GSUAS - Gerência do Sistema Único de Assistência Social
 
 .Identificação da Unidade
 [cols="1,3", options="header"]
 |===
 | Campo | Preenchimento
-| *Subsecretaria* | Subsecretaria de Estado de Assistência e Desenvolvimento Social (SUBADES)
-| *Gerência ou setor* | Gerência do Sistema Único de Assistência Social (GSUAS)
-| *Responsável* | Quécia Cristina De Abreu (Gerente)
-| *Contato* | _A preencher (e-mail institucional e telefone/ramal)_
+| *Subsecretaria* | SUBADES - Subsecretaria de Estado de Assistência e Desenvolvimento Social
+| *Gerência ou setor* | GSUAS - Gerência do Sistema Único de Assistência Social
+| *Responsável* | Quécia Cristina de Abreu (Gerente)
+| *Contato* | quecia.cristina@setades.es.gov.br / Telefone: (27) 3636-6852
+
 |===
 
 '''
@@ -16,94 +17,144 @@
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
+Transferência regular, automática e obrigatória de recursos do Fundo Estadual de Assistência Social (FEAS) aos Fundos Municipais de Assistência Social - FMAS dos 78 municípios capixabas, realizada desde 2011, para o custeio dos benefícios eventuais e dos serviços socioassistenciais continuados. Os recursos são organizados em três blocos de financiamento: Benefícios Eventuais, Proteção Social Básica e Proteção Social Especial.
+
+O cofinanciamento é pactuado anualmente na Comissão Intergestores Bipartite - CIB/ES, aprovado pelo Conselho Estadual de Assistência Social - CEAS/ES e transferido em três parcelas, mediante apresentação de Plano de Ação e prestação de contas pelos municípios.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
+A gestão estadual realiza, anualmente, os procedimentos de pactuação, aprovação e publicação dos valores do cofinanciamento, conforme os instrumentos normativos de cada exercício:
+
+.Evolução do Cofinanciamento Estadual
+[cols="1,2,1,1", options="header"]
+|===
+| *Exercício*	| *Regulamentação*	| *Valor previsto (R$)*	| *Prazo do Plano de Ação*
+| 2023	| CIB/ES nº 235/2023; CEAS/ES nº 578/2023; Portaria nº 011-S, de 27/01/2023	| 90.457.665,00	| 15/05/2023
+| 2024	| CIB/ES nº 247/2024; CEAS/ES nº 619/2024; Portaria nº 019-S, de 20/02/2024	| 92.801.769,00	| 31/05/2024
+| 2025	| CIB/ES nº 258/2025; CEAS/ES nº 684/2025; Portaria nº 035-S, de 14/04/2025	| 99.441.140,00	| 30/06/2025
+| 2026	| CIB/ES nº 264/2026; CEAS/ES nº 721/2026; Portaria nº 019-S, de 05/03/2026	| 103.067.084,00	| 15/07/2026
+|===
+
+A Gerência do Sistema Único de Assistência Social - GSUAS presta orientações aos municípios sobre a elaboração dos Planos de Ação, os termos de aceite de expansão e a prestação de contas. Em conjunto com a Coordenação do Fundo Estadual de Assistência Social - CFEAS, acompanha a análise das prestações de contas municipais.
+
+Como instrumentos de orientação, foram elaboradas a Nota Técnica SETADES/GSUAS nº 001/2025 e a cartilha sobre a utilização dos recursos do FEAS pelos FMAS, produzida pela CFEAS e revisada pela GSUAS.
+
+Entre 2023 e 2026, o valor anual previsto para o cofinanciamento cresceu aproximadamente 13,9%, totalizando R$385.767.658,00 no período, com abrangência dos 78 municípios. O Bloco da Proteção Social Especial concentrou a maior parcela dos recursos em 2023, 2024 e 2025, com valores de R$60,6 milhões, R$62,7 milhões e R$67,5 milhões, respectivamente.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+O calendário de apresentação dos Planos de Ação sofreu alterações ao longo do período, passando de 15 de maio, em 2023, para 15 de julho, em 2026. Além disso, a regulamentação de 2025 demandou a revogação de duas portarias anteriores (nº 020-S e nº 033-S), indicando a necessidade de aprimorar o planejamento e a organização dos procedimentos normativos.
+
+Destacam-se, ainda, a necessidade de antecipar e estabilizar o calendário anual de pactuação, assegurar a regularidade da prestação de contas municipal, considerando sua vinculação à liberação da terceira parcela, e garantir previsibilidade orçamentária e financeira ao FEAS.
 
 <<<
 
-== Aprimoramento da Gestão e apoio técnico aos municípios
+== Educação Permanente: Aprimoramento da Gestão e Apoio Técnico aos Municípios
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
+Ação contínua de orientação, monitoramento e assessoramento técnico aos órgãos gestores da assistência social dos 78 municípios capixabas, abrangendo o planejamento, a execução e a prestação de contas dos recursos, bem como a organização e o aprimoramento da gestão municipal do SUAS.
+
+O apoio técnico contempla, entre outros procedimentos, o preenchimento do Censo SUAS, dos Planos de Ação e dos Demonstrativos no SUASweb e a utilização dos demais sistemas da Rede SUAS. Também compreende as responsabilidades da gestão estadual na elaboração do Plano de Ação e da prestação de contas dos recursos federais transferidos pelo Fundo Nacional de Assistência Social - FNAS ao FEAS, submetidos à apreciação do CEAS/ES.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
+Conforme informações do Censo SUAS 2025 – Gestão Estadual, foram realizadas ações de apoio técnico aos municípios em diferentes formatos, incluindo encontros presenciais e remotos, assessoramento individualizado, seminários, visitas técnicas, videoconferências, monitoramento com periodicidade mínima anual, orientações técnicas e produção de materiais informativos.
+
+No âmbito do planejamento estadual, destaca-se a elaboração do Plano Estadual de Assistência Social 2024–2027, aprovado pelo CEAS/ES por meio da Resolução nº 650.
+
+A GSUAS também produziu orientações técnicas destinadas às gestões municipais, entre elas a Nota Técnica nº 001/2025, que trata de pleitos, suplementações e indicações de repasse de recursos do FEAS.
+
+Essas iniciativas contribuem para o fortalecimento das capacidades institucionais dos municípios, a qualificação dos procedimentos de gestão e a regularidade da execução e da prestação de contas dos recursos destinados à política de assistência social.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+De acordo com o Censo SUAS 2025, o Estado não pactuou Plano de Apoio Técnico aos municípios para o exercício de 2025 e não dispõe de sistema específico para acompanhamento dos Planos Municipais de Assistência Social. O levantamento também registra que a última atualização da Lei Estadual de regulamentação do SUAS ocorreu em 2018.
+
+Nesse contexto, destacam-se como desafios a pactuação de um plano anual de apoio técnico, a estruturação de mecanismos de acompanhamento dos planos municipais e a atualização da legislação estadual do SUAS. Também se evidencia a necessidade de formalizar a área de Regulação do SUAS, cuja atuação ocorre atualmente de maneira informal.
 
 <<<
 
-== Fortalecimento das instâncias de pactuação e controle social (CIB/ES e CEAS/ES)
+== Fortalecimento das Instâncias de Pactuação e Controle Social (CIB/ES e CEAS/ES)
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
+A ação compreende o suporte técnico e administrativo ao funcionamento da Comissão Intergestores Bipartite (CIB/ES) e do Conselho Estadual de Assistência Social (CEAS/ES), instâncias fundamentais para a pactuação, deliberação e controle social da política de assistência social no Espírito Santo.
+
+As atividades envolvem a organização das reuniões, a elaboração de resoluções e portarias, o encaminhamento dos atos para publicação e a articulação das pautas relacionadas à gestão e à execução do SUAS no âmbito estadual.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
+Entre as principais entregas, destaca-se o suporte aos processos anuais de pactuação e aprovação do cofinanciamento estadual da assistência social, conforme os valores e instrumentos normativos apresentados na ação de Cofinanciamento Estadual dos Benefícios Eventuais e Serviços Socioassistenciais Continuados.
+
+Em 2026, também foi aprovado repasse excepcional de R$80.000,00 para o custeio de benefícios eventuais no município de Mimoso do Sul, por meio da Resolução CEAS/ES nº 723/2026.
+
+Segundo o Censo SUAS 2025, a CIB/ES estabelece calendário anual de reuniões, tendo realizado quatro reuniões em 2024 e quatro em 2025. Suas resoluções são divulgadas no sítio eletrônico da Secretaria. No âmbito do controle social, destaca-se a aprovação do Plano Estadual de Assistência Social 2024–2027 pelo CEAS/ES.
+
+O funcionamento das instâncias de pactuação e controle social assegura espaços institucionais de diálogo entre a gestão estadual e as gestões municipais, além da participação do controle social nas decisões relativas à política de assistência social.
+
+As pactuações anuais realizadas na CIB/ES e as deliberações do CEAS/ES constituem a base institucional e normativa para a organização do cofinanciamento estadual e para o acompanhamento de sua execução.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+Manter a regularidade das reuniões e o cumprimento dos calendários pactuados, assegurar o suporte técnico e administrativo necessário ao funcionamento das instâncias e aprimorar os fluxos de elaboração, publicação e divulgação dos atos normativos.
+
+Também é importante fortalecer a articulação entre a gestão estadual, os municípios e o controle social, de modo a qualificar as discussões e as deliberações sobre o planejamento, o financiamento e a execução da política de assistência social.
 
 <<<
 
-== Rede SUAS
+== Gestão do Trabalho e Educação Permanente do Sistema Único de Assistência Social - SUAS
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
+A ação tem como objetivo promover a formação e a qualificação continuada dos trabalhadores, gestores e conselheiros do Sistema Único de Assistência Social (SUAS), contribuindo para o aprimoramento da gestão e da oferta dos serviços socioassistenciais.
+
+A estratégia é desenvolvida em parceria com a Escola de Serviço Público do Espírito Santo - ESESP e contempla três frentes: o Programa CapacitaSUAS, com formações de curta duração, oficinas e capacitações; a oferta de curso de pós-graduação lato sensu em Assistência Social; e a disponibilização de cursos autoinstrucionais em plataforma de educação a distância (EAD). A política estadual conta ainda com o Núcleo de Educação Permanente do SUAS - NUEP, formalmente implantado, como instância de apoio à organização e ao desenvolvimento das ações formativas.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
+Em 2026, o Programa CapacitaSUAS passou a ser executado por meio do Termo de Cooperação nº 001/2026, com vigência de 12/03/2026 a 12/03/2027, prevendo a realização de três cursos presenciais e a disponibilização de 140 vagas.
+
+A GSUAS também conduz o processo de reabertura dos cursos auto instrucionais na plataforma da ESESP, ampliando as possibilidades de acesso dos trabalhadores às ações de formação. Segundo o Censo SUAS 2025, foram capacitados:
+
+- 2.005 trabalhadores municipais em atividades presenciais e 269 em modalidades híbrida ou a distância;
+- 119 trabalhadores estaduais em atividades presenciais e 86 em modalidades híbrida ou a distância;
+- 23 conselheiros estaduais em atividades presenciais e 18 em modalidades híbrida ou a distância.
+
+Em relação à formação em nível de pós-graduação, o curso previsto no Termo de Cooperação nº 002/2024 não foi executado. Os recursos disponibilizados em 2024 não puderam ser utilizados em 2025 em razão da mudança de exercício financeiro e foram devolvidos ao término da vigência do instrumento, em 17/10/2025. As ações de formação contribuem para a qualificação dos trabalhadores e gestores do SUAS, fortalecendo as capacidades técnicas das equipes municipais e estaduais e apoiando a implementação da Política Nacional de Educação Permanente do SUAS.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+Um dos principais desafios é compatibilizar os cronogramas de execução das ações formativas com o exercício financeiro e os prazos necessários à tramitação dos processos administrativos. Essa dificuldade também motivou o adiamento da terceira etapa do CapacitaSUAS, inicialmente prevista para o final de 2026.
+
+Destacam-se, ainda, a retomada da oferta de pós-graduação por meio de novo instrumento de cooperação, a sistematização do Plano Estadual de Educação Permanente do SUAS, a formalização da área de Gestão do Trabalho, que atualmente funciona de maneira informal, e a criação de uma mesa de negociação permanente, ainda inexistente segundo o Censo SUAS 2025.
 
 <<<
 
-== Gestão do Trabalho e Educação Permanente do SUAS
+== Revista do SUAS ES e Mostra da Revista
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
+A Revista do SUAS ES é uma publicação institucional da SETADES destinada à sistematização e divulgação de experiências, práticas e reflexões relacionadas à gestão e à oferta dos serviços socioassistenciais no Espírito Santo.
+
+A Mostra da Revista constitui o espaço de apresentação pública das experiências selecionadas, sendo realizada em conjunto com a publicação. Ambas possuem periodicidade anual e são destinadas a trabalhadores, gestores e conselheiros do SUAS, além do público em geral.
+
+A iniciativa busca valorizar o trabalho desenvolvido pelas equipes municipais e estaduais, registrar a memória da política de assistência social no Espírito Santo e promover a troca de experiências entre os municípios.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
+A primeira edição da Mostra da Revista foi realizada em 2025, constituindo um espaço de divulgação e compartilhamento de experiências desenvolvidas no âmbito do SUAS capixaba.
+
+Em 2026, a GSUAS conduz a organização da segunda edição da iniciativa, que prevê a realização da Mostra e a publicação da revista em 01/12/2026.
+
+A Revista do SUAS ES e a Mostra da Revista contribuem para dar visibilidade às experiências municipais e estaduais, valorizar o trabalho dos profissionais e fortalecer a identidade do SUAS no Espírito Santo.
+
+A iniciativa também favorece a circulação de conhecimentos e a troca de práticas entre as equipes, permitindo o compartilhamento de experiências que podem subsidiar o aprimoramento da gestão e dos serviços socioassistenciais.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+Garantir a periodicidade anual da revista e da mostra, estruturar e manter um fluxo contínuo de submissão e avaliação dos trabalhos e ampliar a participação dos municípios.
 
-<<<
-
-== Revista do SUAS ES
-
-=== 1. Descrição
-// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-_Texto pendente de envio pela área técnica._
-
-=== 2. Entregas realizadas no mandato (2023 a 2026)
-// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-_Texto pendente de envio pela área técnica._
-
-=== 3. Desafios para a continuidade da ação
-// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-_Texto pendente de envio pela área técnica._
+Também se destacam a necessidade de compatibilizar os prazos de produção e editoração com o calendário anual, bem como assegurar recursos financeiros para a publicação e a realização do evento.
 
 <<<
