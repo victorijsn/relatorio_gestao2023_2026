@@ -16,7 +16,7 @@
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-O HUB SETADES é o portal de gestão do conhecimento da secretaria. Reúne, em um único ambiente, informações sobre as competências dos setores, atribuições dos servidores, formando uma base de conhecimento da secretaria que facilita a ambientação de novos servidores e a organização do trabalho. A ferramenta atende continuamente as áreas internas e possui arquitetura modular, permitindo a incorporação de novos módulos conforme as demandas institucionais.
+O HUB-SETADES é o portal de gestão do conhecimento da secretaria. Reúne, em um único ambiente, informações sobre as competências dos setores, atribuições dos servidores, formando uma base de conhecimento da secretaria que facilita a ambientação de novos servidores e a organização do trabalho. A ferramenta atende continuamente as áreas internas e possui arquitetura modular, permitindo a incorporação de novos módulos conforme as demandas institucionais.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
@@ -40,7 +40,7 @@ Outro ponto de atenção é a necessidade de disponibilidade de servidor com qua
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-O Sistema de Gestão de Eventos da SETADES centraliza todo o ciclo das ações de capacitação e encontros da secretaria, desde o planejamento até a emissão de certificados. A plataforma oferece como grande benefício o cadastro único para participantes em todos os eventos da instituição, além de padronizar fluxos, otimizar aprovações e ampliar a divulgação, resolvendo a sobreposição de agendas sem comprometer a autonomia das áreas.
+O https://eventos-setades.vercel.app/[Sistema de Gestão de Eventos da SETADES] centraliza todo o ciclo das ações de capacitação e encontros da secretaria, desde o planejamento até a emissão de certificados. A plataforma oferece como grande benefício o cadastro único para participantes em todos os eventos da instituição, além de padronizar fluxos, otimizar aprovações e ampliar a divulgação, resolvendo a sobreposição de agendas sem comprometer a autonomia das áreas.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
@@ -142,7 +142,7 @@ Para a continuidade da iniciativa, o principal desafio reside na evolução téc
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-Esta iniciativa corresponde ao trabalho de planejamento estratégico e acompanhamento de projetos no âmbito da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social - SETADES. O objetivo principal é organizar, orientar e monitorar as ações e os projetos desenvolvidos pelas diversas áreas do órgão, garantindo que as metas voltadas para a assistência social, para o trabalho e para a segurança alimentar sejam planejadas e executadas de forma estruturada. Por meio de apoio metodológico contínuo, a equipe orienta os gestores na definição de objetivos claros, prazos e formas de medição dos resultados, promovendo momentos periódicos de avaliação para melhorar o ritmo das entregas e a qualidade dos serviços prestados à população.
+Esta iniciativa corresponde ao trabalho de https://setades.es.gov.br/institucional/planejamento-estrategico[planejamento estratégico] e acompanhamento de projetos no âmbito da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social - SETADES. O objetivo principal é organizar, orientar e monitorar as ações e os projetos desenvolvidos pelas diversas áreas do órgão, garantindo que as metas voltadas para a assistência social, para o trabalho e para a segurança alimentar sejam planejadas e executadas de forma estruturada. Por meio de apoio metodológico contínuo, a equipe orienta os gestores na definição de objetivos claros, prazos e formas de medição dos resultados, promovendo momentos periódicos de avaliação para melhorar o ritmo das entregas e a qualidade dos serviços prestados à população.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.

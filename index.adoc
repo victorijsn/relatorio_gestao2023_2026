@@ -17,6 +17,9 @@ v1.0, 2026: Consolidação Quadrienal das Áreas Técnicas
 :pdf-theme: tema/setades-theme.yml
 :pdf-fontsdir: tema/fonts
 :title-logo-image: image:tema/Brasão Setades.png[pdfwidth=5.5cm,align=center]
+:capa-sobretitulo: RELATÓRIO DE GESTÃO
+:capa-titulo: Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social – 2023 a 2026
+:capa-subtitulo: Dezembro de 2026
 :imagesdir: .
 
 // =============================================================================
