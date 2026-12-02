@@ -20,7 +20,7 @@ font:
       bold: OpenSans-Bold.ttf
       bold_italic: OpenSans-BoldItalic.ttf
     OpenSansSemiBold:
-      normal: OpenSans-SemiBold.ttf
+      normal: OpenSans-Semibold.ttf
       italic: OpenSans-SemiBoldItalic.ttf
       bold: OpenSans-Bold.ttf
       bold_italic: OpenSans-BoldItalic.ttf

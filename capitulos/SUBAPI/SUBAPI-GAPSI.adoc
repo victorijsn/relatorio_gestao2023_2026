@@ -12,58 +12,39 @@
 
 '''
 
-== Projeto Brinquedopraça – Edital 2025
+[[projeto-brinquedopraca]]
+== Projeto Brinquedopraça
 
 === 1. Descrição
-// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-O Projeto Brinquedopraça 2025, financiado pelo Fundo Estadual de Combate e Erradicação da Pobreza - FUNCOP, promove a implantação de espaços públicos de lazer infantil, seguros e inclusivos, destinados às crianças, especialmente na primeira infância, e às suas famílias.
 
-A iniciativa é executada por edital, com acompanhamento contínuo, mediante aquisição centralizada dos kits de equipamentos pela SETADES e preparação das áreas físicas pelos municípios habilitados.
+O Projeto Brinquedopraça, financiado pelo Fundo Estadual de Combate e Erradicação da Pobreza - FUNCOP, promove a implantação de espaços públicos de lazer infantil, seguros e inclusivos, destinados às crianças, especialmente na primeira infância, e às suas famílias.
+
+A SUBAPI realiza o acompanhamento contínuo da execução física. No Edital SETADES nº 06/2021, os municípios receberam recursos do FUNCOP para estruturar os espaços e adquirir os brinquedos, cabendo aos beneficiários a aplicação dos recursos e a prestação de contas. Em 2025, a SETADES passou a adquirir os kits de equipamentos de forma centralizada, cabendo aos municípios habilitados a preparação das áreas físicas.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
-// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-Em 2025, foi implantado um novo modelo de execução do Projeto Brinquedopraça, com a centralização da aquisição dos equipamentos pela SETADES, resultando na habilitação de 66 municípios e 116 locais para implantação dos espaços de lazer infantil.
 
-Até novembro de 2026, foram concluídas 14 Brinquedopraças, com outras sete em execução, totalizando 21 equipamentos concluídos ou em execução, distribuídos em 12 municípios capixabas.
+Durante o mandato, foram realizados os repasses aos 22 municípios habilitados no Edital SETADES nº 06/2021. O edital de 2025 habilitou 66 municípios e 116 locais para implantação dos espaços de lazer infantil.
 
-A perspectiva para o encerramento de 2026 é alcançar 25 Brinquedopraças entregues, condicionada à conclusão das etapas contratuais e operacionais.
+.Situação das Brinquedopraças em novembro de 2026
+[cols="3,2,2",options="header"]
+|===
+|Edital |Concluídas |Em execução
+|SETADES nº 06/2021 |14 |8
+|2025 |14 |7
+|*Total* |*28* |*15*
+|===
+
+As 14 unidades concluídas pelo edital de 2021 correspondem a aproximadamente 64% do total previsto. Quatro delas foram concluídas em 2026, nos municípios de Baixo Guandu, Guaçuí, Irupi e Montanha. Pelo edital de 2025, os 21 equipamentos concluídos ou em execução estão distribuídos em 12 municípios capixabas.
 
 Essas entregas contribuem para a ampliação da oferta de espaços públicos seguros e inclusivos, promovendo o direito ao brincar, a convivência comunitária e o desenvolvimento integral das crianças, especialmente na primeira infância.
 
 === 3. Desafios para a continuidade da ação
-// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-Os principais desafios para a continuidade do Projeto Brinquedopraça estão relacionados à adequação das áreas destinadas à instalação dos equipamentos, incluindo a execução dos serviços de infraestrutura de responsabilidade dos municípios, bem como à conclusão dos procedimentos licitatórios e administrativos necessários à implantação do projeto.
 
-Considerando a projeção de entregas até o encerramento do exercício de 2026, estima-se uma demanda remanescente de 91 locais habilitados. Alguns municípios solicitaram prorrogação dos prazos para a conclusão dos serviços de adequação das áreas destinadas à instalação dos equipamentos, com cronogramas distintos, que, em determinados casos, se estendem até o segundo semestre de 2027.
+* *Adequação das áreas.* A instalação dos equipamentos depende dos serviços de infraestrutura de responsabilidade dos municípios. No edital de 2025, alguns municípios solicitaram prorrogação dos prazos, com cronogramas que, em determinados casos, se estendem até o segundo semestre de 2027.
+* *Contratos e recursos.* No edital de 2021, persistem dificuldades relacionadas aos procedimentos licitatórios municipais, à elevação dos custos de materiais, serviços e mão de obra, à necessidade de complementação dos recursos com aportes próprios e à descontinuidade de contratos.
+* *Acompanhamento das obras.* No edital de 2021, a prioridade é acompanhar a conclusão dos oito equipamentos em execução, atualizar os cronogramas e registros físicos e acompanhar as providências municipais. A conclusão, inicialmente projetada para o encerramento de 2026, depende da regularização administrativa e contratual e da disponibilidade de recursos complementares, respeitadas as responsabilidades municipais e as competências dos setores de prestação de contas.
+* *Previsão de entregas.* No edital de 2025, a perspectiva é alcançar 25 Brinquedopraças entregues até o encerramento de 2026, condicionada à conclusão das etapas contratuais e operacionais. Considerando essa projeção, estima-se uma demanda remanescente de 91 locais habilitados.
 
-Como perspectiva de continuidade, destaca-se a aprovação da Proposta Orçamentária para o exercício de 2027, contemplando o Projeto Brinquedopraça, por meio da Resolução CA/ES nº 93, de 21/10/2025, no âmbito do Fundo Estadual de Combate e Erradicação da Pobreza - FUNCOP.
-
-<<<
-
-== Projeto Brinquedopraça – Edital SETADES nº 06/2021
-
-=== 1. Descrição
-// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-O Projeto Brinquedopraça, no âmbito do Edital SETADES nº 06/2021, destina-se à implantação de espaços públicos de lazer infantil nos municípios habilitados, beneficiando crianças, famílias e comunidades.
-
-A iniciativa é executada por edital, com transferência de recursos do FUNCOP aos municípios para estruturação dos espaços e aquisição de brinquedos, cabendo aos beneficiários a aplicação dos recursos e a prestação de contas. A SUBAPI realiza o acompanhamento contínuo da execução física.
-
-=== 2. Entregas realizadas no mandato (2023 a 2026)
-// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-Durante o período de 2023 a 2026, foram realizados os repasses de recursos aos 22 municípios habilitados no Edital SETADES nº 06/2021, destinados à implantação das Brinquedopraças e à aquisição de equipamentos.
-
-Até novembro de 2026, foram concluídas quatorze Brinquedopraças, correspondendo a aproximadamente 64% do total previsto, permanecendo oito em execução.
-
-Somente em 2026, foram concluídas quatro Brinquedopraças, nos municípios de Baixo Guandu, Guaçuí, Irupi e Montanha.
-
-Essas entregas representam a ampliação da oferta de espaços públicos de lazer, convivência comunitária e promoção do desenvolvimento integral das crianças, especialmente na primeira infância.
-
-=== 3. Desafios para a continuidade da ação
-// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-Persistem dificuldades relacionadas aos procedimentos licitatórios municipais, à elevação dos custos de materiais, serviços e mão de obra, à necessidade de complementação dos recursos com aportes próprios, à descontinuidade de contratos, dentre outros.
-
-A prioridade é acompanhar a conclusão dos oito equipamentos em execução, atualizar os cronogramas e registros físicos e acompanhar as providências municipais.
-
-A conclusão, inicialmente projetada para o encerramento de 2026, depende da regularização administrativa e contratual e da disponibilidade de recursos complementares, respeitadas as responsabilidades municipais e as competências dos setores de prestação de contas.
+Como perspectiva de continuidade, destaca-se a aprovação da Proposta Orçamentária para o exercício de 2027, contemplando o Projeto Brinquedopraça, por meio da Resolução CA/ES nº 93, de 21/10/2025, no âmbito do FUNCOP.
 
 <<<

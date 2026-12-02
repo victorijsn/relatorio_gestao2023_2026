@@ -12,6 +12,7 @@
 
 '''
 
+[[bolsa-capixaba]]
 == Programa Bolsa Capixaba
 
 === 1. Descrição
@@ -30,6 +31,7 @@ O principal desafio consiste na implementação do novo modelo do Bolsa Capixaba
 
 <<<
 
+[[vale-gas]]
 == Programa Vale Gás Capixaba
 
 === 1. Descrição

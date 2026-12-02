@@ -58,15 +58,21 @@ Também é essencial assegurar a manutenção contínua e suporte técnico espec
 
 <<<
 
+[[caderno-incluir]]
 == Caderno Teórico Metodológico para a Superação da Pobreza Extrema - Incluir 2.0
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-O "https://setades.es.gov.br/incluir20[Caderno Teórico Metodológico]" constitui um instrumento de referência para a orientação e organização do Programa Estadual de Superação da Pobreza Extrema - INCLUIR 2.0, coordenado pela SETADES. O documento apresenta os fundamentos conceituais e as diretrizes de atuação do Programa, estruturado a partir de uma abordagem multidimensional da pobreza e da articulação de ações em quatro eixos: Acompanhamento Familiar e Acesso aos Serviços Socioassistenciais (PAIF/SUAS); Transferência de Renda (Projeto Bolsa Capixaba e Vale Gás Capixaba); Segurança Alimentar e Nutricional (Programa Compra Direta de Alimentos); e Inclusão Produtiva, Promoção do Trabalho e Economia Solidária.
+O "https://setades.es.gov.br/incluir20[Caderno Teórico Metodológico]" constitui um instrumento de referência para a orientação e organização do Programa Estadual de Superação da Pobreza Extrema - INCLUIR 2.0, coordenado pela SETADES. O documento apresenta os fundamentos conceituais e as diretrizes de atuação do Programa, estruturado a partir de uma abordagem multidimensional da pobreza e da articulação de ações em quatro eixos:
+
+* Acompanhamento Familiar e Acesso aos Serviços Socioassistenciais (PAIF/SUAS);
+* Transferência de Renda (Projeto <<bolsa-capixaba,Bolsa Capixaba>> e <<vale-gas,Vale Gás Capixaba>>);
+* Segurança Alimentar e Nutricional (<<compra-direta,Programa Compra Direta de Alimentos>>);
+* Inclusão Produtiva, Promoção do Trabalho e Economia Solidária.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-Entre as principais entregas, destaca-se a elaboração e o lançamento do Caderno Teórico-Metodológico, consolidando a abordagem multidimensional da pobreza como referência para a organização e o desenvolvimento do Programa. Também foram realizados ciclos de debates sobre vulnerabilidades sociais, ampliando a discussão sobre os fatores que condicionam a pobreza e as estratégias para seu enfrentamento. No âmbito do fortalecimento da Proteção Social Básica, houve continuidade do repasse de recursos do Fundo Estadual de Assistência Social - FEAS para apoiar a atuação das equipes municipais do PAIF.
+Entre as principais entregas, destaca-se a elaboração e o lançamento do Caderno Teórico-Metodológico, consolidando a abordagem multidimensional da pobreza como referência para a organização e o desenvolvimento do Programa. Também foram realizados ciclos de debates sobre vulnerabilidades sociais, ampliando a discussão sobre os fatores que condicionam a pobreza e as estratégias para seu enfrentamento. No âmbito do fortalecimento da Proteção Social Básica, houve continuidade do repasse de recursos do Fundo Estadual de Assistência Social - FEAS para apoiar a atuação das equipes municipais do PAIF. Ver <<equipes-incluir,cofinanciamento das equipes complementares do Incluir>>.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.

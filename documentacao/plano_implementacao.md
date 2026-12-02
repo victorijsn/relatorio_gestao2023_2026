@@ -59,7 +59,7 @@ flowchart LR
 RelatorioGestao_2023a2026/
 ├── index.adoc                                  # Documento mestre que concatena todo o relatório
 ├── compilar.ps1                                # Script PowerShell para converter .docx (opcional) e gerar o PDF
-├── LEIAME.adoc                                 # Guia de uso do projeto e instruções para as áreas
+├── README.adoc                                 # Guia de uso do projeto e instruções para as áreas
 ├── Textos - áreas/                             # Pasta para depósito dos arquivos .docx recebidos das gerências
 ├── tema/
 │   ├── Brasão Setades.png                      # Logomarca institucional (já existente)
@@ -217,12 +217,12 @@ Script Python que monitora a pasta `Textos - áreas/`. Quando uma gerência depo
 2. Identifica cada bloco de **Parte 1: Relato da ação** e extrai o título da ação e as respostas dos itens **1. Descrição resumida**, **2. Entregas realizadas no mandato (2023 a 2026)** e **3. Desafios para a continuidade da ação** (incluindo listas e tabelas internas, se houver).
 3. Atualiza automaticamente o arquivo `.adoc` correspondente em `capitulos/<SUBSECRETARIA>/`, preservando a formatação AsciiDoc e as quebras de página.
 
-#### [NEW] `compilar.ps1` e `LEIAME.adoc`
+#### [NEW] `compilar.ps1` e `README.adoc`
 - `compilar.ps1`: Script único em PowerShell que:
   1. Opcionalmente roda `python scripts/converter_docx_para_adoc.py` para importar novos `.docx` da pasta `Textos - áreas/`.
   2. Executa `asciidoctor-pdf index.adoc -o dist/Relatorio_Gestao_SETADES_2023_2026.pdf`.
   3. Valida se o PDF foi gerado sem avisos de fontes ou referências quebradas.
-- `LEIAME.adoc`: Documentação clara explicando o fluxo de trabalho para a equipe organizadora e prazos/diretrizes citados no Modelo do Texto.
+- `README.adoc`: Documentação clara explicando o fluxo de trabalho para a equipe organizadora e prazos/diretrizes citados no Modelo do Texto.
 
 ---
 
