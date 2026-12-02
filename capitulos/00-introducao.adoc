@@ -37,8 +37,8 @@ Além de documentar as realizações do período, o relatório busca contribuir 
 
 | *SUBAAD*
 | Subsecretaria de Estado para Assuntos Administrativos
-| 3
-| 3
+| 5
+| 7
 
 | *SUBGEP*
 | Subsecretaria de Estado de Gestão de Programas e Projetos
@@ -47,8 +47,8 @@ Além de documentar as realizações do período, o relatório busca contribuir 
 
 | *TOTAL*
 | *5 Subsecretarias*
-| *17*
-| *68*
+| *19*
+| *71*
 |===
 
 <<<

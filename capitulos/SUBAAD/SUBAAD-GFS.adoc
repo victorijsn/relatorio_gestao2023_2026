@@ -16,11 +16,33 @@
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+A iniciativa compreende a organização e a consolidação das informações institucionais, orçamentárias, financeiras e contábeis da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social - SETADES, com a finalidade de subsidiar a elaboração e o encaminhamento da prestação de contas anual ao Tribunal de Contas do Estado do Espírito Santo - TCEES, em atendimento às exigências legais e normativas do órgão de controle externo.
 
+O processo envolve a participação das unidades administrativas e técnicas da Secretaria no fornecimento de informações sobre a execução orçamentária e financeira, os resultados das políticas públicas, as ações desenvolvidas e os investimentos realizados. Nesse contexto, o Núcleo de Avaliação e Gestão da Informação - NAGI atua na articulação com as áreas, na padronização da coleta, na sistematização dos dados e na elaboração do Relatório de Gestão destinado ao TCEES, em integração com os setores responsáveis pelas informações contábeis e financeiras.
+
+A prestação de contas possui periodicidade anual e constitui instrumento de transparência, controle e demonstração da aplicação dos recursos públicos e dos resultados alcançados pela gestão.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+No período de 2023 a 2026, foram desenvolvidas ações de organização e consolidação das informações necessárias à prestação de contas anual da SETADES, com articulação entre as unidades administrativas e técnicas para reunir dados sobre a execução das políticas públicas, os resultados institucionais e a aplicação dos recursos.
 
+Entre as principais entregas, destacam-se:
+
+- Elaboração e consolidação dos Relatórios de Gestão destinados ao TCEES, reunindo informações das diferentes áreas da Secretaria.
+- Estruturação de roteiros e orientações para padronizar a coleta e a apresentação das informações institucionais.
+- Articulação com gerências, subsecretarias e unidades administrativas para levantamento, conferência e validação dos dados encaminhados.
+- Sistematização de informações sobre ações, programas, projetos, resultados e investimentos realizados nas áreas de assistência social, trabalho e renda e desenvolvimento social.
+- Integração das informações de gestão com os dados orçamentários, financeiros e contábeis fornecidos pelas unidades responsáveis, contribuindo para a consistência do conjunto documental da prestação de contas.
+- Transmissão dos arquivos e relatórios exigidos na prestação de contas pela plataforma CIDADES do TCEES.
+
+O trabalho contribuiu para organizar o fluxo interno de informações e fortalecer a capacidade da Secretaria de demonstrar suas realizações e a aplicação dos recursos públicos e fazer as correções de relatórios e arquivos perante o órgão de controle externo quando necessário.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+Um dos principais desafios é consolidar um acervo institucional centralizado, atualizado e de fácil consulta, que permita reunir informações e documentos produzidos pelas diferentes áreas da Secretaria. Nesse sentido, o HUB-SETADES representa uma iniciativa com potencial para apoiar a gestão do conhecimento, preservar registros institucionais e reduzir a dispersão de informações e o retrabalho nos processos de prestação de contas.
+
+Também é necessário aprimorar os fluxos de coleta, conferência e validação dos dados, com definição de responsabilidades e prazos internos para cada unidade, de modo a evitar a concentração das demandas no período imediatamente anterior ao envio da prestação de contas.
+
+Outro desafio consiste em fortalecer a integração entre as informações gerenciais, orçamentárias, financeiras e contábeis, assegurando consistência entre os resultados apresentados e os registros oficiais. A institucionalização de procedimentos permanentes de registro e atualização das informações é fundamental para conferir maior agilidade, qualidade e segurança ao processo.
+
+<<<

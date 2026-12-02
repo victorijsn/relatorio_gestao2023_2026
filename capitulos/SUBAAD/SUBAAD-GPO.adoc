@@ -6,7 +6,7 @@
 | Campo | Preenchimento
 | *Subsecretaria* | Subsecretaria de Estado para Assuntos Administrativos (SUBAAD)
 | *Gerência ou setor* | Grupo de Planejamento e Orçamento (GPO)
-| *Responsável* | Maurício de Oliveira Silva Filho (Chefe de grupo)
+| *Responsável* | Maurício de Oliveira Silva Filho (Chefe de Grupo)
 | *Contato* | gpo@setades.es.gov.br / Telefone: (27) 3636-6834
 |===
 
@@ -16,28 +16,74 @@
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+A iniciativa compreende a elaboração da proposta orçamentária setorial da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social - SETADES, com a estimativa dos recursos necessários à manutenção das atividades administrativas e à execução das políticas, programas e ações sob sua responsabilidade para o exercício financeiro seguinte.
 
+O processo envolve o levantamento e a consolidação das necessidades orçamentárias das unidades da Secretaria, a definição das programações de despesas e o encaminhamento das informações à Secretaria de Estado de Economia e Planejamento - SEP, secretaria responsável pela coordenação e consolidação da proposta orçamentária em nível estadual. A proposta integra o Projeto de Lei Orçamentária Anual - PLOA, posteriormente submetido à apreciação da Assembleia Legislativa.
+
+A elaboração ocorre anualmente, em consonância com as diretrizes orçamentárias e com os programas e objetivos estabelecidos no Plano Plurianual - PPA.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+No período de 2023 a 2026, a programação orçamentária estadual foi formalizada por meio das respectivas Leis Orçamentárias Anuais, que contemplam as dotações destinadas à SETADES e às políticas públicas sob sua responsabilidade.
 
+Como principais entregas institucionais, destacam-se:
+
+- Elaboração e encaminhamento anual das demandas orçamentárias setoriais da SETADES, para subsidiar a composição dos projetos de leis orçamentárias estaduais;
+- Participação na definição e organização das programações de despesas necessárias à manutenção administrativa e à execução das políticas estaduais de trabalho, assistência social e desenvolvimento social;
+- Formalização das leis orçamentárias referentes aos exercícios de 2023, 2024, 2025 e 2026, com a publicação dos respectivos demonstrativos de receitas, despesas e dotações por órgão e unidade orçamentária;
+- Disponibilização pública dos instrumentos orçamentários, permitindo o acompanhamento da previsão e da execução dos recursos destinados à Secretaria.
+
+Sobre a evolução do orçamento da SETADES, houve crescimento contínuo entre 2023 e 2026, passando de R$ 179,30 mi para R$ 245,73 milhões. No período, o acréscimo nominal foi de R$ 66,432,881,00, equivalente a 37,05%. Em relação à execução, o valor liquidado passou de R$ 204,34 mi em 2023 para R$ 214,48 mi em 2026, uma variação nominal de 4,96% no período, conforme tabela abaixo.
+
+.Indicadores de execução orçamentária
+[cols="1,1,1,1", options="header"]
+|===
+| Ano | Empenhado / autorizado	| Liquidado / autorizado	| Autorizado
+| 2023 | 	92,57%	| 86,55% | R$ 236.107.696,77
+| 2024 | 	89,59%	| 85,62%	| R$ 215.902.579,35
+| 2025 | 	85,21%	| 78,47%	| R$ 243.161.106,56
+| 2026 | 	83,39%	| 78,21%	| R$ 274.243.184,62
+|===
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+Entre os principais desafios estão o aprimoramento da integração entre o planejamento das políticas públicas e a programação orçamentária, de modo que as necessidades das áreas técnicas sejam identificadas e dimensionadas com antecedência.
+
+Também se destacam a compatibilização das demandas setoriais com os limites fiscais e a disponibilidade de recursos, a qualificação das estimativas de custos e a melhoria da articulação entre as unidades técnicas e as áreas responsáveis pelo planejamento e orçamento. Outro aspecto relevante é o acompanhamento da execução orçamentária ao longo do exercício, permitindo identificar necessidades de ajustes e subsidiar decisões sobre a alocação dos recursos.
 
 
 == Coordenação da elaboração do Plano Plurianual (PPA) da Secretaria
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+A iniciativa compreende a participação da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social - SETADES na elaboração, revisão e acompanhamento do Plano Plurianual - PPA, instrumento de planejamento governamental de médio prazo que estabelece diretrizes, objetivos, programas, indicadores, ações e metas da Administração Pública Estadual para um período de quatro anos.
+
+No âmbito da SETADES, o processo envolve a identificação das prioridades das políticas de trabalho, assistência social e desenvolvimento social, a sistematização das propostas das unidades técnicas e a definição de objetivos, produtos e metas físicas e financeiras, em articulação com a Secretaria de Estado de Economia e Planejamento - SEP, responsável pela coordenação do planejamento estadual.
+
+O PPA orienta a elaboração das Leis de Diretrizes Orçamentárias - LDO e das Leis Orçamentárias Anuais - LOA, permitindo relacionar as prioridades das políticas públicas à programação orçamentária e ao acompanhamento de sua execução.
 
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+No período, destaca-se a participação da SETADES na elaboração do Plano Plurianual 2024–2027, instituído pela Lei Estadual nº 11.955, de 14 de novembro de 2023, que organizou os programas, objetivos, indicadores, ações, produtos e metas da Administração Pública Estadual para o quadriênio.
 
+Entre as principais entregas, destacam-se:
+
+- Sistematização das propostas das áreas técnicas da SETADES para composição do PPA 2024–2027, contemplando as políticas estaduais de trabalho, assistência social e desenvolvimento social;
+- Inclusão de programas finalísticos sob responsabilidade da Secretaria, entre eles o Programa 0039 – Promoção, Defesa e Atendimento dos Direitos da Criança e do Adolescente; o Programa 0191 – Fortalecimento do Sistema Único de Assistência Social; e o Programa 0026 – INCLUIR;
+- Definição de objetivos, públicos prioritários, indicadores de resultado, ações orçamentárias, produtos e metas físicas regionalizadas para os programas sob responsabilidade da SETADES;
+- Previsão de recursos globais de R$485,1 milhões para o Programa de Fortalecimento do SUAS e de R$322,5 milhões para o Programa INCLUIR, no quadriênio 2024–2027;
+
+Estabelecimento de referências para o monitoramento e a avaliação dos programas, incluindo o acompanhamento da execução física e financeira das ações e a elaboração de relatórios anuais de avaliação.
+
+A participação da Secretaria nesse processo contribuiu para formalizar as prioridades setoriais no planejamento governamental e estabelecer referências para a programação orçamentária e o acompanhamento das políticas públicas ao longo do quadriênio.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+Entre os principais desafios estão o fortalecimento da integração entre o planejamento estratégico da Secretaria e os instrumentos de planejamento governamental, assegurando que os programas e as metas do PPA representem as prioridades e as necessidades das políticas públicas sob responsabilidade da SETADES.
 
+Também se destacam a qualificação dos indicadores e das metas físicas e financeiras, o aprimoramento dos mecanismos de monitoramento da execução e a articulação permanente entre as áreas técnicas e a unidade responsável pelo planejamento e orçamento.
+
+Para o próximo ciclo governamental, será necessário organizar antecipadamente a elaboração do novo PPA, com diagnóstico das políticas, avaliação dos resultados do plano vigente e definição de prioridades, considerando a capacidade de execução, a disponibilidade orçamentária e as demandas identificadas nos territórios.
 
 <<<

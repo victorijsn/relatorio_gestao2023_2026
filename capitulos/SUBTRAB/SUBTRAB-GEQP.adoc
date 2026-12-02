@@ -7,7 +7,7 @@
 | *Subsecretaria* | SUBTRAB - Subsecretaria de Trabalho, Emprego e Geração de Renda
 | *Gerência ou setor* | GEQP - Gerência de Emprego e Qualificação Profissional
 | *Responsável* | José Carlos Gomes Ferreira (Gerente)
-| *Contato* | subtrab@setades.es.gov.br Telefone: (27) 3636-6816
+| *Contato* | subtrab@setades.es.gov.br / Telefone: (27) 3636-6816
 |===
 
 '''
@@ -16,7 +16,7 @@
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-A ação CAPAZ Indústria de Base tem como objetivo promover a qualificação social e profissional, prioritariamente de pessoas em situação de vulnerabilidade social, para ampliar suas oportunidades de inserção no mercado de trabalho, especialmente em ocupações relacionadas à indústria de base.
+A ação CAPAZ - Indústria de Base tem como objetivo promover a qualificação social e profissional, prioritariamente de pessoas em situação de vulnerabilidade social, para ampliar suas oportunidades de inserção no mercado de trabalho, especialmente em ocupações relacionadas à indústria de base.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
@@ -32,11 +32,9 @@ Na reunião extraordinária do FUNCOP, realizada em 18 de novembro de 2026, foi 
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-Concluir, em 2027, as quatro turmas remanescentes da oferta de 2026.
-
-Acompanhar a execução e a certificação dos participantes, buscando ampliar a conclusão dos cursos.
-
-Assegurar recursos e planejamento para a continuidade da oferta de qualificação profissional, considerando as demandas territoriais e do mercado de trabalho.
+- Concluir, em 2027, as quatro turmas remanescentes da oferta de 2026.
+- Acompanhar a execução e a certificação dos participantes, buscando ampliar a conclusão dos cursos.
+- Assegurar recursos e planejamento para a continuidade da oferta de qualificação profissional, considerando as demandas territoriais e do mercado de trabalho.
 
 <<<
 
@@ -60,12 +58,9 @@ As discussões e os diagnósticos produzidos no âmbito do OTES subsidiaram a id
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-Consolidar a produção e a sistematização de dados e diagnósticos sobre o mercado de trabalho estadual.
-
-Dar continuidade aos seminários regionais e ampliar a participação de instituições, setores produtivos e representações territoriais.
-
-Encaminhar ao CETER/ES, até o final de fevereiro de 2027, a prestação de contas do PAS referente ao assessoramento estatístico do OTES, para apreciação do Conselho.
-
-Acompanhar a análise, pelo Ministério do Trabalho e Emprego, da prestação de contas do PAS do CAPAZ Indústria de Base, já aprovada pelo CETER/ES por meio da Resolução nº 042, de 28 de novembro de 2025, e encaminhada tempestivamente ao Ministério.
+- Consolidar a produção e a sistematização de dados e diagnósticos sobre o mercado de trabalho estadual.
+- Dar continuidade aos seminários regionais e ampliar a participação de instituições, setores produtivos e representações territoriais.
+- Encaminhar ao CETER/ES, até o final de fevereiro de 2027, a prestação de contas do PAS referente ao assessoramento estatístico do OTES, para apreciação do Conselho.
+- Acompanhar a análise, pelo Ministério do Trabalho e Emprego, da prestação de contas do PAS do CAPAZ Indústria de Base, já aprovada pelo CETER/ES por meio da Resolução nº 042, de 28 de novembro de 2025, e encaminhada tempestivamente ao Ministério.
 
 <<<

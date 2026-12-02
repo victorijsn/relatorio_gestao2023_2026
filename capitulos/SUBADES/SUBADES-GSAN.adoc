@@ -13,7 +13,7 @@
 
 '''
 
-== Fortalecimento do Sistema de Segurança Segurança Alimentar e Nutricional - SISAN
+== Fortalecimento do Sistema de Segurança Alimentar e Nutricional - SISAN
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
@@ -29,12 +29,12 @@ Implementar, coordenar e fortalecer os componentes do Sistema de Segurança Alim
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-* Expansão do SISAN: ampliação da adesão dos municípios capixabas, considerando que ainda há municípios sem adesão ao Sistema.
-* Fortalecimento institucional: apoio à estruturação e ao funcionamento efetivo das instâncias municipais de SAN, especialmente COMSEA, CAISAN e instrumentos de planejamento.
-* Articulação intersetorial: manutenção e fortalecimento da atuação integrada entre os órgãos estaduais e municipais e a participação da sociedade civil.
-* Capacidade técnica e operacional: disponibilidade de equipe técnica e recursos para assessoramento aos municípios, acompanhamento das ações e monitoramento da política estadual.
-* Planejamento e monitoramento: continuidade da implementação e do acompanhamento das metas e iniciativas previstas no II PLANSAN-ES.
-* Realização da VIII Conferência Estadual de SAN: previsão de recursos no PLOA 2027 para contratação dos serviços necessários à organização e realização da próxima Conferência Estadual de Segurança Alimentar e Nutricional.
+* *Expansão do SISAN:* ampliação da adesão dos municípios capixabas, considerando que ainda há municípios sem adesão ao Sistema.
+* *Fortalecimento institucional:* apoio à estruturação e ao funcionamento efetivo das instâncias municipais de SAN, especialmente COMSEA, CAISAN e instrumentos de planejamento.
+* *Articulação intersetorial:* manutenção e fortalecimento da atuação integrada entre os órgãos estaduais e municipais e a participação da sociedade civil.
+* *Capacidade técnica e operacional:* disponibilidade de equipe técnica e recursos para assessoramento aos municípios, acompanhamento das ações e monitoramento da política estadual.
+* *Planejamento e monitoramento:* continuidade da implementação e do acompanhamento das metas e iniciativas previstas no II PLANSAN-ES.
+* *Realização da VIII Conferência Estadual de SAN:* previsão de recursos no PLOA 2027 para contratação dos serviços necessários à organização e realização da próxima Conferência Estadual de Segurança Alimentar e Nutricional.
 
 <<<
 
@@ -53,12 +53,12 @@ Em 2023, o Programa Compra Direta de Alimentos (CDA) passou a utilizar o Sistema
 
 A primeira comercialização no novo formato foi iniciada em 2024. Em dezembro de 2025, o CDA foi premiado na 1ª edição do Prêmio Brasil Sem Fome, promovido pelo Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS), na categoria Boas Práticas de Combate à Fome e Promoção da Segurança Alimentar e Nutricional. Em 2026, o Programa conta com 66 municípios em execução.
 
-A seguir, apresentam-se os dados consolidados do Relatório de Execução do CDA, com os principais resultados e indicadores do período de 2023 a 2026.3.
+A seguir, apresentam-se os dados consolidados do Relatório de Execução do CDA, com os principais resultados e indicadores do período de 2023 a 2026.
 
 .Execução do programa CDA entre 2023 a 2026
 [cols="1,1,1,1,1,1"]
 |===
-|Itens apurados | Total geral |2023 |2024 |2025 |2026
+|Itens apurados | Total geral |2023 |2024 |2025 |2026 footnote:[Valores até outubro de 2026]
 
 |Municípios aderidos
 |73
@@ -75,15 +75,15 @@ A seguir, apresentam-se os dados consolidados do Relatório de Execução do CDA
 |3.689
 
 |Recursos pagos R$
-|17.710.214,67
-|-
+|27.083.499,83
+|9.373.285,16
 |3.131.276,46
 |6.658.035,69
 |7.920.902,52
 
 |Alimentos adquiridos (KG)
-|2.104.188,81
-|-
+|2.620.025,12
+|515.836,31
 |394.992,55
 |824.369,98
 |884.826,28
@@ -100,9 +100,9 @@ A seguir, apresentam-se os dados consolidados do Relatório de Execução do CDA
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-- Infraestrutura tecnológica: acompanhamento do desenvolvimento do novo SisCDA pelo PRODEST, incluindo testes, validação de funcionalidades e migração de dados.
-- Suporte técnico: necessidade de profissionais especializados em Tecnologia da Informação para apoiar o desenvolvimento, a implantação e a manutenção dos sistemas.
-- Manutenção do sistema atual: continuidade dos serviços de manutenção corretiva, preventiva e evolutiva do SisCDA até a conclusão da transição, considerando o encerramento do contrato em 03/07/2027.
+- *Infraestrutura tecnológica:* acompanhamento do desenvolvimento do novo SisCDA pelo PRODEST, incluindo testes, validação de funcionalidades e migração de dados.
+- *Suporte técnico:* necessidade de profissionais especializados em Tecnologia da Informação para apoiar o desenvolvimento, a implantação e a manutenção dos sistemas.
+- *Manutenção do sistema atual:* continuidade dos serviços de manutenção corretiva, preventiva e evolutiva do SisCDA até a conclusão da transição, considerando o encerramento do contrato em 03/07/2027.
 - Equipe técnica: manutenção de equipe multidisciplinar, composta por profissionais das áreas de Nutrição, Serviço Social e Ciências Agrárias.
 - Pagamento aos agricultores familiares: serviço operacionalizado pelo Banestes, considerando o encerramento do contrato em 06/03/2029.
 - Recursos orçamentários: disponibilidade de recursos para manutenção da estrutura operacional, tecnológica e administrativa do Programa.
