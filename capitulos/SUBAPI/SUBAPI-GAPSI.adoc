@@ -1,0 +1,69 @@
+= GAPSI - Gerência de Articulação com Projetos Sociais Intersetoriais
+
+.Identificação da Unidade
+[cols="1,3", options="header"]
+|===
+| Campo | Preenchimento
+| *Subsecretaria* | SUBAPI – Subsecretaria de Articulação de Políticas Intersetoriais
+| *Gerência ou setor* | GAPSI - Gerência de Articulação com Projetos Sociais Intersetoriais
+| *Responsável* | Jean Darkisson Matos Brandão (Gerente)
+| *Contato* | jeanbrandao@setades.gov.es.br Telefone: (27) 3636-6882
+|===
+
+'''
+
+== Projeto Brinquedopraça – Edital 2025
+
+=== 1. Descrição
+// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+O Projeto Brinquedopraça 2025, financiado pelo Fundo Estadual de Combate e Erradicação da Pobreza - FUNCOP, promove a implantação de espaços públicos de lazer infantil, seguros e inclusivos, destinados às crianças, especialmente na primeira infância, e às suas famílias.
+
+A iniciativa é executada por edital, com acompanhamento contínuo, mediante aquisição centralizada dos kits de equipamentos pela SETADES e preparação das áreas físicas pelos municípios habilitados.
+
+=== 2. Entregas realizadas no mandato (2023 a 2026)
+// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+Em 2025, foi implantado um novo modelo de execução do Projeto Brinquedopraça, com a centralização da aquisição dos equipamentos pela SETADES, resultando na habilitação de 66 municípios e 116 locais para implantação dos espaços de lazer infantil.
+
+Até novembro de 2026, foram concluídas 14 Brinquedopraças, com outras sete em execução, totalizando 21 equipamentos concluídos ou em execução, distribuídos em 12 municípios capixabas.
+
+A perspectiva para o encerramento de 2026 é alcançar 25 Brinquedopraças entregues, condicionada à conclusão das etapas contratuais e operacionais.
+
+Essas entregas contribuem para a ampliação da oferta de espaços públicos seguros e inclusivos, promovendo o direito ao brincar, a convivência comunitária e o desenvolvimento integral das crianças, especialmente na primeira infância.
+
+=== 3. Desafios para a continuidade da ação
+// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+Os principais desafios para a continuidade do Projeto Brinquedopraça estão relacionados à adequação das áreas destinadas à instalação dos equipamentos, incluindo a execução dos serviços de infraestrutura de responsabilidade dos municípios, bem como à conclusão dos procedimentos licitatórios e administrativos necessários à implantação do projeto.
+
+Considerando a projeção de entregas até o encerramento do exercício de 2026, estima-se uma demanda remanescente de 91 locais habilitados. Alguns municípios solicitaram prorrogação dos prazos para a conclusão dos serviços de adequação das áreas destinadas à instalação dos equipamentos, com cronogramas distintos, que, em determinados casos, se estendem até o segundo semestre de 2027.
+
+Como perspectiva de continuidade, destaca-se a aprovação da Proposta Orçamentária para o exercício de 2027, contemplando o Projeto Brinquedopraça, por meio da Resolução CA/ES nº 93, de 21/10/2025, no âmbito do Fundo Estadual de Combate e Erradicação da Pobreza - FUNCOP.
+
+<<<
+
+== Projeto Brinquedopraça – Edital SETADES nº 06/2021
+
+=== 1. Descrição
+// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+O Projeto Brinquedopraça, no âmbito do Edital SETADES nº 06/2021, destina-se à implantação de espaços públicos de lazer infantil nos municípios habilitados, beneficiando crianças, famílias e comunidades.
+
+A iniciativa é executada por edital, com transferência de recursos do FUNCOP aos municípios para estruturação dos espaços e aquisição de brinquedos, cabendo aos beneficiários a aplicação dos recursos e a prestação de contas. A SUBAPI realiza o acompanhamento contínuo da execução física.
+
+=== 2. Entregas realizadas no mandato (2023 a 2026)
+// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+Durante o período de 2023 a 2026, foram realizados os repasses de recursos aos 22 municípios habilitados no Edital SETADES nº 06/2021, destinados à implantação das Brinquedopraças e à aquisição de equipamentos.
+
+Até novembro de 2026, foram concluídas quatorze Brinquedopraças, correspondendo a aproximadamente 64% do total previsto, permanecendo oito em execução.
+
+Somente em 2026, foram concluídas quatro Brinquedopraças, nos municípios de Baixo Guandu, Guaçuí, Irupi e Montanha.
+
+Essas entregas representam a ampliação da oferta de espaços públicos de lazer, convivência comunitária e promoção do desenvolvimento integral das crianças, especialmente na primeira infância.
+
+=== 3. Desafios para a continuidade da ação
+// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+Persistem dificuldades relacionadas aos procedimentos licitatórios municipais, à elevação dos custos de materiais, serviços e mão de obra, à necessidade de complementação dos recursos com aportes próprios, à descontinuidade de contratos, dentre outros.
+
+A prioridade é acompanhar a conclusão dos oito equipamentos em execução, atualizar os cronogramas e registros físicos e acompanhar as providências municipais.
+
+A conclusão, inicialmente projetada para o encerramento de 2026, depende da regularização administrativa e contratual e da disponibilidade de recursos complementares, respeitadas as responsabilidades municipais e as competências dos setores de prestação de contas.
+
+<<<

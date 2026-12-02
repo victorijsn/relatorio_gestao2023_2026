@@ -1,0 +1,83 @@
+= Gabinete SUBADES
+
+.Identificação da Unidade
+[cols="1,3", options="header"]
+|===
+| Campo | Preenchimento
+| *Subsecretaria* | SUBADES – Subsecretaria de Estado de Assistência e Desenvolvimento Social
+| *Gerência ou setor* | Gabinete SUBADES
+| *Responsável* | Juliane de Araújo Barroso (Assessora Técnica)
+| *Contato* | juliane.barroso@setades.es.gov.br Telefone: (27) 3636-6867
+|===
+
+'''
+
+== Comissão Temporária de Aperfeiçoamento do Programa Estadual de Superação da Pobreza Extrema - Programa Incluir 2.0
+
+=== 1. Descrição
+// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+Instituída em 23 de outubro de 2026, por meio da Portaria nº 095-S, a Comissão Temporária de Aperfeiçoamento do Programa INCLUIR 2.0 tem como finalidade coordenar e articular o planejamento de estratégias e ações voltadas ao aprimoramento do Programa.
+
+O acompanhamento e o monitoramento do Programa no ciclo recente fundamentam-se nos desdobramentos da Avaliação Executiva conduzida pelo Tribunal de Contas do Estado do Espírito Santo - TCEES, em parceria com a Fundação Getulio Vargas - FGV CLEAR. A avaliação estabeleceu uma matriz de oito recomendações estruturantes (R1 a R8), voltadas ao aprimoramento do diagnóstico multidimensional, à revisão do modelo lógico, ao redesenho da matriz de indicadores e à institucionalização da governança intersetorial.
+
+A Comissão é composta por representantes da SETADES, vinculados à Subsecretaria de Assistência e Desenvolvimento Social - SUBADES e ao Núcleo de Avaliação e Gestão da Informação - NAGI. Possui reuniões quinzenais e prazo inicial de funcionamento de 12 meses, prorrogável.
+
+=== 2. Entregas realizadas no mandato (2023 a 2026)
+// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+Realização de reuniões internas de alinhamento e planejamento das ações de aperfeiçoamento do Programa.
+
+Articulação com o Instituto Jones dos Santos Neves (IJSN) para elaboração de minuta de Acordo de Cooperação Técnica voltado à construção do Diagnóstico de Pobreza Multidimensional.
+
+Elaboração de proposta para instituição do Comitê Gestor Estadual do Programa, conforme recomendações do TCEES.
+
+Elaboração de minutas e documentos técnicos relacionados à organização e ao aprimoramento da governança do Programa.
+
+=== 3. Desafios para a continuidade da ação
+// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+Assegurar a continuidade dos trabalhos da Comissão e o acompanhamento das oito recomendações estabelecidas na Avaliação Executiva.
+
+Instituir o Comitê Gestor Intersetorial do Programa INCLUIR 2.0, fortalecendo a participação e a corresponsabilidade das diferentes políticas públicas envolvidas.
+
+Superar as dificuldades de diálogo e articulação intersetorial, especialmente quanto ao alinhamento de responsabilidades, à pactuação de compromissos e à integração das áreas envolvidas.
+
+Avançar na definição e validação dos indicadores de pobreza multidimensional e na estruturação do diagnóstico estadual.
+
+Dar continuidade às articulações institucionais necessárias à implementação das recomendações e ao aprimoramento do modelo de gestão do Programa.
+
+<<<
+
+== Acompanhamento do Acordo Judicial para Reparação Integral e Definitiva Relativa ao Rompimento da Barragem de Fundão/MG - Novo Acordo Rio Doce
+
+=== 1. Descrição
+// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+Em 25 de outubro de 2024 foi assinado o Acordo Judicial para Reparação Integral e Definitiva relativa ao rompimento da Barragem de Fundão/MG, homologado pelo Supremo Tribunal Federal em 06 de novembro do mesmo ano, relativo aos danos ocasionados pelo rompimento da barragem de Fundão/MG, ocorrido em novembro de 2015. O referido Acordo estabeleceu o pagamento total de R$100 bilhões destinado a novos recursos a serem pagos aos entes públicos que aderiram à pactuação.
+
+Em dezembro/2024 o Governo do Estado criou a Secretaria de Recuperação do Rio Doce – SERD, com a finalidade de apoiar a execução, coordenar, orientar, monitorar, fiscalizar o planejamento e a execução dos projetos e ações ligadas à reparação, restauração, compensação dos danos socioambientais e socioeconômicos para fins de cumprimento das obrigações assumidas pelo Estado nos limites do Acordo Judicial, do qual é parte. Para a Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social – SETADES coube, diretamente, o valor total de R$32.000.000,00, em um horizonte de vinte anos, através de repasses anuais, para utilização em ações de Fortalecimento do Sistema Único de Assistência Social - SUAS. A abrangência contempla 11 municípios, sendo eles: Anchieta, Aracruz, Baixo Guandu, Colatina, Conceição da Barra, Fundão, Linhares, Marilândia, São Mateus, Serra, Sooretama.
+
+=== 2. Entregas realizadas no mandato (2023 a 2026)
+// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+Participação na na reunião da Comissão Intergestores Tripartite do Sistema Único de Assistência Social (SUAS) para pactuação do percentual de repasse dos recursos para o Espírito Santo em julho de 2025.
+
+Realização, em parceria com o Governo Federal, o lançamento do Programa de Fortalecimento do Sistema Único de Assistência Social no Rio Doce (ProFort-SUAS) em agosto de 2025 com a participação dos 11 municípios atingidos.
+
+Realização de “Diálogo Instrucional ProfortSUAS – Rio Doce e Plano Municipal de Assistência Social” com os municípios.
+
+Envio de documento subsídios para elaboração dos Planos Municipais de Assistência Social para os municípios.
+
+Parceria com Fundação de Amparo à Pesquisa e Inovação do Espírito Santo (FAPES) e Instituto Jones do Santos Neves (IJSN) para execução do Observatório da Primeira Infância Capixaba - OPIC junho de 2025.
+
+Assinatura dos Termos de Cooperação 008/2025, 009/2025, 010/2025 e 006/2026 com a SERD para construção ou reforma de Centros de Referência de Assistência Social Indígenas e Quilombolas, nos municípios de Aracruz, Conceição da Barra, São Mateus e Linhares respectivamente.
+
+=== 3. Desafios para a continuidade da ação
+// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+Acompanhamento intensivo junto aos municípios para entrega das obras previstas nos Termos de Cooperação.
+
+Criação de Núcleo de acompanhamento do Novo Acordo Rio Doce na SETADES.
+
+Visita em campo nos 11 municípios impactados.
+
+Realização de planejamento a longo prazo com os municípios, focados na reparação justa e integral dos territórios.
+
+Ampliação da cartela de projetos pleiteados junto a SERD com captação de recurso proveniente também do Anexo 12.
+
+<<<

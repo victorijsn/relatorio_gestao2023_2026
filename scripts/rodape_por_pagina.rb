@@ -18,6 +18,13 @@ module SetadesPageFootnotes
   FOOTNOTE_RULE_COLOR = 'CFCFCF'
   FOOTNOTE_SAFETY_PADDING = 4
 
+  def get_entries_for_toc node
+    super.reject do |sect|
+      sect.has_role?('notoc') ||
+        (sect.sectname == 'preface' && sect.title == sect.document.attr('preface-title'))
+    end
+  end
+
   def convert_inline_footnote node
     result = super
     return result if scratch? || !defined?(@rendered_footnotes)

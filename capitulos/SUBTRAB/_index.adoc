@@ -1,0 +1,18 @@
+= Subsecretaria de Estado do Trabalho, Emprego e Geração de Renda (SUBTRAB)
+
+[.introducao]#UNIDADES TÉCNICAS: 2 • AÇÕES E PROCESSOS RELATADOS: 5#
+
+A Subsecretaria de Estado do Trabalho, Emprego e Geração de Renda - SUBTRAB é responsável pela coordenação e execução das políticas estaduais de trabalho, emprego e geração de renda, promovendo ações de intermediação de mão de obra, qualificação profissional, apoio ao trabalhador e incentivo à geração de oportunidades de trabalho e renda.
+
+Integram a sua estrutura a Gerência de Emprego e Qualificação Profissional - GEQP e o Núcleo de Coordenação das Agências do Trabalhador - NCA.
+
+.Quadro Síntese das Unidades e Responsáveis
+[cols="2,2,1", options="header"]
+|===
+| Gerência / Unidade | Responsável | Nº de Ações
+
+| Gerência de Emprego e Qualificação Profissional (GEQP) | José Carlos Gomes Ferreira (Gerente) | 2
+| Núcleo de Coordenação das Agências do Trabalhador (NCA) | Alcemir Luiz do Nascimento (Gerente) | 3
+|===
+
+'''

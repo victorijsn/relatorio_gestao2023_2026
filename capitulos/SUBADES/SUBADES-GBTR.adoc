@@ -1,14 +1,13 @@
-= Gerência de Benefícios e Transferência de Renda (GBTR)
+= GBTR - Gerência de Benefícios e Transferência de Renda
 
 .Identificação da Unidade
 [cols="1,3", options="header"]
 |===
 | Campo | Preenchimento
-| *Subsecretaria* | Subsecretaria de Estado de Assistência e Desenvolvimento Social (SUBADES)
-| *Gerência ou setor* | Gerência de Benefícios e Transferência de Renda (GBTR)
-| *Responsável* | Ricardo Azevedo Masruha (Gerente)
-| *Contato* | ricardo.masruha@setades.es.gov.br / Telefone: (27) 3636-6875
-
+| *Subsecretaria* | SUBADES - Subsecretaria de Estado de Assistência e Desenvolvimento Social
+| *Gerência ou setor* | GBTR - Gerência de Benefícios e Transferência de Renda
+| *Responsável* | Ricardo Azevedo Masruha - Gerente de Benefícios e Transferência de Renda
+| *Contato* | ricardo.masruha@setades.es.gov.br Telefone: (27) 3636-6875
 |===
 
 '''
@@ -17,17 +16,17 @@
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-Programa Estadual criado em 2011, de transferência direta de renda voltado à proteção de famílias em situação de pobreza e vulnerabilidade social.
+O Bolsa Capixaba é um programa estadual de transferência direta de renda, criado em 2011, voltado à proteção de famílias em situação de extrema pobreza. Integra o eixo de transferência de renda do Programa Estadual de Superação da Pobreza Extrema - INCLUIR 2.0, contribuindo para a ampliação da proteção social e a redução das vulnerabilidades econômicas das famílias beneficiárias.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-A GBTR acompanha a execução, realiza apoio técnico aos municípios, conduz estudos e propostas de reformulação do programa, com revisão dos critérios de elegibilidade, aprimoramento da focalização e atenção às famílias com crianças na primeira infância. O trabalho envolve análise de bases cadastrais, adequação normativa e planejamento operacional para a continuidade da concessão.
+A Gerência de Benefícios e Transferência de Renda - GBTR realizou o acompanhamento da execução do programa, o apoio técnico aos municípios e estudos voltados à sua reformulação. O processo envolveu a revisão dos critérios de elegibilidade, o aprimoramento da focalização do benefício e a atenção às famílias com crianças na primeira infância, além da análise de bases cadastrais, adequações normativas e planejamento operacional para a implementação do novo modelo.
 
-O investimento acumulado nos últimos quatro anos supera R$44 milhões. A reformulação busca aumentar a efetividade do gasto e direcionar a proteção às famílias com maior vulnerabilidade.
+No período, o investimento acumulado superou R$44 milhões. As iniciativas de reformulação buscaram aprimorar a efetividade do programa e direcionar a transferência de renda às famílias em situação de maior vulnerabilidade, em consonância com os objetivos do INCLUIR 2.0.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-A implementação do novo modelo do Bolsa Capixaba constitui um dos principais desafios da Gerência, especialmente quanto à publicação dos novos instrumentos normativos, à operacionalização do novo sistema informatizado e à adequação dos procedimentos de seleção e concessão. Destaca-se, ainda, a necessidade de assegurar a disponibilidade e a qualidade das bases cadastrais, bem como a sustentabilidade orçamentária do programa.
+O principal desafio consiste na implementação do novo modelo do Bolsa Capixaba, envolvendo a publicação dos instrumentos normativos, a operacionalização do sistema informatizado e a adequação dos procedimentos de seleção e concessão dos benefícios. Também será necessário assegurar a disponibilidade, a atualização e a qualidade das bases cadastrais, além da sustentabilidade orçamentária do programa e sua articulação com as demais estratégias de enfrentamento da pobreza previstas no INCLUIR 2.0.
 
 <<<
 
@@ -35,17 +34,19 @@ A implementação do novo modelo do Bolsa Capixaba constitui um dos principais d
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-Instituído pela Lei Estadual nº 11.983/2023 e regulamentado pelo Decreto nº 5.591-R/2024, oferece transferência de R$100,00 a cada dois meses às famílias elegíveis, para apoiar o acesso ao gás de cozinha e contribuir para o enfrentamento da insegurança alimentar.
+Instituído pela Lei Estadual nº 11.983/2023 e regulamentado pelo Decreto nº 5.591-R/2024, o Vale Gás Capixaba integra o eixo de Transferência de Renda do Programa Estadual de Superação da Pobreza Extrema - INCLUIR 2.0. Consiste na concessão bimestral de benefício no valor de R$100,00 às famílias elegíveis, com a finalidade de apoiar o acesso ao gás de cozinha e contribuir para o enfrentamento da insegurança alimentar e das vulnerabilidades socioeconômicas.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-A Gerência coordena a seleção de beneficiários, o processamento de informações e o acompanhamento das concessões e pagamentos junto ao agente operador e junto aos municípios. Em 2026, as mudanças na cobertura do Programa Federal Gás do Povo exigiram adequações na identificação das famílias elegíveis e no planejamento da emissão de novos cartões, incluindo providências para continuidade contratual.
+A GBTR é responsável pela coordenação da seleção dos beneficiários, pelo processamento das informações e pelo acompanhamento das concessões e dos pagamentos, em articulação com o agente operador e os municípios.
 
-O programa, operacionalizado desde 2024, registra investimentos próximos de R$10 milhões. A atuação busca mitigar a insegurança alimentar.
+Desde o início da operacionalização, em 2024, o programa registrou investimentos próximos de R$10 milhões. Em 2026, as mudanças na cobertura do programa federal Gás do Povo demandam adequações nos procedimentos de identificação das famílias elegíveis e no planejamento da emissão de novos cartões, incluindo providências relacionadas à continuidade contratual do serviço.
+
+A execução do benefício compõe as estratégias de transferência de renda do INCLUIR 2.0, contribuindo para reduzir o comprometimento do orçamento familiar com a aquisição de um insumo essencial.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-O principal desafio consiste na necessidade de adequação permanente do programa estadual às mudanças promovidas pelo Governo Federal, especialmente em relação à ampliação do Gás do Povo, que impacta diretamente a composição do público elegível. Também se destacam a necessidade de acesso tempestivo às bases de dados federais, a atualização dos procedimentos de seleção e a manutenção da capacidade contratual e orçamentária para emissão de cartões e atendimento de novos beneficiários.
+O principal desafio está na adequação do programa estadual às mudanças promovidas pelo Governo Federal, especialmente à ampliação do Gás do Povo, que repercute diretamente na identificação e na composição do público elegível. Também são necessárias a obtenção tempestiva de bases de dados federais, a atualização dos procedimentos de seleção e a manutenção das condições contratuais e orçamentárias para emissão de cartões e atendimento dos beneficiários. A continuidade do programa exige, ainda, acompanhamento permanente da complementaridade entre as iniciativas estaduais e federais de transferência de renda.
 
 <<<
 
@@ -75,50 +76,55 @@ Os principais desafios, estão relacionados à imprevisibilidade da ocorrência 
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-Conjunto de processos administrativos, técnicos e operacionais que sustentam a concessão regular e transparente dos benefícios estaduais sob responsabilidade da GBTR.
+Compreende os processos técnicos, administrativos e operacionais relacionados à gestão dos benefícios estaduais sob responsabilidade da Gerência de Benefícios e Transferência de Renda (GBTR), abrangendo as etapas de planejamento, concessão, pagamento, acompanhamento e controle, com vistas a assegurar a regularidade e a transparência da execução.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-Inclui elaboração de manifestações técnicas, estudos de elegibilidade, revisão de normativos, acompanhamento contratual, conferência de informações, planejamento de recursos e monitoramento das operações de pagamento. A Gerência mantém articulação com Banestes, Prodest, SECONT, PGE, municípios e órgãos federais para aprimorar fluxos e controles.
+A atuação da GBTR envolve a elaboração de manifestações técnicas e estudos de elegibilidade, a revisão de normativos, o acompanhamento de contratos, a conferência de informações, o planejamento de recursos e o monitoramento das operações de pagamento dos benefícios estaduais.
 
-A atuação fortalece a governança, a rastreabilidade das decisões, a prevenção de inconsistências e a eficiência da aplicação dos recursos públicos. Indicadores operacionais e resultados quantitativos devem ser consolidados a partir dos registros da unidade.
+Para viabilizar essas atividades, a Gerência mantém articulação institucional com Banestes, Prodest, Secretaria de Estado de Controle e Transparência - SECONT, Procuradoria-Geral do Estado - PGE, municípios e órgãos federais, buscando aprimorar os fluxos de trabalho, a integração de informações e os mecanismos de controle.
 
+Esse conjunto de atividades contribui para o fortalecimento da governança dos benefícios, a rastreabilidade dos procedimentos e das decisões, a prevenção de inconsistências e a eficiência na aplicação dos recursos públicos.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-Entre os principais desafios destacam-se o aprimoramento da integração entre sistemas estaduais e federais, a disponibilidade de bases de dados atualizadas, o fortalecimento dos mecanismos de monitoramento e controle e a necessidade de constante adequação dos procedimentos às alterações normativas. Também se evidencia a importância de manter estrutura técnica e operacional compatível com a complexidade e o volume das atividades desenvolvidas pela Gerência.
+Entre os principais desafios estão o aprimoramento da integração entre os sistemas estaduais e federais, a disponibilidade e a atualização das bases de dados utilizadas na gestão dos benefícios e o aperfeiçoamento dos mecanismos de monitoramento e controle. Também se destaca a necessidade de acompanhar as alterações normativas e adequar continuamente os procedimentos operacionais, mantendo estrutura técnica e capacidade operacional compatíveis com a complexidade e o volume das atividades desenvolvidas pela Gerência.
 
 <<<
 
-== Coordenação Estadual do Cadastro Único e Programa Bolsa Família
+== Educação Permanente: Apoio Técnico e Assessoramento na Coordenação Estadual do Cadastro Único e Programa Bolsa Família
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-As Coordenações Estaduais, integrantes da GBTR, apoiam a gestão descentralizada do Cadastro Único e do Programa Bolsa Família nos 78 municípios capixabas, promovendo qualificação técnica e articulação interfederativa.
+As Coordenações Estaduais do Cadastro Único e do Programa Bolsa Família, vinculadas à Gerência de Benefícios e Transferência de Renda - GBTR, atuam no apoio à gestão descentralizada dessas políticas nos 78 municípios capixabas, por meio de orientação técnica, educação permanente e articulação interfederativa. A atuação busca fortalecer as capacidades municipais e qualificar a execução dos procedimentos relacionados ao cadastramento das famílias e à gestão do Programa Bolsa Família.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-Desenvolve orientações, capacitações, acompanhamento de procedimentos cadastrais e apoio à gestão de benefícios e condicionalidades. Em 2026, destacaram-se o Seminário Bolsa Família em Ação, em parceria com o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS), e o Encontro Estadual de Vigilância Socioassistencial e Cadastro Único, além do assessoramento permanente às equipes municipais.
+Foram desenvolvidas ações de orientação técnica, capacitação, acompanhamento dos procedimentos cadastrais e apoio à gestão de benefícios e condicionalidades, além de assessoramento contínuo às equipes municipais.
 
-As iniciativas contribuem para a qualificação das informações cadastrais, o fortalecimento das gestões municipais e o aprimoramento do acesso das famílias aos programas sociais.
+Em 2026, destacaram-se a realização do Seminário Bolsa Família em Ação, em parceria com o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome - MDS, e do Encontro Estadual de Vigilância Socioassistencial e Cadastro Único, iniciativas voltadas à atualização técnica, à troca de experiências e ao fortalecimento da gestão municipal.
+
+As ações contribuíram para a qualificação das informações cadastrais, o aprimoramento dos processos de gestão e o fortalecimento da capacidade dos municípios de atender às famílias e assegurar seu acesso aos programas sociais.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-Os principais desafios envolvem a necessidade de atualização permanente das equipes municipais diante das alterações nas normativas e nos sistemas federais, a melhoria contínua da qualidade das informações do Cadastro Único e o fortalecimento do acompanhamento das condicionalidades do Programa Bolsa Família. Insta frisar a necessidade de manter ações sistemáticas de capacitação e apoio técnico aos 78 municípios capixabas, considerando as diferentes capacidades operacionais das gestões locais.
+Os principais desafios envolvem a atualização permanente das equipes municipais diante das mudanças nas normativas e nos sistemas federais, a melhoria contínua da qualidade das informações do Cadastro Único e o fortalecimento do acompanhamento das condicionalidades do Programa Bolsa Família. Destaca-se, ainda, a necessidade de manter uma agenda sistemática de capacitação e assessoramento técnico aos 78 municípios capixabas, considerando as diferentes capacidades operacionais e necessidades das gestões locais.
 
 <<<
 
-== Benefícios Eventuais
+== Educação Permanente: Apoio Técnico e Assessoramento sobre Benefícios Eventuais
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-Provisões suplementares e provisórias do Sistema Único de Assistência Social (SUAS) para situações de nascimento, morte, vulnerabilidade temporária e calamidade pública, observadas a legislação e a regulamentação local.
+Os Benefícios Eventuais são provisões suplementares e provisórias da política de assistência social, integrantes do SUAS, destinadas a atender indivíduos e famílias em situações de nascimento, morte, vulnerabilidade temporária e calamidade pública. Sua oferta deve observar as diretrizes nacionais e as regulamentações específicas de cada município.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-No âmbito da GBTR, a atuação compreende apoio técnico e orientação aos municípios sobre organização, regulamentação e oferta dos Benefícios Eventuais, com atenção aos critérios de concessão e à articulação com os serviços socioassistenciais.
+No âmbito da Gerência de Benefícios e Transferência de Renda - GBTR, a atuação estadual compreende o apoio técnico e o assessoramento aos municípios na organização, regulamentação e oferta dos Benefícios Eventuais, com orientações sobre critérios de concessão, adequação normativa e articulação com os serviços socioassistenciais.
 
-O apoio estadual contribui para a padronização de entendimentos, o fortalecimento da capacidade de resposta municipal e a proteção de famílias em situações emergenciais. O cofinanciamento estadual aos municípios, desde a pandemia, é de R$6.000.000,00, repassados fundo a fundo de acordo com o porte de cada município.
+Outra frente de atuação é o cofinanciamento estadual destinado ao custeio dos Benefícios Eventuais. Desde a pandemia, foram destinados R$6 milhões aos municípios, por meio de transferências fundo a fundo, com distribuição dos recursos conforme o porte populacional de cada município.
+
+Essas iniciativas contribuem para o fortalecimento da capacidade de resposta municipal diante de situações de nascimento, morte, vulnerabilidade temporária e calamidade pública, ampliando as condições de proteção às famílias e aos indivíduos atendidos.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
@@ -126,20 +132,22 @@ Os principais desafios consistem em assegurar a regularidade e a sustentabilidad
 
 <<<
 
-== Benefício de Prestação Continuada (BPC) e Programa BPC na Escola
+== Educação Permanente: Apoio Técnico e Assessoramento sobre Benefício de Prestação Continuada - BPC e Programa BPC na Escola
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-Benefício assistencial federal que assegura um salário mínimo mensal à pessoa idosa de 65 anos ou mais e à pessoa com deficiência, conforme os critérios legais. A concessão e operacionalização competem à esfera federal.
+O Benefício de Prestação Continuada - BPC é um benefício assistencial federal que garante o pagamento mensal de um salário mínimo às pessoas idosas com 65 anos ou mais e às pessoas com deficiência que atendam aos critérios legais de elegibilidade. Sua concessão e operacionalização são de competência federal. No âmbito estadual, a SETADES atua no apoio técnico e no assessoramento aos municípios, incluindo orientações sobre o BPC e o Programa BPC na Escola, com foco na qualificação da gestão, do acesso aos direitos e do acompanhamento dos beneficiários.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-A GBTR realiza articulação e apoio técnico às gestões municipais, disseminando orientações sobre acesso e manutenção do BPC, atualização do Cadastro Único e integração com a rede socioassistencial. Além de acompanhar e apoiar a implementação do Programa BPC na Escola, iniciativa intersetorial voltada à identificação e superação de barreiras ao acesso e à permanência na escola de crianças e adolescentes com deficiência beneficiários do BPC.
+A Gerência de Benefícios e Transferência de Renda - GBTR realizou articulação e apoio técnico às gestões municipais, com disseminação de orientações sobre os critérios de acesso e manutenção do BPC, a atualização do Cadastro Único e a integração do benefício com a rede socioassistencial.
 
-Nesse âmbito, incentiva a articulação entre assistência social, educação, saúde e direitos humanos, bem como o acompanhamento das ações municipais e da aplicação dos instrumentos de identificação de barreiras.
+No âmbito do Programa BPC na Escola, a Gerência acompanhou e apoiou a implementação das ações municipais, orientando a utilização dos instrumentos de identificação de barreiras e incentivando a articulação entre as políticas de assistência social, educação, saúde e direitos humanos. O programa busca identificar e contribuir para a superação dos obstáculos que dificultam o acesso e a permanência na escola de crianças e adolescentes com deficiência beneficiários do BPC.
+
+Essas iniciativas fortaleceram o suporte às gestões municipais e contribuíram para a promoção dos direitos das pessoas idosas e com deficiência, especialmente no que se refere à proteção social e à inclusão educacional.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-Os principais desafios estão relacionados ao fortalecimento da articulação intersetorial entre assistência social, educação, saúde e direitos humanos, à ampliação da participação municipal e ao aprimoramento do acompanhamento das ações do Programa BPC na Escola. Destacam-se também a necessidade de atualização cadastral dos beneficiários, a qualificação das equipes municipais e o fortalecimento das estratégias de identificação e superação das barreiras que dificultam o acesso e a permanência escolar de crianças e adolescentes com deficiência.
+Os principais desafios envolvem o fortalecimento da articulação intersetorial nos municípios, a ampliação da participação das gestões locais e o aprimoramento do monitoramento das ações do Programa BPC na Escola. Também se destacam a necessidade de manter os dados cadastrais dos beneficiários atualizados, qualificar continuamente as equipes municipais e aprimorar as estratégias de identificação e superação das barreiras que comprometem o acesso e a permanência escolar de crianças e adolescentes com deficiência.
 
 <<<

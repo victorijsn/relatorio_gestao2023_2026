@@ -1,44 +1,54 @@
-= Apresentação Institucional
+[preface]
+== Apresentação Institucional
 
 [.introducao]#RELATÓRIO DE GESTÃO QUADRIENAL • 2023 A 2026#
 
-O presente **Relatório de Gestão da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social (SETADES)** consolida as principais ações, projetos e processos prioritários executados no ciclo governamental de **2023 a 2026**.
+O presente Relatório de Gestão da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social - SETADES reúne e sistematiza as principais ações, projetos e processos prioritários desenvolvidos no âmbito da Secretaria durante o ciclo governamental de 2023 a 2026.
 
-Estruturado por Subsecretaria e Gerência/Unidade Técnica, cada relato segue o modelo institucional padronizado em três eixos:
+Organizado por Subsecretaria e respectiva Gerência ou Unidade Técnica, o documento adota uma estrutura padronizada de apresentação das iniciativas, contemplando três eixos:
 
-* **1. Descrição resumida**: caracterização da iniciativa, público atendido e periodicidade;
-* **2. Entregas realizadas no mandato (2023 a 2026)**: resultados alcançados, metas cumpridas, volume de atendimentos, cobertura municipal e execução orçamentária;
-* **3. Desafios para a continuidade da ação**: pontos de atenção orçamentários, operacionais, tecnológicos e de gestão para o próximo ciclo.
+1. **Descrição:** caracterização da iniciativa, incluindo seus objetivos, público atendido e periodicidade de execução.
+
+2. **Entregas realizadas no mandato (2023 a 2026):** registro dos principais resultados e produtos alcançados, metas cumpridas, volume de atendimentos, abrangência territorial, cobertura municipal e execução orçamentária, conforme a natureza de cada ação e a disponibilidade de informações.
+
+3. **Desafios para a continuidade da ação:** identificação de aspectos que demandam atenção ou aperfeiçoamento no próximo ciclo de gestão, considerando dimensões orçamentárias, operacionais, tecnológicas, institucionais e de gestão.
+
+Além de documentar as realizações do período, o relatório busca contribuir para a transparência da gestão pública, a preservação da memória institucional e a continuidade e o aprimoramento das políticas públicas estaduais.
 
 .Síntese da Estrutura Mapeada no Relatório
 [cols="2,3,1,1", options="header"]
 |===
 | Sigla | Subsecretaria | Unidades | Ações Mapeadas
 
-| *SUBAAD*
-| Subsecretaria de Estado para Assuntos Administrativos
-| 2
-| 2
+| *SUBADES*
+| Subsecretaria de Estado de Assistência e Desenvolvimento Social
+| 8
+| 45
 
 | *SUBAPI*
 | Subsecretaria de Estado de Articulação de Políticas Intersetoriais
-| 1
+| 3
+| 6
+
+| *SUBTRAB*
+| Subsecretaria de Estado do Trabalho, Emprego e Geração de Renda
+| 2
 | 5
 
-| *SUBADES*
-| Subsecretaria de Estado de Assistência e Desenvolvimento Social
-| 6
-| 40
+| *SUBAAD*
+| Subsecretaria de Estado para Assuntos Administrativos
+| 3
+| 3
 
 | *SUBGEP*
 | Subsecretaria de Estado de Gestão de Programas e Projetos
 | 1
-| 11
+| 10
 
 | *TOTAL*
-| *4 Subsecretarias*
-| *10*
-| *58*
+| *5 Subsecretarias*
+| *17*
+| *69*
 |===
 
 <<<

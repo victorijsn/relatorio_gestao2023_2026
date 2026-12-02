@@ -1,8 +1,10 @@
 = Subsecretaria de Estado para Assuntos Administrativos (SUBAAD)
 
-[.introducao]#UNIDADES TÉCNICAS: 2 • AÇÕES E PROCESSOS RELATADOS: 2#
+[.introducao]#UNIDADES TÉCNICAS: 3 • AÇÕES E PROCESSOS RELATADOS: 3#
 
-Unidade responsável pela coordenação administrativa, orçamentária, financeira, de contratos e de convênios da SETADES.
+A Subsecretaria de Estado para Assuntos Administrativos - SUBAAD é responsável pela gestão e pelo suporte administrativo da SETADES, atuando na organização e execução de atividades relacionadas à administração, gestão de pessoas, patrimônio, almoxarifado, transporte, contratos, tecnologia da informação e demais recursos necessários ao funcionamento da Secretaria.
+
+Integram a sua estrutura a Gerência Administrativa - GADM, o Grupo Financeiro Setorial - GFS, a Gerência de Gestão de Convênios - GGCONV, o Grupo de Planejamento e Orçamento - GPO e o Grupo de Recursos Humanos - GRH.
 
 .Quadro Síntese das Unidades e Responsáveis
 [cols="2,2,1", options="header"]
@@ -11,6 +13,7 @@ Unidade responsável pela coordenação administrativa, orçamentária, financei
 
 | Gerência de Gestão de Convênios (GGCONV) | Thiago Mendes dos Santos (Gerente de Gestão de Convênios) | 1
 | Gerência Administrativa (GADM) | Fabiana Cardinott Reis Mignone (Gerente Administrativa) | 1
+| Grupo de Recursos Humanos (GRH) | Aurélio Simões Monteiro Júnior (Chefe de Grupo) | 1
 |===
 
 '''

@@ -1,0 +1,29 @@
+= GRH - Grupo de Recursos Humanos
+
+.Identificação da Unidade
+[cols="1,3", options="header"]
+|===
+| Campo | Preenchimento
+| *Subsecretaria* | Subsecretaria para Assuntos Administrativos
+| *Gerência ou setor* | GRH - Grupo de Recursos Humanos
+| *Responsável* | Aurélio Simões Monteiro Júnior
+| *Contato* | colt@setades.es.gov.br Telefone: (27) 3636-6847
+|===
+
+'''
+
+== Comissão Especial do Teletrabalho
+
+=== 1. Descrição
+// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+A comissão especial do teletrabalho busca acompanhar a execução do trabalho remoto e híbrido na SETADES, com o objetivo de transformar a rotina administrativa da Secretaria, permitindo que parte das tarefas seja executada à distância com metas de desempenho bem definidas e acompanhamento constante, nos termos da Lei Estadual 1081/2024. A iniciativa combina dias de atuação presencial obrigatória com jornadas remotas apoiadas por recursos tecnológicos, garantindo que o atendimento às demandas do órgão ocorra com mais agilidade, eficiência e transparência. Atualmente, dois setores possuem o regime de teletrabalho conforme disponível no website institucional: o Grupo Financeiro Setorial - GFS da Subsecretaria para Assuntos Administrativos - SUBAAD, com dois servidores e o setor de parcerias com Organizações da Sociedade Civil - OSCs e emendas parlamentares vinculado à Subsecretaria de Assistência e Desenvolvimento Social - SUBADES, que conta com sete servidores neste regime de trabalho.
+
+=== 2. Entregas realizadas no mandato (2023 a 2026)
+// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+Durante a gestão de 2023 a 2026, a Secretaria consolidou a estruturação dessa política, com o formato de seleção temporária por editais. Nesse período, foram estabelecidas diretrizes atualizadas de funcionamento com a publicação dos planos de implementação do teletrabalho, definidos limites adequados de vagas por unidade administrativa e padronizado o formato híbrido com comparecimento presencial semanal. Além disso, foi implementado o acompanhamento automatizado do desempenho e do cumprimento de metas em sistema digital, garantindo transparência, rastreabilidade dos processos e manutenção da alta produtividade nas entregas aos cidadãos.
+
+=== 3. Desafios para a continuidade da ação
+// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+Para garantir a continuidade e o fortalecimento do programa, o principal desafio consiste em manter o equilíbrio ideal entre a execução remota das atividades e a presença física nas unidades, preservando a integração das equipes e a agilidade nas rotinas presenciais. Adicionalmente, faz-se necessário o aprimoramento constante dos mecanismos digitais de acompanhamento para evitar a sobrecarga burocrática no registro do trabalho diário. Por fim, é essencial promover a capacitação contínua de gestores e servidores, aliada à revisão periódica dos indicadores de produção, assegurando que o modelo permaneça ajustado às novas demandas públicas e às transformações organizacionais.
+
+<<<
