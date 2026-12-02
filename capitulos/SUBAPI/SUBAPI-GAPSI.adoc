@@ -12,6 +12,7 @@
 
 '''
 
+[[brinquedopraca-2025]]
 == Projeto Brinquedopraça – Edital 2025
 
 === 1. Descrição
@@ -19,6 +20,8 @@
 O Projeto Brinquedopraça 2025, financiado pelo Fundo Estadual de Combate e Erradicação da Pobreza - FUNCOP, promove a implantação de espaços públicos de lazer infantil, seguros e inclusivos, destinados às crianças, especialmente na primeira infância, e às suas famílias.
 
 A iniciativa é executada por edital, com acompanhamento contínuo, mediante aquisição centralizada dos kits de equipamentos pela SETADES e preparação das áreas físicas pelos municípios habilitados.
+
+Ver também o <<brinquedopraca-2021,Edital SETADES nº 06/2021>>.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
@@ -40,6 +43,7 @@ Como perspectiva de continuidade, destaca-se a aprovação da Proposta Orçament
 
 <<<
 
+[[brinquedopraca-2021]]
 == Projeto Brinquedopraça – Edital SETADES nº 06/2021
 
 === 1. Descrição
@@ -48,11 +52,21 @@ O Projeto Brinquedopraça, no âmbito do Edital SETADES nº 06/2021, destina-se 
 
 A iniciativa é executada por edital, com transferência de recursos do FUNCOP aos municípios para estruturação dos espaços e aquisição de brinquedos, cabendo aos beneficiários a aplicação dos recursos e a prestação de contas. A SUBAPI realiza o acompanhamento contínuo da execução física.
 
+Ver também o <<brinquedopraca-2025,Edital 2025>>.
+
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
 Durante o período de 2023 a 2026, foram realizados os repasses de recursos aos 22 municípios habilitados no Edital SETADES nº 06/2021, destinados à implantação das Brinquedopraças e à aquisição de equipamentos.
 
 Até novembro de 2026, foram concluídas quatorze Brinquedopraças, correspondendo a aproximadamente 64% do total previsto, permanecendo oito em execução.
+
+.Situação das Brinquedopraças em novembro de 2026
+[cols="3,2,2",options="header"]
+|===
+|Edital |Concluídas |Em execução
+|SETADES nº 06/2021 |14 |8
+|2025 |14 |7
+|===
 
 Somente em 2026, foram concluídas quatro Brinquedopraças, nos municípios de Baixo Guandu, Guaçuí, Irupi e Montanha.
 

@@ -38,6 +38,7 @@ Implementar, coordenar e fortalecer os componentes do Sistema de Segurança Alim
 
 <<<
 
+[[compra-direta]]
 == Programa Compra Direta de Alimentos - CDA
 
 === 1. Descrição
@@ -120,24 +121,19 @@ A adesão municipal ocorre por meio de editais, conforme a disponibilidade orça
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-2023 – 2025 - Edital Estadual nº 001/2023
+.Execução dos editais estaduais do PAA
+[cols="2,4,4",options="header"]
+|===
+|Informação |Edital nº 001/2023 (2023–2025) |Edital nº 001/2025 (2025–2026)
+|Municípios |22 municípios selecionados, além de municípios classificados como suplentes. |10 municípios habilitados. 10 municípios selecionados e 9 executando o Programa PAA.
+|Recursos |R$ 2.877.306,69 disponibilizados no edital, incluindo reserva de R$ 77.306,69 para utilização emergencial ou suplementar. |R$ 3.207.760,14 previstos para execução.
+|Valor por município |Cariacica, Cachoeiro de Itapemirim e Vitória: R$ 300 mil previstos para cada município. Demais municípios selecionados: R$ 100 mil previstos para cada um. |R$ 320.776,00 (trezentos e vinte mil, setecentos e setenta e seis reais) a serem executados durante a vigência do PAA.
+|===
 
-Foi realizado processo de adesão e seleção de municípios capixabas para execução do PAA, na modalidade Compra com Doação Simultânea. O resultado oficial apresentou 22 municípios selecionados, além de municípios classificados como suplentes.
+*Edital nº 001/2023.* Foi realizado processo de adesão e seleção de municípios capixabas para execução do PAA, na modalidade Compra com Doação Simultânea. Termo de adesão encerrado.
 
-- 22 municípios selecionados;
-- Cariacica, Cachoeiro de Itapemirim e Vitória: R$ 300 mil previstos para cada município;
-- Demais municípios selecionados: R$ 100 mil previstos para cada um;
-- R$ 2.877.306,69 disponibilizados no edital, incluindo reserva de R$ 77.306,69 para utilização emergencial ou suplementar;
-- Termo de adesão encerrado.
+*Edital nº 001/2025.* A SETADES publicou novo edital de adesão em novembro de 2025, estabelecendo a continuidade da cooperação com o MDS.
 
-2025 – 2026 - Edital Estadual nº 001/2025
-
-A SETADES publicou novo edital de adesão em novembro de 2025, estabelecendo a continuidade da cooperação com o MDS.
-
-- R$ 3.207.760,14 previstos para execução;
-- 10 municípios habilitados
-- Valor por município a ser executado durante a vigência do PAA: R$320.776,00 (trezentos e vinte mil, setecentos e setenta e seis reais).
-- 10 municípios selecionados e 9 executando o Programa PAA;
 - Previsão de execução por 12 meses após a validação da proposta, prorrogáveis por igual período;
 - Pagamento dos agricultores familiares diretamente pelo MDS;
 - Acompanhamento, monitoramento e prestação de contas coordenadas pela SETADES/GSAN.
