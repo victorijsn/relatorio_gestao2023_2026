@@ -1,6 +1,6 @@
 = Subsecretaria de Estado de Articulação de Políticas Intersetoriais (SUBAPI)
 
-[.introducao]#UNIDADES TÉCNICAS: 3 • AÇÕES E PROCESSOS RELATADOS: 6#
+[.introducao]#UNIDADES TÉCNICAS: 3 • AÇÕES E PROCESSOS RELATADOS: 5#
 
 A Subsecretaria de Estado de Articulação de Políticas Intersetoriais - SUBAPI é responsável pela articulação e integração de políticas públicas de caráter intersetorial, promovendo a atuação conjunta entre diferentes áreas governamentais, municípios e demais instituições, com destaque para ações destinadas à promoção e garantia de direitos na primeira infância.
 
@@ -13,7 +13,7 @@ Integram sua estrutura a Gerência de Articulação com Projetos Sociais Interse
 
 | Gabinete SUBAPI | Elaine de Oliveira Leppaus | 1
 | Gerência de Capacitação, Articulação e Mobilização (GCAM) | Cláudia Pessin Machado Vieira | 3
-| Gerência de Articulação com Projetos Sociais Intersetoriais (GAPSI) | Jean Darkisson Matos Brandão (Gerente) | 2
+| Gerência de Articulação com Projetos Sociais Intersetoriais (GAPSI) | Jean Darkisson Matos Brandão (Gerente) | 1
 |===
 
 '''

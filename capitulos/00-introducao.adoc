@@ -28,7 +28,7 @@ Além de documentar as realizações do período, o relatório busca contribuir 
 | *SUBAPI*
 | Subsecretaria de Estado de Articulação de Políticas Intersetoriais
 | 3
-| 6
+| 5
 
 | *SUBTRAB*
 | Subsecretaria de Estado do Trabalho, Emprego e Geração de Renda
@@ -48,7 +48,7 @@ Além de documentar as realizações do período, o relatório busca contribuir 
 | *TOTAL*
 | *5 Subsecretarias*
 | *17*
-| *69*
+| *68*
 |===
 
 <<<
