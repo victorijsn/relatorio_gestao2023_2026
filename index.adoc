@@ -90,9 +90,9 @@ include::capitulos/SUBAAD/SUBAAD-GGCONV.adoc[leveloffset=+1]
 
 include::capitulos/SUBAAD/SUBAAD-GADM.adoc[leveloffset=+1]
 
-// include::capitulos/SUBAAD/SUBAAD-GPO.adoc[leveloffset=+1]
+include::capitulos/SUBAAD/SUBAAD-GPO.adoc[leveloffset=+1]
 
-// include::capitulos/SUBAAD/SUBAAD-GFS.adoc[leveloffset=+1]
+include::capitulos/SUBAAD/SUBAAD-GFS.adoc[leveloffset=+1]
 
 include::capitulos/SUBAAD/SUBAAD-GRH.adoc[leveloffset=+1]
 

@@ -24,42 +24,47 @@ A gestão e o acompanhamento dos contratos em execução são de responsabilidad
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-Processo nº 2026-02C9M: Contratação referente à distribuição de energia elétrica (CNPJ: 28.152.650/0001-71), com valor médio atualizado em novembro de 2026 de R$9.738,43.
+Os contratos abaixo foram apurados em novembro de 2026, com os valores praticados em outubro deste ano:
 
-Processo nº 2022-BTB7H: Contratação referente ao aluguel de imóvel / Condomínio SETADES (CNPJ: 09.294.366/0001-95), com valores médios atualizados em novembro de 2026 de R$44.059,19 (taxa de condomínio) e R$ 126.967,83 (aluguel).
-
-Processo nº 2021-812KF: Contratação referente ao outsourcing de impressão (CNPJ: 07.346.326/0001-14), com valor médio atualizado em novembro de 2026 de R$8.160,51.
-
-Processo nº 2022-DCRM0: Contratação referente ao pacote dos serviços dos Correios, com valor médio atualizado em novembro de 2026 de R$27,35.
-
-Processo nº 2022-5S8FL: Contratação referente à locação de veículos (CNPJ: 03.867.711/0001-56), com valor médio atualizado em novembro de 2026 de R$20.508,87.
-
-Processo nº 2022-JG76S: Prestação de serviços de limpeza, conservação e manutenção predial, com valor médio atualizado em novembro de 2026 de R$46.101,59.
-
-Processo nº 2022-C064T: Prestação de serviços de manutenção preventiva e corretiva em aparelhos de ar-condicionado, com valor médio atualizado em novembro de 2026 de R$2.177,98.
-
-Processo nº 2023-W99L0: Prestação de serviços de agenciamento e fornecimento de passagens aéreas, com valor médio atualizado em novembro de 2026 de R$17.393,70.
-
-Processo nº 2026-4C6C3: Prestação de serviços de gerenciamento do abastecimento de combustíveis, com valor médio atualizado em novembro de 2026 de R$9.723,08.
-
-Processo nº 2024-1NJ7Q: Contratação de telefonia fixa, com valor médio atualizado em novembro de 2026 de R$656,75.
-
-Processo nº 2023-Q0P9V: Contratação de guarda documental, com valor médio atualizado em novembro de 2026 de R$4.205,55.
-
-Processo nº 2025-WXK6Q: Serviço de publicação de matéria legal em jornal de grande circulação, com valor médio atualizado em novembro de 2026 de R$319,60.
-
-Processo nº 2025-99QRT: Locação de sistemas de geração distribuída (SGD) – energia fotovoltaica, no valor total de R$934.050,00 (projeto sem execução física e financeira até o momento).
-
-Processo nº 2026-CJN90: Contratação de Almoxarifado Virtual (vigência de 23/09/2026 a 22/09/2029), no valor total de R$884.080,00.
+- Processo nº 2026-02C9M: Contratação referente à distribuição de energia elétrica (CNPJ: 28.152.650/0001-71), com valor de R$9.738,43.
+- Processo nº 2022-BTB7H: Contratação referente ao aluguel de imóvel / Condomínio SETADES (CNPJ: 09.294.366/0001-95), com valores de R$44.059,19 (taxa de condomínio) e R$ 126.967,83 (aluguel).
+- Processo nº 2021-812KF: Contratação referente ao outsourcing de impressão (CNPJ: 07.346.326/0001-14), com valor de R$8.160,51.
+- Processo nº 2022-DCRM0: Contratação referente ao pacote dos serviços dos Correios, com valor de R$27,35.
+- Processo nº 2022-5S8FL: Contratação referente à locação de veículos (CNPJ: 03.867.711/0001-56), com valor de R$20.508,87.
+- Processo nº 2022-JG76S: Prestação de serviços de limpeza, conservação e manutenção predial, com valor de R$46.101,59.
+- Processo nº 2022-C064T: Prestação de serviços de manutenção preventiva e corretiva em aparelhos de ar-condicionado, com valor de R$2.177,98.
+- Processo nº 2023-W99L0: Prestação de serviços de agenciamento e fornecimento de passagens aéreas, com valor de R$17.393,70.
+- Processo nº 2026-4C6C3: Prestação de serviços de gerenciamento do abastecimento de combustíveis, com valor de R$9.723,08.
+- Processo nº 2024-1NJ7Q: Contratação de telefonia fixa, com valor de R$656,75.
+- Processo nº 2023-Q0P9V: Contratação de guarda documental, com valor de R$4.205,55.
+- Processo nº 2025-WXK6Q: Serviço de publicação de matéria legal em jornal de grande circulação, com valor de R$319,60.
+- Processo nº 2025-99QRT: Locação de sistemas de geração distribuída (SGD) – energia fotovoltaica, no valor total de R$934.050,00 (projeto coordenado pela SEGER sem execução física e financeira até o momento).
+- Processo nº 2026-CJN90: Contratação de Almoxarifado Virtual (vigência de 23/09/2026 a 22/09/2029), no valor total de R$884.080,00 (projeto coordenado pela SEGER sem execução física e financeira até o momento).
 
 Entre 2023 e 2026, a Setades manteve em pleno funcionamento 14 contratos essenciais para garantir a estrutura da sede, o trabalho das equipes internas e o atendimento técnico aos 78 municípios do Espírito Santo. Essa atuação assegurou de forma contínua o fornecimento de aluguel, condomínio, energia elétrica, limpeza, manutenção de ar-condicionado, telefonia fixa, impressão, guarda documental, publicações oficiais, almoxarifado virtual, locação de veículos, combustíveis e passagens aéreas.
 
-Em relação aos recursos financeiros, os contratos de custeio contínuo somam o valor médio atualizado de R$262.923,65 (referência novembro de 2026). Somam-se a esse montante os contratos executados sob demanda — conforme a necessidade operacional da Secretaria, sem custo mensal fixo —, cujos valores médios atualizados em novembro de 2026 correspondem a R$ 17.393,70 para o agenciamento e fornecimento de passagens aéreas (Processo nº 2023-W99L0) e R$ 9.723,08 para o gerenciamento do abastecimento de combustíveis (Processo nº 2026-4C6C3), totalizando R$ 290.040,43 em despesas mensais médias. Adicionalmente, constam os contratos globais vigentes de almoxarifado virtual, no valor total de R$ 884.080,00 (Processo nº 2026-CJN90, vigência de 23/09/2026 a 22/09/2029), e de locação de sistemas de geração distribuída de energia fotovoltaica, no valor global de R$ 934.050,00 (Processo nº 2025-99QRT), projeto que permanece sem execução física e financeira até o momento.
+Em relação aos recursos financeiros, os contratos de custeio contínuo somam o valor de R$262.923,65 (referência outubro de 2026). Somam-se a esse montante os contratos executados sob demanda — conforme a necessidade operacional da Secretaria, sem custo mensal fixo —, cujos valores referentes a outubro de 2026 correspondendo a R$ 17.393,70 para o agenciamento e fornecimento de passagens aéreas (Processo nº 2023-W99L0) e R$ 9.723,08 para o gerenciamento do abastecimento de combustíveis (Processo nº 2026-4C6C3), totalizando R$ 290.040,43 em despesas mensais. Adicionalmente, constam os contratos globais vigentes de almoxarifado virtual, no valor total de R$ 884.080,00 (Processo nº 2026-CJN90, vigência de 23/09/2026 a 22/09/2029), e de locação de sistemas de geração distribuída de energia fotovoltaica, no valor global de R$ 934.050,00 (Processo nº 2025-99QRT), projeto que permanece sem execução física e financeira até o momento.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
 Para assegurar a continuidade e o aprimoramento da estrutura administrativa da SETADES, será necessário garantir a previsão orçamentária adequada para custear os reajustes anuais dos contratos de serviços contínuos, a exemplo de locação, condomínio, limpeza e fornecimento de energia elétrica, de modo a preservar as condições necessárias ao pleno funcionamento da Secretaria.
 
 Também será importante assegurar a manutenção de equipes técnicas qualificadas para o acompanhamento, a fiscalização e a renovação dos contratos administrativos, observados os prazos e requisitos legais, a fim de prevenir descontinuidades na prestação dos serviços. Adicionalmente, destaca-se a necessidade de concluir a implantação do projeto de geração de energia fotovoltaica (Processo nº 2025-99QRT), visando à modernização da infraestrutura da unidade e à redução dos custos operacionais a médio e longo prazo.
+
+== Elaboração e Gestão do Plano de Contratações Anual (PCA)
+
+=== 1. Descrição
+
+O https://setades.es.gov.br/plano-anual-de-contratacoes-2[Plano de Contratações Anual (PCA)] é a ferramenta de planejamento que reúne todas as compras, serviços, obras e renovações de contratos que a Setades pretende realizar no exercício seguinte. Previsto na Lei nº 14.133/2021 e regulamentado no âmbito estadual pelo Decreto nº 5.307-R/2023 e pela Portaria Conjunta nº 004-R/2026. A iniciativa atende diretamente às áreas internas da Secretaria (setores requisitantes e alta gestão), permitindo organizar o orçamento com antecedência, evitar gastos desnecessários, dar transparência às futuras contratações mediante divulgação no PNCP e no site da Secretaria e garantir que os projetos da pasta saiam do papel sem imprevistos.
+
+=== 2. Entregas realizadas no mandato (2023 a 2026)
+
+Na rotina da Setades, a consolidação dos Documentos de Formalização de Demanda (DFDs) e o lançamento obrigatório das informações no sistema oficial pela equipe da área de contratações, a partir dos levantamentos enviados pelos setores requisitantes. O processo garantiu o alinhamento entre as demandas das unidades administrativas e finalísticas e a proposta orçamentária da Secretaria, assegurando a publicação transparente dos planos anuais no Portal Nacional de Contratações Públicas (PNCP) e no sítio eletrônico oficial da Setades, além da implantação da rotina de preenchimento diretamente no módulo PCA do sistema SIADES.
+
+=== 3.Desafios para a continuidade da ação
+
+Durante a gestão, o processo enfrentou dificuldades operacionais relacionadas ao recebimento, dentro do prazo, das informações completas das áreas demandantes sobre seus projetos, quantitativos e estimativas de valor. Além disso, a obrigatoriedade de elaborar o plano diretamente no módulo PCA do sistema SIADES exigiu tempo de adaptação, treinamento e prática da equipe para dominar a ferramenta. Também se identificou a necessidade de alinhar melhor as prioridades e envolver as instâncias decisórias na escolha do que deve ser contratado, aproximando quem faz o pedido de quem toma as decisões para validar as demandas logo no início e evitar retrabalhos.
+
+Para a próxima equipe de governo, mostra-se oportuno fortalecer a integração entre as áreas finalísticas e a alta administração desde as etapas iniciais de construção do PCA, definindo cronogramas internos claros e estimulando o hábito do planejamento prévio. Aliadas ao maior domínio do sistema SIADES pelos servidores e a um diálogo mais contínuo com os setores demandantes, essas medidas tendem a reduzir demandas intempestivas, retificações recorrentes e contratações emergenciais durante a execução orçamentária.
 
 <<<

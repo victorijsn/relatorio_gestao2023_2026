@@ -6,8 +6,8 @@
 | Campo | Preenchimento
 | *Subsecretaria* | SUBAAD – Subsecretaria de Estado para Assuntos Administrativos
 | *Gerência ou setor* | GGCONV – Gerência de Gestão de Convênios
-| *Responsável* | Thiago Mendes dos Santos Gerente de Gestão de Convênios
-| *Contato* | thiago.mendes@setades.es.gov.br Telefone: (27) 3636-6804
+| *Responsável* | Thiago Mendes dos Santos (Gerente)
+| *Contato* | thiago.mendes@setades.es.gov.br / Telefone: (27) 3636-6804
 |===
 
 '''

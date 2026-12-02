@@ -7,7 +7,7 @@
 | *Subsecretaria* | SUBGEP - Subsecretaria de Gestão de Programas e Projetos
 | *Gerência ou setor* | NAGI - Núcleo de Avaliação e Gestão da Informação
 | *Responsável* | Victor Nunes Toscano (Gerente)
-| *Contato* | nagi@setades.es.gov.br Telefone: 3636-6814
+| *Contato* | nagi@setades.es.gov.br / Telefone: 3636-6814
 |===
 
 '''
@@ -63,7 +63,7 @@ Também é essencial assegurar a manutenção contínua e suporte técnico espec
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-O "https://setades.es.gov.br/incluir20[Caderno Teórico Metodológico]" constitui um instrumento de referência para a orientação e organização do Programa Estadual de Superação da Pobreza Extrema - INCLUIR 2.0, coordenado pela SETADES. O documento apresenta os fundamentos conceituais e as diretrizes de atuação do Programa, estruturado a partir de uma abordagem multidimensional da pobreza e da articulação de ações em quatro eixos:
+O https://setades.es.gov.br/incluir20[Caderno Teórico Metodológico] constitui um instrumento de referência para a orientação e organização do Programa Estadual de Superação da Pobreza Extrema - INCLUIR 2.0, coordenado pela SETADES. O documento apresenta os fundamentos conceituais e as diretrizes de atuação do Programa, estruturado a partir de uma abordagem multidimensional da pobreza e da articulação de ações em quatro eixos:
 
 * Acompanhamento Familiar e Acesso aos Serviços Socioassistenciais (PAIF/SUAS);
 * Transferência de Renda (Projeto <<bolsa-capixaba,Bolsa Capixaba>> e <<vale-gas,Vale Gás Capixaba>>);
@@ -170,7 +170,7 @@ A iniciativa consiste na articulação e gestão da parceria entre a SETADES, a 
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-No período, a parceria possibilitou a estruturação e o fortalecimento do Núcleo de Gestão Pública e Inovação (NAGI), com a incorporação de profissionais para apoiar iniciativas prioritárias da Secretaria, especialmente nas áreas de planejamento, monitoramento, gestão de projetos e inovação institucional.
+No período, a parceria possibilitou a estruturação e o fortalecimento do Núcleo de Avaliação e Gestão da Informação (NAGI), com a incorporação de profissionais para apoiar iniciativas prioritárias da Secretaria, especialmente nas áreas de planejamento, monitoramento, gestão de projetos e inovação institucional.
 
 Entre as principais entregas, destacam-se:
 
@@ -201,13 +201,10 @@ No período, o ELPI apoiou a estruturação do planejamento estratégico institu
 
 Também foram realizadas as seguintes entregas:
 
-Elaboração de diagnóstico sobre o funcionamento interno da Secretaria, com identificação de aspectos relacionados à organização e aos processos de trabalho.
-
-Construção da identidade e da proposta de atuação do ELPI, fortalecendo sua organização e seu papel institucional.
-
-Realização de eventos periódicos voltados à integração, à troca de experiências e à capacitação dos servidores.
-
-Apoio à modernização de rotinas de trabalho, incluindo iniciativas de digitalização e aprimoramento de procedimentos internos.
+- Elaboração de diagnóstico sobre o funcionamento interno da Secretaria, com identificação de aspectos relacionados à organização e aos processos de trabalho.
+- Construção da identidade e da proposta de atuação do ELPI, fortalecendo sua organização e seu papel institucional.
+- Realização de eventos periódicos voltados à integração, à troca de experiências e à capacitação dos servidores.
+- Apoio à modernização de rotinas de trabalho, incluindo iniciativas de digitalização e aprimoramento de procedimentos internos.
 
 Essas ações contribuíram para fortalecer a cultura de planejamento, a integração entre as áreas e a disseminação de práticas de inovação na gestão pública.
 
@@ -233,17 +230,12 @@ No período, foi estruturada uma dinâmica de trabalho integrada para coleta, co
 
 Entre as principais entregas, destacam-se:
 
-Elaboração do relatório de entregas da gestão, contemplando resultados das políticas de assistência social, trabalho, renda e segurança alimentar.
-
-Produção de relatórios analíticos sobre a aplicação dos investimentos estaduais na assistência social nos 78 municípios capixabas.
-
-Elaboração do balanço geral da gestão referente ao quadriênio 2023–2026.
-
-Padronização de roteiros e procedimentos para coleta e validação de informações junto às áreas da Secretaria.
-
-Sistematização de registros e documentos institucionais, contribuindo para a preservação da memória administrativa e a elaboração de futuras publicações.
-
-Adoção de diretrizes de linguagem cidadã, visando tornar as informações sobre as políticas públicas e os resultados da gestão mais acessíveis à sociedade.
+- Elaboração do relatório de entregas da gestão, contemplando resultados das políticas de assistência social, trabalho, renda e segurança alimentar.
+- Produção de relatórios analíticos sobre a aplicação dos investimentos estaduais na assistência social nos 78 municípios capixabas.
+- Elaboração do balanço geral da gestão referente ao quadriênio 2023–2026.
+- Padronização de roteiros e procedimentos para coleta e validação de informações junto às áreas da Secretaria.
+- Sistematização de registros e documentos institucionais, contribuindo para a preservação da memória administrativa e a elaboração de futuras publicações.
+- Adoção de diretrizes de linguagem cidadã, visando tornar as informações sobre as políticas públicas e os resultados da gestão mais acessíveis à sociedade.
 
 Além dos documentos produzidos, a iniciativa contribuiu para estabelecer referências metodológicas que podem orientar a elaboração de novos relatórios e instrumentos de prestação de contas.
 
@@ -251,11 +243,9 @@ Além dos documentos produzidos, a iniciativa contribuiu para estabelecer refer�
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
 Para assegurar que a elaboração desses relatórios permaneça ágil, precisa e facilmente replicável no futuro, o desafio central consiste em estruturar a coleta de informações como um fluxo contínuo ao longo de todo o ano, prevenindo o acúmulo de demandas ao final dos ciclos ou em situações emergenciais. Nesse sentido, torna-se essencial adotar as seguintes medidas:
 
-- Calendário permanente: Estabelecer uma rotina periódica de registro e atualização das entregas realizadas pelas áreas da Secretaria.
-- Capacitação das equipes: Treinar e orientar os pontos focais dos setores quanto à coleta, à sistematização e à validação das informações.
-- Integração com dados: Aproximar a elaboração dos relatórios dos instrumentos e painéis de monitoramento institucional, assegurando coerência entre informações qualitativas e quantitativas.
-- Gestão do conhecimento: Preservar os modelos, as metodologias e o histórico dos documentos elaborados.
-- Linguagem cidadã: Zelar por uma comunicação acessível e transparente para toda a sociedade.
-- Equipe de referência: Garantir um corpo técnico de referência encarregado da coordenação editorial e da melhoria contínua dos processos.
-
-<<<
+- *Calendário permanente:* Estabelecer uma rotina periódica de registro e atualização das entregas realizadas pelas áreas da Secretaria.
+- *Capacitação das equipes:* Treinar e orientar os pontos focais dos setores quanto à coleta, à sistematização e à validação das informações.
+- *Integração com dados:* Aproximar a elaboração dos relatórios dos instrumentos e painéis de monitoramento institucional, assegurando coerência entre informações qualitativas e quantitativas.
+- *Gestão do conhecimento:* Preservar os modelos, as metodologias e o histórico dos documentos elaborados.
+- *Linguagem cidadã:* Zelar por uma comunicação acessível e transparente para toda a sociedade.
+- *Equipe de referência:* Garantir um corpo técnico de referência encarregado da coordenação editorial e da melhoria contínua dos processos.
