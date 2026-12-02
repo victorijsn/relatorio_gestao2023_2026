@@ -23,7 +23,7 @@ Toda a estrutura modular do **Relatório de Gestão SETADES (2023–2026)** foi 
 - **[gerar_estrutura_inicial.py](file:///C:/Users/2970805/Documents/RelatorioGestao_2023a2026/scripts/gerar_estrutura_inicial.py)**: Gera ou regenera todos os templates `.adoc` das subsecretarias e gerências.
 - **[converter_docx_para_adoc.py](file:///C:/Users/2970805/Documents/RelatorioGestao_2023a2026/scripts/converter_docx_para_adoc.py)**: Converte automaticamente arquivos `.docx` colocados na pasta `Textos - áreas/` para os arquivos `.adoc` correspondentes em `capitulos/`.
 - **[compilar.ps1](file:///C:/Users/2970805/Documents/RelatorioGestao_2023a2026/compilar.ps1)**: Executa a conversão de novos `.docx` e invoca o `asciidoctor-pdf` para gerar `dist/Relatorio_Gestao_SETADES_2023_2026.pdf`.
-- **[LEIAME.adoc](file:///C:/Users/2970805/Documents/RelatorioGestao_2023a2026/LEIAME.adoc)**: Manual completo de operação do projeto.
+- **[README.adoc](../README.adoc)**: Manual completo de operação do projeto.
 
 ---
 
