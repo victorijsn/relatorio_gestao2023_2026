@@ -21,12 +21,16 @@ NS = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
 # Mapeamento de palavras-chave / siglas do nome do arquivo ou da tabela para o destino .adoc
 # ATENÇÃO: subdivisões específicas (ex.: PARCERIAS, VIGILANCIA) devem vir ANTES dos setores principais.
 MAPA_UNIDADES: List[Tuple[List[str], str, str]] = [
+    # GS (Gabinete da Secretária)
+    (["UGI", "GESTAO DA INTEGRIDADE", "GESTÃO DA INTEGRIDADE"], "GS", "GS-UGI.adoc"),
+    (["OTJUR", "ORIENTACAO TECNICO-JURIDICA", "ORIENTAÇÃO TÉCNICO-JURÍDICA", "ORIENTACAO TECNICO JURIDICA", "ORIENTAÇÃO TÉCNICO JURÍDICA"], "GS", "GS-OTJUR.adoc"),
     # SUBAAD
     (["GGCONV", "CONVENIO", "CONVÊNIO"], "SUBAAD", "SUBAAD-GGCONV.adoc"),
     (["GADM", "SUBAAD - GA", "GERENCIA ADMINISTRATIVA", "GERÊNCIA ADMINISTRATIVA"], "SUBAAD", "SUBAAD-GADM.adoc"),
     (["GRH", "RECURSOS HUMANOS"], "SUBAAD", "SUBAAD-GRH.adoc"),
     (["GPO", "PLANEJAMENTO E ORCAMENTO", "PLANEJAMENTO E ORÇAMENTO"], "SUBAAD", "SUBAAD-GPO.adoc"),
     (["GFS", "FINANCAS", "FINANÇAS"], "SUBAAD", "SUBAAD-GFS.adoc"),
+    (["ENGENHARIA"], "SUBAAD", "SUBAAD-ENGENHARIA.adoc"),
     # SUBAPI
     (["SUBAPI - GABINETE", "SUBAPI-GABINETE", "GABINETE SUBAPI"], "SUBAPI", "SUBAPI-GABINETE.adoc"),
     (["GAPSI", "PROJETOS SOCIAIS INTERSETORIAIS"], "SUBAPI", "SUBAPI-GAPSI.adoc"),
@@ -111,6 +115,7 @@ def parse_docx_modelo(caminho_docx: str) -> Dict:
 
     identificacao = {
         "Subsecretaria": "",
+        "Vinculação": "",
         "Gerência ou setor": "",
         "Responsável": "",
         "Contato": "",
@@ -223,6 +228,7 @@ def identificar_destino(nome_arquivo: str, identificacao: Dict[str, str]) -> Opt
         [
             nome_arquivo.upper(),
             identificacao.get("Subsecretaria", "").upper(),
+            identificacao.get("Vinculação", "").upper(),
             identificacao.get("Gerência ou setor", "").upper(),
         ]
     )
@@ -233,12 +239,22 @@ def identificar_destino(nome_arquivo: str, identificacao: Dict[str, str]) -> Opt
     return None
 
 
-def gerar_adoc_unidade(dados: Dict, nome_padrao_unidade: str) -> str:
+def gerar_adoc_unidade(dados: Dict, nome_padrao_unidade: str, sub_destino: str = "") -> str:
     ident = dados["identificacao"]
     titulo_unidade = ident.get("Gerência ou setor") or nome_padrao_unidade
-    subsecretaria = ident.get("Subsecretaria") or "_Não informada_"
     responsavel = ident.get("Responsável") or "_Não informado_"
     contato = ident.get("Contato") or "_Não informado_"
+
+    if sub_destino == "GS":
+        rotulo_vinculo = "Vinculação"
+        valor_vinculo = (
+            ident.get("Vinculação")
+            or ident.get("Subsecretaria")
+            or "GS - Gabinete da Secretária"
+        )
+    else:
+        rotulo_vinculo = "Subsecretaria"
+        valor_vinculo = ident.get("Subsecretaria") or ident.get("Vinculação") or "_Não informada_"
 
     linhas = [
         f"= {titulo_unidade}",
@@ -247,7 +263,7 @@ def gerar_adoc_unidade(dados: Dict, nome_padrao_unidade: str) -> str:
         '[cols="1,3", options="header"]',
         "|===",
         "| Campo | Preenchimento",
-        f"| *Subsecretaria* | {subsecretaria}",
+        f"| *{rotulo_vinculo}* | {valor_vinculo}",
         f"| *Gerência ou setor* | {titulo_unidade}",
         f"| *Responsável* | {responsavel}",
         f"| *Contato* | {contato}",
@@ -336,7 +352,8 @@ def processar_pasta(
             continue
 
         os.makedirs(os.path.dirname(caminho_saida), exist_ok=True)
-        conteudo_adoc = gerar_adoc_unidade(dados, os.path.splitext(nome_arq)[0])
+        sub_dest = destino[0] if destino else ""
+        conteudo_adoc = gerar_adoc_unidade(dados, os.path.splitext(nome_arq)[0], sub_destino=sub_dest)
         with open(caminho_saida, "w", encoding="utf-8") as f:
             f.write(conteudo_adoc)
         convertidos += 1

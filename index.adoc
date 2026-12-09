@@ -1,4 +1,4 @@
-= RELATÓRIO DE GESTÃO (2023–2026)
+= RELATÓRIO DE GESTÃO • 2023–2026
 Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social <gabinete@setades.es.gov.br>
 v1.0, 2026: Consolidação Quadrienal das Áreas Técnicas
 :doctype: book
@@ -17,8 +17,8 @@ v1.0, 2026: Consolidação Quadrienal das Áreas Técnicas
 :pdf-theme: tema/setades-theme.yml
 :pdf-fontsdir: tema/fonts
 :title-logo-image: image:tema/Brasão Setades.png[pdfwidth=5.5cm,align=center]
-:capa-sobretitulo: RELATÓRIO DE GESTÃO
-:capa-titulo: Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social – 2023 a 2026
+:capa-sobretitulo: RELATÓRIO DE GESTÃO 2023-2026
+:capa-titulo: Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social – SETADES
 :capa-subtitulo: Dezembro de 2026
 :imagesdir: .
 
@@ -44,7 +44,16 @@ include::capitulos/00-lista-siglas.adoc[]
 include::capitulos/00-introducao.adoc[]
 
 // =============================================================================
-// 1. SUBSECRETARIA DE ESTADO DE ASSISTÊNCIA E DESENVOLVIMENTO SOCIAL (SUBADES)
+// 1. GABINETE DA SECRETÁRIA (GS)
+// =============================================================================
+include::capitulos/GS/_index.adoc[]
+
+include::capitulos/GS/GS-UGI.adoc[leveloffset=+1]
+
+include::capitulos/GS/GS-OTJUR.adoc[leveloffset=+1]
+
+// =============================================================================
+// 2. SUBSECRETARIA DE ESTADO DE ASSISTÊNCIA E DESENVOLVIMENTO SOCIAL (SUBADES)
 // =============================================================================
 include::capitulos/SUBADES/_index.adoc[]
 
@@ -65,7 +74,7 @@ include::capitulos/SUBADES/SUBADES-GSUAS-VIGILANCIA.adoc[leveloffset=+2]
 include::capitulos/SUBADES/SUBADES-GSAN.adoc[leveloffset=+1]
 
 // =============================================================================
-// 2. SUBSECRETARIA DE ESTADO DE ARTICULAÇÃO DE POLÍTICAS INTERSETORIAIS (SUBAPI)
+// 3. SUBSECRETARIA DE ESTADO DE ARTICULAÇÃO DE POLÍTICAS INTERSETORIAIS (SUBAPI)
 // =============================================================================
 include::capitulos/SUBAPI/_index.adoc[]
 
@@ -76,7 +85,7 @@ include::capitulos/SUBAPI/SUBAPI-GCAM.adoc[leveloffset=+1]
 include::capitulos/SUBAPI/SUBAPI-GAPSI.adoc[leveloffset=+1]
 
 // =============================================================================
-// 3. SUBSECRETARIA DE ESTADO DE TRABALHO, EMPREGO E GERAÇÃO DE RENDA (SUBTRAB)
+// 4. SUBSECRETARIA DE ESTADO DE TRABALHO, EMPREGO E GERAÇÃO DE RENDA (SUBTRAB)
 // =============================================================================
 include::capitulos/SUBTRAB/_index.adoc[]
 
@@ -85,7 +94,7 @@ include::capitulos/SUBTRAB/SUBTRAB-GEQP.adoc[leveloffset=+1]
 include::capitulos/SUBTRAB/SUBTRAB-NCA.adoc[leveloffset=+1]
 
 // =============================================================================
-// 4. SUBSECRETARIA DE ESTADO PARA ASSUNTOS ADMINISTRATIVOS (SUBAAD)
+// 5. SUBSECRETARIA DE ESTADO PARA ASSUNTOS ADMINISTRATIVOS (SUBAAD)
 // =============================================================================
 include::capitulos/SUBAAD/_index.adoc[]
 
@@ -99,8 +108,10 @@ include::capitulos/SUBAAD/SUBAAD-GFS.adoc[leveloffset=+1]
 
 include::capitulos/SUBAAD/SUBAAD-GRH.adoc[leveloffset=+1]
 
+include::capitulos/SUBAAD/SUBAAD-ENGENHARIA.adoc[leveloffset=+1]
+
 // =============================================================================
-// 5. SUBSECRETARIA DE ESTADO DE GESTÃO DE PROGRAMAS E PROJETOS (SUBGEP)
+// 6. SUBSECRETARIA DE ESTADO DE GESTÃO DE PROGRAMAS E PROJETOS (SUBGEP)
 // =============================================================================
 include::capitulos/SUBGEP/_index.adoc[]
 

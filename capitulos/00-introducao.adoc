@@ -5,7 +5,7 @@
 
 O presente Relatório de Gestão da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social - SETADES reúne e sistematiza as principais ações, projetos e processos prioritários desenvolvidos no âmbito da Secretaria durante o ciclo governamental de 2023 a 2026.
 
-Organizado por Subsecretaria e respectiva Gerência ou Unidade Técnica, o documento adota uma estrutura padronizada de apresentação das iniciativas, contemplando três eixos:
+Organizado pelo Gabinete da Secretária, pelas Subsecretarias e respectivas Gerências ou Unidades Técnicas, o documento adota uma estrutura padronizada de apresentação das iniciativas, contemplando três eixos:
 
 1. **Descrição:** caracterização da iniciativa, incluindo seus objetivos, público atendido e periodicidade de execução.
 
@@ -18,7 +18,12 @@ Além de documentar as realizações do período, o relatório busca contribuir 
 .Síntese da Estrutura Mapeada no Relatório
 [cols="2,3,1,1", options="header"]
 |===
-| Sigla | Subsecretaria | Unidades | Ações Mapeadas
+| Sigla | Gabinete / Subsecretaria | Unidades | Ações Mapeadas
+
+| *GS*
+| Gabinete da Secretária
+| 2
+| 2
 
 | *SUBADES*
 | Subsecretaria de Estado de Assistência e Desenvolvimento Social
@@ -37,8 +42,8 @@ Além de documentar as realizações do período, o relatório busca contribuir 
 
 | *SUBAAD*
 | Subsecretaria de Estado para Assuntos Administrativos
-| 5
-| 7
+| 6
+| 9
 
 | *SUBGEP*
 | Subsecretaria de Estado de Gestão de Programas e Projetos
@@ -46,9 +51,9 @@ Além de documentar as realizações do período, o relatório busca contribuir 
 | 10
 
 | *TOTAL*
-| *5 Subsecretarias*
-| *19*
-| *72*
+| *Gabinete e 5 Subsecretarias*
+| *22*
+| *76*
 |===
 
 <<<

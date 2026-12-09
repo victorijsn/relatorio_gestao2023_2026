@@ -1,0 +1,18 @@
+= Gabinete da Secretária (GS)
+
+[.introducao]#UNIDADES TÉCNICAS: 2 • AÇÕES E PROCESSOS RELATADOS: 2#
+
+O Gabinete da Secretária - GS presta assessoria técnica à gestora do órgão para o recebimento e a execução das demandas e dos direcionamentos necessários ao funcionamento da SETADES. O Gabinete organiza a agenda da Secretária e presta apoio administrativo e técnico às atividades por ela exercidas.
+
+Vinculam-se diretamente ao Gabinete da Secretária a Unidade de Gestão da Integridade - UGI e o Grupo de Orientação Técnico-Jurídica - OTJUR.
+
+.Quadro Síntese das Unidades e Responsáveis
+[cols="2,2,1", options="header"]
+|===
+| Gerência / Unidade | Responsável | Nº de Ações
+
+| Unidade de Gestão da Integridade (UGI) | Lívia Maria Lages Vieira | 1
+| Grupo de Orientação Técnico-Jurídica (OTJUR) | Lívia Maria Lages Vieira | 1
+|===
+
+'''

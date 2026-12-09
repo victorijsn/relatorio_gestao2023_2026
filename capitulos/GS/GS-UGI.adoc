@@ -1,0 +1,32 @@
+= UGI - Unidade de Gestão da Integridade
+
+.Identificação da Unidade
+[cols="1,3", options="header"]
+|===
+| Campo | Preenchimento
+| *Vinculação* | GS - Gabinete da Secretária
+| *Gerência ou setor* | UGI - Unidade de Gestão da Integridade
+| *Responsável* | Lívia Maria Lages Vieira (Analista do Executivo)
+| *Contato* | ugi@setades.es.gov.br / Telefone: (27) 3636-6827
+
+|===
+
+'''
+
+== Implementação da Unidade de Gestão da Integridade - UGI
+
+=== 1. Descrição
+// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+A Unidade de Gestão da Integridade constitui uma ação de caráter permanente e contínuo, voltada ao fortalecimento da cultura de integridade no âmbito da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social - SETADES. Tem como finalidade coordenar, promover e acompanhar a implementação, a execução, o monitoramento e a atualização do Plano de Integridade da Secretaria, bem como desenvolver e articular ações, estratégias e iniciativas destinadas à promoção da ética, da transparência, da conformidade normativa e da prevenção de irregularidades, fraudes, conflitos de interesses e desvios de conduta. Busca, ainda, fomentar a conscientização e o engajamento dos servidores, contribuindo para o aprimoramento da governança institucional e para a consolidação de um ambiente organizacional pautado pelo respeito, pela responsabilidade, pela valorização do servidor, pela probidade e pelo compromisso com o interesse público.
+
+=== 2. Entregas realizadas no mandato (2023 a 2026)
+// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+A Unidade de Gestão da Integridade teve como principal resultado, em 2026, sua consolidação institucional como setor, composto por servidores efetivos comprometidos com o fortalecimento e a disseminação da cultura de integridade no âmbito da SETADES, contribuindo para o aprimoramento da governança, da transparência e da ética na gestão pública.
+
+Não obstante os avanços alcançados, a Unidade tem como compromisso prioritário a atualização do Plano de Integridade e da respectiva Matriz de Riscos, elaborados pelo Grupo de Trabalho constituído para essa finalidade, bem como a continuidade de ações de orientação, sensibilização e conscientização dos agentes públicos, visando à prevenção de irregularidades e à incorporação da integridade às práticas cotidianas da Secretaria.
+
+=== 3. Desafios para a continuidade da ação
+// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+A Unidade de Gestão da Integridade tem como desafio inicial, para os próximos anos, assegurar a continuidade do compromisso da alta gestão com o fortalecimento do Programa de Integridade, bem como ampliar o engajamento e a adesão dos servidores, promovendo a consolidação de uma cultura organizacional pautada pela ética, transparência, responsabilidade e compromisso com o interesse público.
+
+<<<

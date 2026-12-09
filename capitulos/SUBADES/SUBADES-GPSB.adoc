@@ -80,14 +80,14 @@ Assegurar o acompanhamento dos Planos de Ação construídos com os municípios,
 Institucionalizar uma metodologia permanente de monitoramento, com indicadores, registros e instrumentos de avaliação, além de assegurar equipe técnica, recursos financeiros e ferramentas tecnológicas que possibilitem o acompanhamento continuado da rede socioassistencial.
 
 <<<
-
+[[cofinanciamento-obras]]
 == Cofinanciamento Estadual para Construção, Reforma e Ampliação de Equipamentos Socioassistenciais
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-A ação consiste no cofinanciamento estadual destinado à construção, reforma e ampliação de equipamentos públicos da rede socioassistencial do Sistema Único de Assistência Social (SUAS), visando ampliar e qualificar a infraestrutura física dos serviços ofertados pelos municípios capixabas.
+A ação consiste no cofinanciamento estadual destinado à construção, reforma e ampliação de equipamentos públicos da rede socioassistencial do Sistema Único de Assistência Social - SUAS, visando ampliar e qualificar a infraestrutura física dos serviços ofertados pelos municípios capixabas.
 
-Os investimentos contemplam equipamentos da Proteção Social Básica e da Proteção Social Especial, incluindo Centros de Referência de Assistência Social (CRAS), Centros de Referência Especializados de Assistência Social (CREAS), Centros de Referência Especializados para População em Situação de Rua (Centro POP), Centros de Convivência e Fortalecimento de Vínculos e Unidades de Acolhimento.
+Os investimentos contemplam equipamentos da Proteção Social Básica e da Proteção Social Especial, incluindo Centros de Referência de Assistência Social - CRAS, Centros de Referência Especializados de Assistência Social - CREAS, Centros de Referência Especializados para População em Situação de Rua - Centro POP, Centros de Convivência e Fortalecimento de Vínculos e Unidades de Acolhimento.
 
 A atuação da GPSB compreende a orientação aos municípios, o acompanhamento dos instrumentos de cofinanciamento e a análise da documentação relativa à execução física e financeira, em articulação com as áreas técnicas envolvidas.
 
@@ -95,21 +95,20 @@ A iniciativa representa um investimento estratégico do Governo do Estado no for
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-* Implementação e acompanhamento de investimentos estaduais destinados à construção, reforma e ampliação de equipamentos socioassistenciais.
-* Contemplação de equipamentos públicos de diferentes modalidades de atendimento do SUAS, abrangendo CRAS, CREAS, Centro POP, Centros de Convivência e Unidades de Acolhimento.
-* Acompanhamento técnico e administrativo dos processos de cofinanciamento, com orientação aos municípios quanto aos procedimentos e às obrigações estabelecidas nos instrumentos.
-* Elaboração e acompanhamento de normativas para regulamentação e execução dos recursos estaduais.
-* Orientação aos municípios quanto à apresentação de documentação comprobatória, prestação de contas e cumprimento dos prazos de execução.
-* Articulação com as áreas técnicas envolvidas no acompanhamento das obras e na análise dos processos administrativos.
-* Acompanhamento dos prazos de execução e das demandas de prorrogação, visando assegurar a continuidade dos empreendimentos e a conclusão das obras.
+- Implementação e acompanhamento de investimentos estaduais destinados à construção, reforma e ampliação de equipamentos socioassistenciais.
+- Contemplação de equipamentos públicos de diferentes modalidades de atendimento do SUAS, abrangendo CRAS, CREAS, Centro POP, Centros de Convivência e Unidades de Acolhimento.
+- Acompanhamento técnico e administrativo dos processos de cofinanciamento, com orientação aos municípios quanto aos procedimentos e às obrigações estabelecidas nos instrumentos.
+- Elaboração e acompanhamento de normativas para regulamentação e execução dos recursos estaduais.
+- Orientação aos municípios quanto à apresentação de documentação comprobatória, prestação de contas e cumprimento dos prazos de execução.
+- Articulação com a Engenharia enquanto área técnica envolvida no acompanhamento da execução das obras e na atualização dos processos.
+- Acompanhamento dos prazos de execução e das demandas de prorrogação, visando assegurar a continuidade dos empreendimentos e a conclusão das obras.
 
-Dados quantitativos da ação:
+Entregas ocorridas entre 2023 e 2026, considerando todas os editais e portarias publicados:
 
-* Quantitativo de obras: 111.
-* Municípios contemplados: 70.
-* Valores repassados até novembro de 2026: 57.422.457,10
-* Obras inauguradas/concluídas até novembro de 2026: 07
-* Obras em andamento: 103
+* Quantitativo de obras: 171.
+* Municípios contemplados: 71.
+* Valores repassados até novembro de 2026: R$75.008.878,77
+- Obras inauguradas / concluídas até novembro: 65
 
 
 === 3. Desafios para a continuidade da ação
@@ -141,9 +140,9 @@ A iniciativa contempla os municípios beneficiários dos recursos previstos, com
 
 A iniciativa complementa os investimentos estaduais em infraestrutura física, buscando assegurar que os equipamentos socioassistenciais disponham de mobiliário adequado ao desenvolvimento das atividades e à oferta dos serviços à população.
 
-* Municípios contemplados: 48
+* Municípios contemplados: 48footnote:[Embora contemplado, o município de Viana não encaminhou a documentação exigida para viabilizar o recebimento do recurso.]
 * Número de Equipamentos: 63
-* Valores repassados: R$9.450.000,00footnote:[Embora contemplado, o município de Viana não encaminhou a documentação exigida para viabilizar o recebimento do recurso.]
+* Valores repassados: R$9.450.000,00
 
 Dados quantitativos da ação Portaria 049-S:
 

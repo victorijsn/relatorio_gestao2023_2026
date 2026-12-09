@@ -1,10 +1,10 @@
 = Subsecretaria de Estado para Assuntos Administrativos (SUBAAD)
 
-[.introducao]#UNIDADES TÉCNICAS: 5 • AÇÕES E PROCESSOS RELATADOS: 7#
+[.introducao]#UNIDADES TÉCNICAS: 6 • AÇÕES E PROCESSOS RELATADOS: 9#
 
-A Subsecretaria de Estado para Assuntos Administrativos - SUBAAD é responsável pela gestão e pelo suporte administrativo da SETADES, atuando na organização e execução de atividades relacionadas à administração, gestão de pessoas, patrimônio, almoxarifado, transporte, contratos, tecnologia da informação e demais recursos necessários ao funcionamento da Secretaria.
+A Subsecretaria de Estado para Assuntos Administrativos - SUBAAD é responsável pela gestão e pelo suporte administrativo da SETADES, atuando na organização e execução de atividades relacionadas à administração, gestão de pessoas, patrimônio, almoxarifado, transporte, contratos, engenharia, tecnologia da informação e demais recursos necessários ao funcionamento da Secretaria.
 
-Integram a sua estrutura a Gerência Administrativa - GADM, o Grupo Financeiro Setorial - GFS, a Gerência de Gestão de Convênios - GGCONV, o Grupo de Planejamento e Orçamento - GPO e o Grupo de Recursos Humanos - GRH.
+Integram a sua estrutura a Gerência Administrativa - GADM, o Grupo Financeiro Setorial - GFS, a Gerência de Gestão de Convênios - GGCONV, o Grupo de Planejamento e Orçamento - GPO, o Grupo de Recursos Humanos - GRH e o setor de Engenharia.
 
 .Quadro Síntese das Unidades e Responsáveis
 [cols="2,2,1", options="header"]
@@ -14,8 +14,9 @@ Integram a sua estrutura a Gerência Administrativa - GADM, o Grupo Financeiro S
 | Gerência de Gestão de Convênios (GGCONV) | Thiago Mendes dos Santos (Gerente) | 1
 | Gerência Administrativa (GADM) | Fabiana Cardinott Reis Mignone (Gerente) | 2
 | Grupo de Planejamento e Orçamento (GPO) | Maurício de Oliveira Silva Filho (Chefe de Grupo) | 2
-| Grupo Financeiro Setorial (GFS) | Fabiana Cardinott Reis Mignone (Chefe de Grupo) | 1
-| Grupo de Recursos Humanos (GRH) | Aurélio Simões Monteiro Júnior (Chefe de Grupo) | 1
+| Grupo Financeiro Setorial (GFS) | Délio Santana Ressurreição (Chefe de Grupo) | 1
+| Grupo de Recursos Humanos (GRH) | Aurélio Simões Monteiro Júnior (Chefe de Grupo) | 2
+| Engenharia | Elisangela Fantin Carneiro (Especialista em Políticas Públicas e Gestão Governamental) | 1
 |===
 
 '''

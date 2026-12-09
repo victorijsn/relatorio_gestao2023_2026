@@ -1,11 +1,11 @@
-= Grupo Financeiro Setorial (GFS)
+= GFS - Grupo Financeiro Setorial
 
 .Identificação da Unidade
 [cols="1,3", options="header"]
 |===
 | Campo | Preenchimento
 | *Subsecretaria* | Subsecretaria de Estado para Assuntos Administrativos (SUBAAD)
-| *Gerência ou setor* | Grupo Financeiro Setorial (GFS)
+| *Gerência ou setor* | GFS - Grupo Financeiro Setorial
 | *Responsável* | Délio Santana Ressurreição  (Chefe de grupo)
 | *Contato* | gfs@setades.es.gov.br / Telefone: (27) 3636-6831
 |===
@@ -18,7 +18,7 @@
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
 A iniciativa compreende a organização e a consolidação das informações institucionais, orçamentárias, financeiras e contábeis da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social - SETADES, com a finalidade de subsidiar a elaboração e o encaminhamento da prestação de contas anual ao Tribunal de Contas do Estado do Espírito Santo - TCEES, em atendimento às exigências legais e normativas do órgão de controle externo.
 
-O processo envolve a participação das unidades administrativas e técnicas da Secretaria no fornecimento de informações sobre a execução orçamentária e financeira, os resultados das políticas públicas, as ações desenvolvidas e os investimentos realizados. Nesse contexto, o Núcleo de Avaliação e Gestão da Informação - NAGI atua na articulação com as áreas, na padronização da coleta, na sistematização dos dados e na elaboração do Relatório de Gestão destinado ao TCEES, em integração com os setores responsáveis pelas informações contábeis e financeiras.
+O processo envolve a participação das unidades administrativas e técnicas da Secretaria no fornecimento de informações sobre a execução orçamentária e financeira, os resultados das políticas públicas, as ações desenvolvidas e os investimentos realizados. Nesse contexto, o Núcleo de Avaliação e Gestão da Informação - NAGI atua na articulação com as áreas, na padronização da coleta, na sistematização dos dados e na elaboração do <<relatorio-tcees,Relatório de Gestão destinado ao TCEES>>, em integração com os setores responsáveis pelas informações contábeis e financeiras.
 
 A prestação de contas possui periodicidade anual e constitui instrumento de transparência, controle e demonstração da aplicação dos recursos públicos e dos resultados alcançados pela gestão.
 
@@ -39,7 +39,7 @@ O trabalho contribuiu para organizar o fluxo interno de informações e fortalec
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-Um dos principais desafios é consolidar um acervo institucional centralizado, atualizado e de fácil consulta, que permita reunir informações e documentos produzidos pelas diferentes áreas da Secretaria. Nesse sentido, o HUB-SETADES representa uma iniciativa com potencial para apoiar a gestão do conhecimento, preservar registros institucionais e reduzir a dispersão de informações e o retrabalho nos processos de prestação de contas.
+Um dos principais desafios é consolidar um acervo institucional centralizado, atualizado e de fácil consulta, que permita reunir informações e documentos produzidos pelas diferentes áreas da Secretaria. Nesse sentido, o <<hub-setades,HUB-SETADES>> representa uma iniciativa com potencial para apoiar a gestão do conhecimento, preservar registros institucionais e reduzir a dispersão de informações e o retrabalho nos processos de prestação de contas.
 
 Também é necessário aprimorar os fluxos de coleta, conferência e validação dos dados, com definição de responsabilidades e prazos internos para cada unidade, de modo a evitar a concentração das demandas no período imediatamente anterior ao envio da prestação de contas.
 

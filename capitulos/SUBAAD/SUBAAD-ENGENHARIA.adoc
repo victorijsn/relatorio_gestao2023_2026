@@ -1,0 +1,88 @@
+= Engenharia
+
+.Identificação da Unidade
+[cols="1,3", options="header"]
+|===
+| Campo | Preenchimento
+| *Subsecretaria* | SUBAAD - Subsecretaria de Estado para Assuntos Administrativos
+| *Gerência ou setor* | Engenharia
+| *Responsável* | Elisangela Fantin Carneiro - Especialista em Políticas Públicas e Gestão Governamental
+| *Contato* | engenharia@setades.es.gov.br / Telefone: (27) 3636-6879
+|===
+
+'''
+
+== Acompanhamento Técnico do Projeto de Cofinanciamento Estadual para Construção, Reforma e Ampliação de Equipamentos Socioassistenciais
+
+=== 1. Descrição
+// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+A atuação da equipe de Engenharia compreende o acompanhamento técnico das etapas de execução física das obras e dos procedimentos relacionados ao repasse dos recursos financeiros. Esse acompanhamento ocorre desde a pactuação das propostas até as etapas de prestação de contas parcial e final, por meio da análise documental, emissão de pareceres técnicos e realização de visitas aos locais das intervenções.
+O trabalho é desenvolvido em parceria com os municípios e em articulação com as demais áreas administrativas e técnicas envolvidas, observando os instrumentos normativos que instituem e regulamentam a transferência voluntária de recursos de fundo a fundo.
+
+
+=== 2. Entregas realizadas no mandato (2023 a 2026)
+// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+- Acompanhamento de investimentos estaduais destinados à construção, reforma e ampliação de equipamentos socioassistenciais.
+- Acompanhamento técnico dos processos de cofinanciamento, com orientação aos municípios quanto aos procedimentos e às obrigações estabelecidas nos instrumentos.
+- Orientação técnica aos municípios quanto à apresentação de documentação e projetos, prestação de contas e cumprimento dos prazos de execução.
+- Articulação com a Gerência de Proteção Social Básica enquanto área técnica envolvida no acompanhamento das obras e na análise dos processos administrativos.
+- Acompanhamento dos prazos de execução e do repasse de recursos financeiros, visando assegurar a continuidade e a conclusão das obras.
+- Atualização de Banco de Dados para gerar o Painel de Andamento de Obras da SETADES.
+
+Dados quantitativos da ação (2023 a 2026):
+
+- Quantitativo de obras: 171
+- Municípios contemplados: 71
+- Valores repassados até a presente data: R$ 75.008.878,77
+
+.Resumo geral de obras por tipo de equipamento
+[cols="2,1,1,1", options="header"]
+|===
+| EQUIPAMENTO
+| A INICIAR
+| EM ANDAMENTO
+| CONCLUÍDO / INAUGURADO
+
+| CRAS
+| 10
+| 21
+| 27
+
+| CREAS
+| 7
+| 9
+| 33
+
+| CENTRO CONVIVÊNCIA
+| 10
+| 21
+| 5
+
+| UNIDADE DE ACOLHIMENTO
+| 10
+| 17
+| 0
+
+| CENTRO POP
+| 0
+| 1
+| 0
+
+| *TOTAL*
+| *37*
+| *69*
+| *65*
+|===
+
+
+=== 3. Desafios para a continuidade da ação
+// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+A continuidade da ação envolve o desafio de monitorar obras distribuídas em diferentes regiões do território estadual, considerando o volume de processos administrativos que demandam análise documental, emissão de pareceres, orientação aos municípios e realização de visitas técnicas. Essa abrangência territorial exige capacidade operacional e planejamento contínuo das atividades de acompanhamento.
+
+Também se destaca a necessidade de aprimorar os mecanismos de monitoramento e os recursos tecnológicos disponíveis, de modo a permitir a identificação tempestiva de atrasos, a antecipação de riscos e o acompanhamento sistemático das etapas de execução, contribuindo para a conclusão dos equipamentos financiados.
+
+Outro desafio é o quantitativo reduzido de servidores na equipe técnica, diante da necessidade de profissionais com formação especializada e das atribuições envolvidas no acompanhamento das obras.
+
+Nesse contexto, a continuidade e o aprimoramento da ação dependem do fortalecimento da capacidade técnica e operacional da equipe, da manutenção de profissionais qualificados e do aperfeiçoamento dos instrumentos de gestão e monitoramento, visando assegurar maior eficiência, transparência e efetividade na aplicação dos recursos estaduais.
+
+<<<

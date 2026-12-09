@@ -42,3 +42,34 @@ Em dezembro de 2026, o setor conta com os seguintes servidores envolvidos:
 Dessa forma, é de fundamental importância garantir a continuidade da equipe técnica, o fortalecimento da capacidade operacional do setor, a qualificação permanente dos servidores e o aprimoramento dos recursos tecnológicos, visando assegurar maior eficiência, transparência e efetividade na gestão das parcerias com as Organizações da Sociedade Civil.
 
 <<<
+
+
+.Identificação da Unidade
+[cols="1,3", options="header"]
+|===
+| Campo | Preenchimento
+| *Subsecretaria* | SUBADES – Subsecretaria de Estado de Assistência e Desenvolvimento Social
+| *Gerência ou setor* | Gabinete SUBADES
+| *Responsável* | Lutz Franthesco da Silva Rocha (Analista do executivo)
+| *Contato* | lutz@setades.es.gov.br / Telefone: (27)3636-6822
+|===
+
+'''
+
+== 1. Descrição
+// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+Ao estabelecer parcerias com Organizações da Sociedade Civil, a iniciativa reconhece o papel estratégico dessas entidades na execução direta das ações e amplia a capacidade de resposta do Estado frente às demandas sociais mais sensíveis, prevendo ainda o repasse de R$75 mil reais por entidade em cada parceria firmada.
+
+A partir da seleção, foram celebrados Termos de Colaboração, voltados para estruturação dos serviços destinados ao atendimento de pessoas com deficiência e às instituições de longa permanência para idosos (ILPIs), executados por Organizações da Sociedade Civil (OSC).
+
+
+== 2. Entregas realizadas no mandato (2023 a 2026)
+// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+Com um investimento de R$7,5 milhões e a habilitação de 100 OSC, já foram celebradas mais de 85 parcerias, demonstrando que a iniciativa evidencia a prioridade atribuída à área social e seu potencial de impacto. Além de promover inclusão e garantir direitos, a ação contribui para a ampliação do atendimento, a melhoria da qualidade dos serviços prestados e o fortalecimento de uma rede socioassistencial mais eficiente, humanizada e articulada nos territórios, especialmente junto aos públicos em situação de maior vulnerabilidade.
+
+== 3. Desafios para a continuidade da ação
+// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+Vale ressaltar que com o início da vigência de aproximadamente 85 parcerias entre os meses de abril e novembro de 2026, contando com um único servidor designado como gestor, este se depara com uma sobrecarga relativa à gestão, bem como a atuação em processos que se encontram na fase de celebração.
+Ainda, deve-se considerar como um desafio a possibilidade de descontinuidade da ação, dada a ausência de previsão de novos editais.
+
+<<<
