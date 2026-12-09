@@ -7,10 +7,26 @@
 | *Subsecretaria* | Subsecretaria para Assuntos Administrativos
 | *Gerência ou setor* | GRH - Grupo de Recursos Humanos
 | *Responsável* | Aurélio Simões Monteiro Júnior
-| *Contato* | colt@setades.es.gov.br / Telefone: (27) 3636-6847
+| *Contato* | grh@setades.es.gov.br / colt@setades.es.gov.br / Telefone: (27) 3636-6847
 |===
 
 '''
+
+== Gestão dos registros funcionais
+
+=== 1. Descrição
+// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+A iniciativa compreende a organização e a manutenção dos registros funcionais dos servidores e servidoras da Secretaria de Trabalho, Assistência e Desenvolvimento Social (SETADES), visando garantir a segurança jurídica, a transparência e a eficiência da administração pública, além de resguardar os direitos de ambas as partes. O processo abrange desde a comprovação de tempo de contribuição, concessão de férias e controle de afastamentos médicos até o registro de progressões na carreira e adicionais previstos na Lei nº 46/94. Ademais, essa documentação fundamenta os atos administrativos essenciais, servindo como suporte probatório em auditorias e processos judiciais, ao mesmo tempo em que assegura o cumprimento da Lei de Acesso à Informação e fortalece a transparência no controle dos gastos com pessoal.
+
+=== 2. Entregas realizadas no mandato (2023 a 2026)
+// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+No período de 2023 a 2026, o Grupo de Recursos Humanos da SETADES realizou a manutenção contínua e a qualificação do banco de dados funcional de todo o quadro de pessoal. Essa gestão possibilitou a emissão regular de relatórios gerenciais para o monitoramento e a tomada de decisões estratégicas na área de pessoal. Entre as principais entregas efetuadas no mandato, destacam-se a realização anual de mais de 200 registros de afastamentos médicos, o acompanhamento dos períodos aquisitivos de férias de mais de 140 servidores e a gestão mensal da compra de vale-transporte para servidores e estagiários da instituição. Adicionalmente, foram conduzidos pelo setor a gestão da contratação de estagiários e os registros e acompanhamento anual do processo de avaliação de desempenho dos servidores efetivos.
+
+=== 3. Desafios para a continuidade da ação
+// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+O principal desafio para a continuidade e eficiência das atividades reside na defasagem do quadro de pessoal responsável pelas rotinas operacionais do setor. Atualmente, a unidade conta com apenas dois servidores dedicados à gestão e execução de todos os registros funcionais de mais de 140 colaboradores. Essa limitação operacional sobrecarrega a equipe e exige o reforço no quantitativo de pessoal para assegurar a celeridade do atendimento às demandas internas e a plena manutenção das rotinas de recursos humanos.
+
+<<<
 
 == Comissão Especial do Teletrabalho
 

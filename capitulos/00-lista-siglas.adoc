@@ -59,6 +59,7 @@
 | *GPSB* | Gerência de Proteção Social Básica
 | *GPSE* | Gerência de Proteção Social Especial
 | *GRH* | Grupo de Recursos Humanos
+| *GS* | Gabinete da Secretária
 | *GSAN* | Gerência de Segurança Alimentar e Nutricional
 | *GSUAS* | Gerência do Sistema Único de Assistência Social
 | *GTI* | Grupo de Tecnologia da Informação
@@ -82,6 +83,7 @@
 | *OPIC* | Observatório da Primeira Infância Capixaba
 | *OSC* | Organização da Sociedade Civil
 | *OTES* | Observatório do Trabalho do Espírito Santo
+| *OTJUR* | Grupo de Orientação Técnico-Jurídica
 | *PAA* | Programa de Aquisição de Alimentos
 | *PAEFI* | Serviço de Proteção e Atendimento Especializado a Famílias e Indivíduos
 | *PAIF* | Serviço de Proteção e Atendimento Integral à Família
@@ -124,6 +126,7 @@
 | *SUBGEP* | Subsecretaria de Estado de Gestão de Programas e Projetos
 | *SUBTRAB* | Subsecretaria de Estado de Trabalho, Emprego e Geração de Renda
 | *TCEES* | Tribunal de Contas do Estado do Espírito Santo
+| *UGI* | Unidade de Gestão da Integridade
 | *UNAED* | Unidade de Atendimento ao Deficiente
 |===
 

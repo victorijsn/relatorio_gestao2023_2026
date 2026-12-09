@@ -11,7 +11,7 @@
 |===
 
 '''
-
+[[hub-setades]]
 == HUB - SETADES: Projeto de Gestão do Conhecimento da Secretaria
 
 === 1. Descrição
@@ -106,11 +106,12 @@ Por fim, a sustentabilidade da iniciativa depende da capacitação contínua das
 
 <<<
 
+[[relatorio-tcees]]
 == Relatório de Gestão para o Tribunal de Contas do Espírito Santo
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-A elaboração e consolidação do Relatório Anual de Prestação de Contas consiste no mapeamento e na organização detalhada de todas as ações, serviços e investimentos realizados pelos setores da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social. Essa iniciativa cumpre uma obrigação legal periódica, cujo envio ao Tribunal de Contas do Estado do Espírito Santo - TCEES deve ocorrer impreterivelmente até o dia 31 de março, sob risco de penalidades administrativas e legais para a gestão pública. O trabalho segue uma estrutura padronizada para articular dados de todas as áreas administrativas e operacionais, assegurando a transparência das entregas estaduais e a comprovação da aplicação dos recursos públicos.
+A elaboração e consolidação do Relatório Anual de Prestação de Contas consiste no mapeamento e na organização detalhada de todas as ações, serviços e investimentos realizados pelos setores da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social. Essa iniciativa cumpre uma obrigação legal periódica, cujo envio ao Tribunal de Contas do Estado do Espírito Santo - TCEES deve ocorrer impreterivelmente até o dia 31 de março, sob risco de penalidades administrativas e legais para a gestão pública conforme estabelecido na https://www.tcees.tc.br/wp-content/uploads/2020/12/InstrucaoNormativa68-2020-4-1.pdf[Instrução normativa do TCEES nº68 de 08 de dezembro de 2020]. O trabalho segue uma estrutura padronizada para articular dados de todas as áreas administrativas e operacionais, assegurando a transparência das entregas estaduais e a comprovação da aplicação dos recursos públicos.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
@@ -162,7 +163,7 @@ A continuidade e o aprimoramento do planejamento estratégico dependem do fortal
 
 <<<
 
-== Gestão da Parceria com Motriz, Secretaria de Estado de Gestão e Recursos Humanos - SEGER e Fundação de Amparo à Pesquisa e Inovação do Espírito Santo - FAPES para o Programa de Trainee em Gestão da Inovação em Políticas Pública
+== Gestão da Parceria com Motriz, Secretaria de Estado de Gestão e Recursos Humanos - SEGER e Fundação de Amparo à Pesquisa e Inovação do Espírito Santo - FAPES para o Programa de Trainee em Gestão da Inovação em Políticas Públicas
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).

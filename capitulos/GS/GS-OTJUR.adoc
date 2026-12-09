@@ -1,0 +1,41 @@
+= OTJUR - Grupo de Orientação Técnico-Jurídica
+
+.Identificação da Unidade
+[cols="1,3", options="header"]
+|===
+| Campo | Preenchimento
+| *Vinculação* | GS - Gabinete da Secretária
+| *Gerência ou setor* | OTJUR - Grupo de Orientação Técnico-Jurídica
+| *Responsável* | Lívia Maria Lages Vieira (Coordenadora)
+| *Contato* | otjur@setades.es.gov.br
+|===
+
+'''
+
+== Atuação do Grupo de Orientação Técnico-Jurídica (OTJUR).
+
+=== 1. Descrição
+// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+Instituído pela Portaria SETADES nº 050-S, de 21 de maio de 2024, o Grupo de Orientação Técnico-Jurídica (OTJUR) é a unidade vinculada ao Gabinete responsável por prestar suporte técnico-jurídico interno aos servidores e às áreas técnicas da SETADES, bem como por viabilizar o cumprimento tempestivo das determinações judiciais em que a Secretaria é demandada.
+
+A iniciativa atende diretamente o público interno da Secretaria (subsecretarias, gerências, setores técnicos e grupos de trabalho) na interpretação de textos legais, na elaboração e análise de minutas de atos normativos (portarias, resoluções, instruções e decretos) e no exame cooperativo de minutas de editais, contratos, convênios, acordos e instrumentos congêneres, atuando também na articulação com a Procuradoria-Geral do Estado do Espírito Santo (PGE-ES) e outros órgãos públicos quando necessário ao atendimento de demandas judiciais. Sua atuação ocorre em caráter contínuo, com tramitação via e-flow integrado ao e-docs para o atendimento das solicitações de orientações técnico-jurídicas, observando-se os entendimentos firmados pela PGE-ES sem substituir sua competência constitucional.
+
+=== 2. Entregas realizadas no mandato (2023 a 2026)
+// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+A partir de sua criação em maio de 2024, o OTJUR consolidou o fluxo de suporte jurídico preventivo e de gestão de demandas judiciais na SETADES, com destaque para as seguintes entregas:
+
+- regulamentação do funcionamento interno do grupo, definição de fluxo exclusivo via e-flow/e-docs (eliminando consultas informais) e padronização das manifestações oficiais (Orientações Técnicas, Despachos, Memorandos, Ofícios e Circulares).
+- emissão de (83) Orientações Técnicas e (657) despachos/manifestações de apoio jurídico.
+- elaboração e/ou análise cooperativa de (33) minutas de atos normativos (portarias, resoluções, decretos e instruções) e de (2) minutas de editais, contratos, convênios, termos de fomento/colaboração e instrumentos congêneres.
+- acompanhamento estratégico e articulação intersetorial para viabilização do cumprimento de diversas decisões judiciais e medidas liminares dentro dos prazos processuais estabelecidos pelo Poder Judiciário.
+- Acompanhamento institucional e governança: participação em reuniões técnicas (internas e externas) e grupos de trabalho.
+
+
+=== 3. Desafios para a continuidade da ação
+// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+Manutenção da celeridade e da qualidade técnica diante do elevado volume e da complexidade das demandas das diversas áreas da Secretaria, considerando o quadro técnico enxuto (dois servidores designados). Nesse contexto, destaca-se a necessidade de fortalecimento da capacidade operacional, mediante aprimoramento dos fluxos de trabalho, otimização da distribuição das atividades e capacitação contínua da equipe.
+
+Além do aprimoramento de ferramentas e painéis de acompanhamento de prazos judiciais e indicadores de produtividade, reduzindo controles manuais e mitigando riscos de perda de prazo ou retrabalho.
+
+
+<<<
