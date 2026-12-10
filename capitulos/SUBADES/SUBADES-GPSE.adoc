@@ -24,8 +24,6 @@ O trabalho estadual precisa acompanhar tanto a implantação como as condições
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
 Em 2025, foi alcançada a cobertura de Centros de Referência Especializados de Assistência Social - CREAS nos 78 municípios capixabas, assegurando a universalização da presença desse equipamento no território estadual. A entrega, anunciada oficialmente em novembro daquele ano, representa um marco para a expansão e a organização da Proteção Social Especial - PSE no Espírito Santo. Em 2026, teve continuidade a agenda de apoio técnico e articulação com as coordenações municipais, conforme registrado na reunião da Região Macro Sul.
 
-A partir da consolidação dessa cobertura territorial, o desafio da gestão estadual consiste em assegurar a qualidade e a continuidade dos serviços ofertados, com atenção às condições de funcionamento das unidades, à composição e à qualificação das equipes técnicas e às possíveis barreiras de acesso aos serviços nos diferentes territórios municipais.
-
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
 Assegurar a sustentação das unidades e a continuidade dos acompanhamentos, com atenção à rotatividade de profissionais, às áreas rurais e às localidades distantes das sedes. Também é necessário aperfeiçoar os registros para analisar a demanda e orientar o apoio técnico, distinguindo quantidade de unidades, cobertura municipal e famílias acompanhadas.
@@ -136,7 +134,7 @@ Acompanhar adesões, transferências e etapas de implantação, articulando o cu
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
 A qualificação da infraestrutura física e dos equipamentos da rede socioassistencial constitui condição importante para a organização e a qualidade da oferta dos serviços da Proteção Social Especial - PSE. Nesse contexto, a GPSE atua na análise e na manifestação técnica sobre as necessidades dos equipamentos de sua área de abrangência, contribuindo para as iniciativas institucionais de construção, reforma, ampliação e aquisição de mobiliário e equipamentos.
 
-No âmbito dessas iniciativas, a atuação ocorre de forma articulada com as unidades responsáveis pela gestão administrativa dos projetos e com a engenharia, de modo a assegurar que as características dos espaços físicos e os equipamentos previstos sejam compatíveis com as finalidades dos serviços, as atividades desenvolvidas e as necessidades dos públicos atendidos.
+No âmbito dessas iniciativas, a atuação ocorre de forma articulada com as unidades responsáveis pela gestão administrativa dos projetos e com a <<engenharia, Engenharia>> de modo a assegurar que as características dos espaços físicos e os equipamentos previstos sejam compatíveis com as finalidades dos serviços, as atividades desenvolvidas e as necessidades dos públicos atendidos.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
