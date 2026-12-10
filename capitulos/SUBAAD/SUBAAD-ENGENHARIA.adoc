@@ -1,3 +1,4 @@
+[[engenharia]]
 = Engenharia
 
 .Identificação da Unidade
@@ -16,7 +17,7 @@
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-A atuação da equipe de Engenharia compreende o acompanhamento técnico das etapas de execução física das obras e dos procedimentos relacionados ao repasse dos recursos financeiros. Esse acompanhamento ocorre desde a pactuação das propostas até as etapas de prestação de contas parcial e final, por meio da análise documental, emissão de pareceres técnicos e realização de visitas aos locais das intervenções.
+Esta atividade é realizada em parceiria com a Gerência de Proteção Social Básica, na execução do projeto de <<cofinanciamento-obras, Cofinanciamento Estadual para Construção, Reforma e Ampliação de Equipamentos Socioassistenciais>>. A atuação da equipe de Engenharia compreende o acompanhamento técnico das etapas de execução física das obras e dos procedimentos relacionados ao repasse dos recursos financeiros. Esse acompanhamento ocorre desde a pactuação das propostas até as etapas de prestação de contas parcial e final, por meio da análise documental, emissão de pareceres técnicos e realização de visitas aos locais das intervenções.
 O trabalho é desenvolvido em parceria com os municípios e em articulação com as demais áreas administrativas e técnicas envolvidas, observando os instrumentos normativos que instituem e regulamentam a transferência voluntária de recursos de fundo a fundo.
 
 

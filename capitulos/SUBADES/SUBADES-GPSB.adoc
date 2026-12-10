@@ -100,7 +100,7 @@ A iniciativa representa um investimento estratégico do Governo do Estado no for
 - Acompanhamento técnico e administrativo dos processos de cofinanciamento, com orientação aos municípios quanto aos procedimentos e às obrigações estabelecidas nos instrumentos.
 - Elaboração e acompanhamento de normativas para regulamentação e execução dos recursos estaduais.
 - Orientação aos municípios quanto à apresentação de documentação comprobatória, prestação de contas e cumprimento dos prazos de execução.
-- Articulação com a Engenharia enquanto área técnica envolvida no acompanhamento da execução das obras e na atualização dos processos.
+- Articulação com a <<engenharia, Engenharia>> enquanto área técnica envolvida no acompanhamento da execução das obras e na atualização dos processos.
 - Acompanhamento dos prazos de execução e das demandas de prorrogação, visando assegurar a continuidade dos empreendimentos e a conclusão das obras.
 
 Entregas ocorridas entre 2023 e 2026, considerando todas os editais e portarias publicados:
