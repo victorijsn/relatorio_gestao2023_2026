@@ -72,13 +72,19 @@ O https://setades.es.gov.br/incluir20[Caderno Teórico Metodológico] constitui 
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-Entre as principais entregas, destaca-se a elaboração e o lançamento do Caderno Teórico-Metodológico, consolidando a abordagem multidimensional da pobreza como referência para a organização e o desenvolvimento do Programa. Também foram realizados ciclos de debates sobre vulnerabilidades sociais, ampliando a discussão sobre os fatores que condicionam a pobreza e as estratégias para seu enfrentamento. No âmbito do fortalecimento da Proteção Social Básica, houve continuidade do repasse de recursos do Fundo Estadual de Assistência Social - FEAS para apoiar a atuação das equipes municipais do PAIF. Ver <<equipes-incluir,cofinanciamento das equipes complementares do Incluir>>.
+* Elaboração e lançamento do Caderno Teórico-Metodológico do Programa INCLUIR 2.0, consolidando a abordagem multidimensional da pobreza e as diretrizes de atuação organizadas em quatro eixos.
+* Realização de ciclos de debates sobre vulnerabilidades sociais e pobreza, ampliando a discussão institucional sobre os fatores multidimensionais que condicionam a pobreza e as estratégias para seu enfrentamento.
+* Sistematização de referências para orientar a organização das ações do Programa e subsidiar o planejamento de iniciativas relacionadas ao acompanhamento familiar, à transferência de renda, à segurança alimentar e à inclusão produtiva.
+
+No âmbito do fortalecimento da Proteção Social Básica, destaca-se também a continuidade do cofinanciamento estadual das equipes complementares do Programa Incluir, por meio do Fundo Estadual de Assistência Social - FEAS, para apoiar a atuação dos municípios no acompanhamento familiar. Essa iniciativa possui ação específica no Relatório de Gestão. Ver <<equipes-incluir,cofinanciamento das equipes complementares do Incluir>>.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-Os principais desafios envolvem o fortalecimento da governança intersetorial do Programa, com formalização de instâncias de coordenação e maior articulação entre as secretarias estaduais parceiras, de modo a assegurar o alinhamento de responsabilidades e a integração das ações. Também se destaca a necessidade de aprimorar os instrumentos de monitoramento, com definição de indicadores de resultados e estabelecimento de fluxos para compartilhamento de informações entre as políticas envolvidas.
+Após a elaboração do Caderno, o principal desafio consiste em ampliar sua aplicação como referência para o planejamento e a execução das ações do Programa, de modo que a abordagem multidimensional da pobreza seja incorporada aos instrumentos de acompanhamento familiar e às práticas das políticas envolvidas.
 
-Outro desafio consiste em avançar na construção e utilização do Índice de Pobreza Multidimensional Capixaba - IPM Capixaba, buscando traduzir seus resultados em subsídios práticos para o diagnóstico, a identificação de vulnerabilidades e o planejamento do acompanhamento familiar pelos serviços de proteção social. Para isso, será necessário assegurar suporte técnico continuado aos municípios, considerando suas diferentes capacidades institucionais e operacionais.
+Também é necessário avançar na tradução dos fundamentos metodológicos em orientações operacionais que possam subsidiar gestores e equipes municipais, considerando as diferentes capacidades institucionais e a realidade dos territórios.
+
+Outro aspecto relevante é assegurar a atualização e a utilização do referencial metodológico diante dos aperfeiçoamentos realizados no Programa, de forma que o documento permaneça alinhado às diretrizes, aos instrumentos de diagnóstico e aos mecanismos de monitoramento que venham a ser instituídos.
 
 <<<
 
