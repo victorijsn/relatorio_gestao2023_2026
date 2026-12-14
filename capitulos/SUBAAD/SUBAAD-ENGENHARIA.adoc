@@ -17,17 +17,15 @@
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-Esta atividade é realizada em parceiria com a Gerência de Proteção Social Básica, na execução do projeto de <<cofinanciamento-obras, Cofinanciamento Estadual para Construção, Reforma e Ampliação de Equipamentos Socioassistenciais>>. A atuação da equipe de Engenharia compreende o acompanhamento técnico das etapas de execução física das obras e dos procedimentos relacionados ao repasse dos recursos financeiros. Esse acompanhamento ocorre desde a pactuação das propostas até as etapas de prestação de contas parcial e final, por meio da análise documental, emissão de pareceres técnicos e realização de visitas aos locais das intervenções.
+Esta atividade é realizada em parceiria com a Gerência de Proteção Social Básica, na execução do projeto de <<cofinanciamento-obras, Cofinanciamento Estadual para Construção, Reforma e Ampliação de Equipamentos Socioassistenciais>>. A atuação da equipe de Engenharia compreende o acompanhamento técnico e arquitetônico das etapas de execução física das obras, como requisitos para os repasses financeiros das parcelas. Esse acompanhamento ocorre desde a pactuação das propostas até as etapas de prestação de contas parcial e final, por meio da análise documental, emissão de pareceres técnicos e realização de visitas aos locais das intervenções.
 O trabalho é desenvolvido em parceria com os municípios e em articulação com as demais áreas administrativas e técnicas envolvidas, observando os instrumentos normativos que instituem e regulamentam a transferência voluntária de recursos de fundo a fundo.
 
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-- Acompanhamento de investimentos estaduais destinados à construção, reforma e ampliação de equipamentos socioassistenciais.
-- Acompanhamento técnico dos processos de cofinanciamento, com orientação aos municípios quanto aos procedimentos e às obrigações estabelecidas nos instrumentos.
-- Orientação técnica aos municípios quanto à apresentação de documentação e projetos, prestação de contas e cumprimento dos prazos de execução.
+- Acompanhamento técnico dos processos de obras, com orientação aos municípios quanto a adequação dos projetos às diretrizes das unidades estabelecidas pelo governo federal e pelas normas técnicas vigentes.
+- Orientação técnica aos municípios quanto à apresentação de documentação ou de informações em todas as etapas da construção ou reforma.
 - Articulação com a Gerência de Proteção Social Básica enquanto área técnica envolvida no acompanhamento das obras e na análise dos processos administrativos.
-- Acompanhamento dos prazos de execução e do repasse de recursos financeiros, visando assegurar a continuidade e a conclusão das obras.
 - Atualização de Banco de Dados para gerar o Painel de Andamento de Obras da SETADES.
 
 Dados quantitativos da ação (2023 a 2026):
@@ -78,12 +76,10 @@ Dados quantitativos da ação (2023 a 2026):
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-A continuidade da ação envolve o desafio de monitorar obras distribuídas em diferentes regiões do território estadual, considerando o volume de processos administrativos que demandam análise documental, emissão de pareceres, orientação aos municípios e realização de visitas técnicas. Essa abrangência territorial exige capacidade operacional e planejamento contínuo das atividades de acompanhamento.
+A continuidade da ação envolve o desafio de monitorar obras distribuídas em diferentes regiões do território estadual, considerando o alto volume de processos administrativos e a necessidade de realização de visitas técnicas. Essa abrangência territorial exige capacidade operacional e planejamento contínuo das atividades de acompanhamento. Existe a necessidade de aprimoramento dos mecanismos de monitoramento, de modo a permitir a identificação tempestiva de atrasos, a antecipação de riscos e o acompanhamento sistemático das etapas de execução, contribuindo para a conclusão dos equipamentos financiados.
 
-Também se destaca a necessidade de aprimorar os mecanismos de monitoramento e os recursos tecnológicos disponíveis, de modo a permitir a identificação tempestiva de atrasos, a antecipação de riscos e o acompanhamento sistemático das etapas de execução, contribuindo para a conclusão dos equipamentos financiados.
+Destaca-se o quantitativo reduzido de servidores na equipe técnica de engenharia, diante da necessidade de profissionais com formação especializada e das atribuições envolvidas no acompanhamento das obras. Uma possibilidade é formalizar o setor no organograma da secretaria, com definição clara de formações profissionais e quantitativos de servidores compatível com a demanda.
 
-Outro desafio é o quantitativo reduzido de servidores na equipe técnica, diante da necessidade de profissionais com formação especializada e das atribuições envolvidas no acompanhamento das obras.
-
-Nesse contexto, a continuidade e o aprimoramento da ação dependem do fortalecimento da capacidade técnica e operacional da equipe, da manutenção de profissionais qualificados e do aperfeiçoamento dos instrumentos de gestão e monitoramento, visando assegurar maior eficiência, transparência e efetividade na aplicação dos recursos estaduais.
+Nesse contexto, a continuidade e o aprimoramento da ação dependem do fortalecimento da capacidade técnica e operacional da equipe de engenharia, da manutenção de profissionais qualificados e do aperfeiçoamento dos instrumentos de gestão e monitoramento, visando assegurar maior eficiência, transparência e efetividade na aplicação dos recursos estaduais.
 
 <<<
