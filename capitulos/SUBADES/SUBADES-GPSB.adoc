@@ -115,7 +115,7 @@ Entregas ocorridas entre 2023 e 2026, considerando todas os editais e portarias 
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
 Garantir a continuidade dos investimentos estaduais destinados à expansão e qualificação da infraestrutura socioassistencial, considerando a disponibilidade orçamentária e financeira, o planejamento das demandas municipais e a capacidade de execução dos municípios.
 
-Entre os principais desafios estão o acompanhamento das obras, a superação de entraves administrativos e operacionais, a compatibilização dos prazos de execução com os cronogramas físicos e financeiros e o fortalecimento da articulação entre as áreas técnicas responsáveis pelo acompanhamento dos empreendimentos.
+Entre os principais desafios estão o acompanhamento das obras, a superação de entraves administrativos e operacionais, a compatibilização dos prazos de execução com os cronogramas físicos e financeiros e o fortalecimento da articulação entre as áreas técnicas responsáveis pelo acompanhamento dos empreendimentos. Em particular, a superação dos entraves poderia ser solucionada com a criação de uma coordenação específica, uma vez que não compete à Gerência a orientação dos aspectos técnicos da execução das obras e a oferta de apoio técnico sobre os serviços da Proteção Social Especial.
 
 Também é necessário manter mecanismos de monitoramento que permitam identificar atrasos, antecipar riscos e assegurar que os equipamentos financiados sejam concluídos e efetivamente incorporados à rede pública de atendimento do SUAS.
 
@@ -154,7 +154,7 @@ Dados quantitativos da ação Portaria 049-S:
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
 Assegurar a continuidade dos investimentos destinados à estruturação dos equipamentos socioassistenciais, considerando a necessidade de atualização do mobiliário, a ampliação da cobertura dos equipamentos e a disponibilidade de recursos orçamentários e financeiros.
 
-Constituem desafios o acompanhamento da execução dos recursos pelos municípios, a observância dos prazos e das exigências normativas, a análise da documentação comprobatória e a articulação entre as áreas técnicas e administrativas envolvidas.
+Constituem desafios o acompanhamento da execução dos recursos pelos municípios, a observância dos prazos e das exigências normativas, a análise da documentação comprobatória e a articulação entre as áreas técnicas e administrativas envolvidas. Assim como no projeto <<cofinanciamento-obras, Cofinanciamento Estadual para Construção, Reforma e Ampliação de Equipamentos Socioassistenciais>>, não compete à Gerência a orientação dos aspectos técnicos pasa a aquisição de mobiliários e a oferta de apoio técnico sobre os serviços da Proteção Social Especial.
 
 Também será necessário avaliar continuamente as necessidades de estruturação dos equipamentos, de forma a orientar futuros investimentos estaduais e garantir melhores condições de atendimento à população.
 
