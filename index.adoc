@@ -69,7 +69,7 @@ include::capitulos/SUBADES/SUBADES-GBTR.adoc[leveloffset=+1]
 
 include::capitulos/SUBADES/SUBADES-GSUAS.adoc[leveloffset=+1]
 
-include::capitulos/SUBADES/SUBADES-GSUAS-VIGILANCIA.adoc[leveloffset=+2]
+include::capitulos/SUBADES/SUBADES-GSUAS-VIGILANCIA.adoc[leveloffset=+1]
 
 include::capitulos/SUBADES/SUBADES-GSAN.adoc[leveloffset=+1]
 
