@@ -103,10 +103,10 @@ A seguir, apresentam-se os dados consolidados do Relatório de Execução do CDA
 - *Infraestrutura tecnológica:* acompanhamento do desenvolvimento do novo SisCDA pelo PRODEST, incluindo testes, validação de funcionalidades e migração de dados.
 - *Suporte técnico:* necessidade de profissionais especializados em Tecnologia da Informação para apoiar o desenvolvimento, a implantação e a manutenção dos sistemas.
 - *Manutenção do sistema atual:* continuidade dos serviços de manutenção corretiva, preventiva e evolutiva do SisCDA até a conclusão da transição, considerando o encerramento do contrato em 03/07/2027.
-- Equipe técnica: manutenção de equipe multidisciplinar, composta por profissionais das áreas de Nutrição, Serviço Social e Ciências Agrárias.
-- Pagamento aos agricultores familiares: serviço operacionalizado pelo Banestes, considerando o encerramento do contrato em 06/03/2029.
-- Recursos orçamentários: disponibilidade de recursos para manutenção da estrutura operacional, tecnológica e administrativa do Programa.
-- Governança: formalização da composição da Comissão Gestora do CDA, visando ao fortalecimento da gestão e do acompanhamento do Programa.
+- *Equipe técnica:* garantir manutenção de equipe multidisciplinar, composta por profissionais das áreas de Nutrição, Serviço Social e Ciências Agrárias. Hoje existem profissionais em cargos comissionais e de Designação Temporária que podem afetar a execução do Programa.
+- *Pagamento aos agricultores familiares:* serviço operacionalizado pelo Banestes, considerando o encerramento do contrato em 06/03/2029.
+- *Recursos orçamentários:* disponibilidade de recursos para manutenção da estrutura operacional, tecnológica e administrativa do Programa.
+- *Governança:* formalização da composição da Comissão Gestora do CDA, visando ao fortalecimento da gestão e do acompanhamento do Programa.
 
 
 <<<
@@ -209,9 +209,9 @@ Permanece em tramitação o processo nº 2025-3JX2R, referente à Associação G
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
 Execução orçamentária: operacionalização dos recursos do FUNCOP já garantidos para 2027, destinados à celebração de mais três parcerias.
 
-Equipe técnica: disponibilidade de profissional nutricionista para acompanhamento técnico e monitoramento da execução das cozinhas solidárias.
-
-Gestão das parcerias: atualização dos gestores titular e suplente responsáveis pelo acompanhamento dos Termos de Colaboração vigentes ou instituição da Comissão Gestora, visando o monitoramento das parcerias.
+- *Equipe técnica:* disponibilidade de profissional nutricionista para acompanhamento técnico e monitoramento da execução das cozinhas solidárias.
+- *Gestão das parcerias:* atualização dos gestores titular e suplente responsáveis pelo acompanhamento dos Termos de Colaboração vigentes ou instituição da Comissão Gestora, visando o monitoramento das parcerias.
+- *Lançamento de novo edital:* com a consolidação dos projetos pilotos, o desafio é amplicar o projeto para outras regiões do Estado por meio do lançamento de novos editais.
 
 <<<
 
