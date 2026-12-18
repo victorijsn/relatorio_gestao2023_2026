@@ -8,6 +8,8 @@
 | *Gerência ou setor* | GFS - Grupo Financeiro Setorial
 | *Responsável* | Délio Santana Ressurreição  (Chefe de grupo)
 | *Contato* | gfs@setades.es.gov.br / Telefone: (27) 3636-6831
+| *Normativos* | https://compendio-setades.baserow.site/GFS[Clique aqui para acessar os documentos do setor]
+
 |===
 
 '''
