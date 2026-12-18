@@ -6,6 +6,7 @@
 
 .EXAMPLE
     .\compilar.ps1
+    .\compilar.ps1 -Html
     .\compilar.ps1 -PadronizarCapitulos
     .\compilar.ps1 -ImportarDocx
     .\compilar.ps1 -ImportarDocx -SobrescreverDocx
@@ -17,7 +18,8 @@ param (
     [switch]$ImportarDocx = $false,
     [switch]$SobrescreverDocx = $false,
     [switch]$PadronizarCapitulos = $false,
-    [switch]$Forcar = $false
+    [switch]$Forcar = $false,
+    [switch]$Html = $false
 )
 
 $ErrorActionPreference = "Stop"
@@ -127,7 +129,25 @@ if ($QtdComLegado -gt 0) {
     Write-Host "  Dica: execute '.\compilar.ps1 -PadronizarCapitulos' para atualizar automaticamente os capítulos com formato antigo." -ForegroundColor DarkYellow
 }
 
-# 5. Compilar PDF com Asciidoctor PDF e tema oficial SECOM-ES
+# 5. Compilar no formato escolhido
+if ($Html) {
+    $Ruby = Get-Command "ruby" -ErrorAction SilentlyContinue
+    if ($null -eq $Ruby) {
+        throw "Ruby indisponível. Verifique o PATH da instalação do Ruby."
+    }
+
+    $ArquivoSaidaHtml = "dist/site/index.html"
+    Write-Host "`n[2/2] Compilando HTML ($ArquivoSaidaHtml)..." -ForegroundColor Yellow
+    & $Ruby "scripts/gerar_site.rb"
+    if ($LASTEXITCODE -ne 0) {
+        exit $LASTEXITCODE
+    }
+
+    Write-Host "`n[SUCESSO] HTML gerado em: $ArquivoSaidaHtml" -ForegroundColor Green
+    return
+}
+
+# Compilar PDF com Asciidoctor PDF e tema oficial SECOM-ES
 Write-Host "`n[2/2] Compilando PDF consolidado (dist\Relatorio_Gestao_SETADES_2023_2026.pdf)..." -ForegroundColor Yellow
 
 $AsciidoctorPdf = Get-Command "asciidoctor-pdf" -ErrorAction SilentlyContinue
