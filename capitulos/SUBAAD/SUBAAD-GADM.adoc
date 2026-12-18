@@ -8,6 +8,7 @@
 | *Gerência ou setor* | GADM - Gerência Administrativa
 | *Responsável* | Fabiana Cardinott Reis Mignone (Gerente Administrativa)
 | *Contato* | fabianamignone@setades.es.gov.br  Telefone: (27) 3636-6872
+| *Normativos* | https://compendio-setades.baserow.site/GADM[Clique aqui para acessar os documentos do setor]
 |===
 
 '''
