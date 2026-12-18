@@ -8,7 +8,7 @@
 | *Gerência ou setor* | GSUAS - Gerência do Sistema Único de Assistência Social
 | *Responsável* | Quécia Cristina de Abreu (Gerente)
 | *Contato* | quecia.cristina@setades.es.gov.br / Telefone: (27) 3636-6852
-
+| *Normativos* | https://compendio-setades.baserow.site/GSUAS[Clique aqui para acessar os documentos do setor]
 |===
 
 '''
