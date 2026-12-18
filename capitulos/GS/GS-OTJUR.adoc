@@ -8,6 +8,7 @@
 | *Gerência ou setor* | OTJUR - Grupo de Orientação Técnico-Jurídica
 | *Responsável* | Lívia Maria Lages Vieira (Coordenadora)
 | *Contato* | otjur@setades.es.gov.br
+| *Normativos* | https://compendio-setades.baserow.site/OTJUR[Clique aqui para acessar os documentos do setor]
 |===
 
 '''
