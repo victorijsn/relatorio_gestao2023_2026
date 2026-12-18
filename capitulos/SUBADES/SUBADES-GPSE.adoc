@@ -148,11 +148,12 @@ Assegurar que os investimentos realizados se traduzam em condições efetivas de
 
 <<<
 
-== Gestão e Acompanhamento das Residências Inclusivas e Estudos de Organização Consorciada
+== Acompanhamento das Residências Inclusivas (RIs)
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-A ação compreende o acompanhamento da oferta de acolhimento em Residências Inclusivas para pessoas com deficiência que não dispõem de condições para autossustentabilidade ou de retaguarda familiar e comunitária, bem como a produção de subsídios técnicos para o planejamento e a organização territorial dessa modalidade de serviço. Inclui o acompanhamento das parcerias estabelecidas, a articulação intersetorial e a avaliação de alternativas para ampliar a capacidade de organização da oferta, considerando as particularidades dos municípios e a possibilidade de arranjos consorciados.
+A Gerência de Proteção Social Especial - GPSE acompanha o acolhimento de pessoas com deficiência e necessidade de suporte direto por disporem autonomia pessoal, financeira ou retaguarda familiar e comunitária.
+O Instituto de Gestão Social do Terceiro Setor - IGES executa o serviço nas sete residências da parceria estadual, por meio do Termo de Colaboração nº 001/2023. Enquanto a SETADES acompanha o cumprimento das metas do plano de trabalho, com atenção ao apoio que cada residente recebe nas atividades diárias, à sua garantia de direitos e à convivência familiar e comunitária.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
