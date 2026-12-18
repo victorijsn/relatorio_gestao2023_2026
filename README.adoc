@@ -99,3 +99,18 @@ gem install asciidoctor asciidoctor-pdf
 ----
 .\compilar.ps1
 ----
+
+== 4. Versão HTML e GitHub Pages
+
+Com o Ruby e a gem `asciidoctor` instalados, gere o site a partir do mesmo `index.adoc`:
+
+[source,powershell]
+----
+.\compilar.ps1 -Html
+----
+
+Abra `dist/site/index.html` no navegador. A página inicial lista as unidades por área. Cada área tem uma página com sua apresentação e os links para suas unidades. Cada unidade tem um sumário local e links de volta à área, ao início e ao relatório completo (`relatorio.html`).
+
+No GitHub Pages, os endereços seguem o padrão `<site>/<área>/<unidade>/`, com as siglas em minúsculas. Por exemplo, a Gerência de Proteção Social Especial fica em `<site>/subades/gpse/`. Os capítulos são publicados na ordem em que aparecem em `index.adoc`.
+
+Depois de enviar o workflow para a branch `main`, selecione *GitHub Actions* em *Settings → Pages → Build and deployment → Source* no GitHub. Na aba *Actions*, selecione *Publicar relatório no GitHub Pages* e clique em *Run workflow* com a branch `main` selecionada. O endereço publicado aparece no ambiente `github-pages` ao fim da execução.
