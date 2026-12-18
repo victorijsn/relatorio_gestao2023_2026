@@ -8,7 +8,7 @@
 | *Gerência ou setor* | Gerência de Segurança Alimentar e Nutricional (GSAN)
 | *Responsável* | Isadora Chagas Queiroz (Gerente)
 | *Contato* | isadora.chagas@setades.es.gov.br / Telefone: (27) 3636-6830
-
+| *Normativos* | https://compendio-setades.baserow.site/GSAN[Clique aqui para acessar os documentos do setor]
 |===
 
 '''
