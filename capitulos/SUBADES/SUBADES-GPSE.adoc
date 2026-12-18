@@ -148,22 +148,33 @@ Assegurar que os investimentos realizados se traduzam em condições efetivas de
 
 <<<
 
-== Acompanhamento das Residências Inclusivas (RIs)
+== Acompanhamento das Residências Inclusivas - RIs
 
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-A Gerência de Proteção Social Especial - GPSE acompanha o acolhimento de pessoas com deficiência e necessidade de suporte direto por disporem autonomia pessoal, financeira ou retaguarda familiar e comunitária.
-O Instituto de Gestão Social do Terceiro Setor - IGES executa o serviço nas sete residências da parceria estadual, por meio do Termo de Colaboração nº 001/2023. Enquanto a SETADES acompanha o cumprimento das metas do plano de trabalho, com atenção ao apoio que cada residente recebe nas atividades diárias, à sua garantia de direitos e à convivência familiar e comunitária.
+A ação consiste no acompanhamento, pela Gerência de Proteção Social Especial - GPSE, da oferta do Serviço de Acolhimento Institucional em Residências Inclusivas, destinado a jovens e adultos com deficiência que não dispõem de condições para prover autonomamente sua subsistência ou de retaguarda familiar e comunitária suficiente para garantir sua proteção e cuidado.
+O serviço é executado pelo Instituto de Gestão Social do Terceiro Setor (IGES), por meio de parceria com a SETADES, que mantém sete Residências Inclusivas no Estado. Cabe à Organização da Sociedade Civil (OSC) a execução direta do acolhimento e do atendimento aos residentes, enquanto à Secretaria compete acompanhar o cumprimento das metas e obrigações estabelecidas no plano de trabalho, verificando as condições de oferta do serviço e a garantia dos direitos dos acolhidos.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-Manutenção de sete Residências Inclusivas vinculadas à parceria com o Instituto de Gestão Social - IGES, por meio do Termo de Colaboração nº 001/2023, com investimento anual aproximado de R$9 milhões, conforme registrado no Caderno de Resultados.
+* Manutenção de sete Residências Inclusivas em parceria com o IGES, assegurando a continuidade do acolhimento institucional das pessoas egressas da antiga Unidade de Atendimento ao Deficiente (UNAED).
+* Investimento anual aproximado de R$ 9 milhões no conjunto das sete unidades, conforme registrado no Caderno de Resultados da SETADES 2019–2026 (p. 37).
+* Acompanhamento técnico da parceria pela GPSE, com monitoramento do cumprimento das metas pactuadas e das condições de oferta do serviço.
+* Solicitação, em 2026, de proposta de atualização do plano de trabalho ao IGES, contemplando o reforço da equipe de cuidadores e a estimativa dos custos correspondentes.
+* Articulação com a Secretaria de Estado da Saúde (SESA) e com a rede municipal de atenção psicossocial para identificação e definição dos serviços de referência destinados ao acompanhamento especializado dos residentes e ao atendimento em situações de crise.
+* Em situação acompanhada pela GPSE, articulação com a rede de saúde que possibilitou confirmar o vínculo de um residente com o Centro de Atenção Psicossocial (CAPS) de referência e identificar os recursos de suporte disponíveis em situações de crise.
 
-As sete unidades atendem exclusivamente pessoas remanescentes da antiga Unidade de Atendimento ao Deficiente - UNAED, caracterizando uma oferta específica e de portas fechadas. Essa particularidade é relevante para a análise da cobertura estadual, uma vez que as unidades não representam vagas de acesso regular destinadas ao atendimento de novas demandas da população. A manutenção da parceria assegura a continuidade do acolhimento desse público e da proteção socioassistencial já estabelecida.
+Por se tratar de uma oferta de acolhimento destinada especificamente ao público oriundo da antiga UNAED, as sete unidades não constituem vagas de acesso regular para novas demandas de acolhimento.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-Os principais desafios consistem em aprimorar os mecanismos de acompanhamento e avaliação da parceria, assegurar a continuidade e a qualidade do acolhimento e fortalecer a articulação intersetorial, especialmente com a política de saúde, considerando as necessidades específicas dos residentes. Também se destaca a necessidade de avançar nos estudos sobre alternativas de organização territorial e oferta regionalizada ou consorciada de Residências Inclusivas, de modo a subsidiar o planejamento estadual e a ampliação do acesso a essa modalidade de acolhimento.
+Aprimorar os instrumentos e procedimentos de monitoramento da parceria, assegurando o acompanhamento sistemático das metas pactuadas, das condições de funcionamento das unidades e das providências adotadas diante de eventuais dificuldades identificadas pela GPSE.
+
+Avaliar, em conjunto com a OSC executora, a adequação do plano de trabalho às necessidades atuais do serviço, considerando o dimensionamento da equipe de cuidadores, os custos de manutenção da oferta e as condições necessárias à continuidade e à qualidade do acolhimento.
+
+Fortalecer a articulação com a SESA e com as redes municipais de saúde, buscando consolidar fluxos de referência e contrarreferência, identificar os serviços responsáveis pelo acompanhamento especializado e estabelecer procedimentos de atendimento em situações de crise, respeitadas as atribuições de cada política pública.
+
+Também se destaca a necessidade de assegurar a continuidade da parceria e a previsibilidade dos recursos financeiros, de modo a preservar o funcionamento das sete unidades e a regularidade da oferta do serviço.
 
 <<<
 
