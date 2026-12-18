@@ -1,13 +1,152 @@
+@font-face {
+  font-family: "Open Sans Local";
+  src: url("assets/OpenSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans Local";
+  src: url("assets/OpenSans-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans Local";
+  src: url("assets/OpenSans-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans Local";
+  src: url("assets/OpenSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans Local";
+  src: url("assets/OpenSans-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans Local";
+  src: url("assets/OpenSans-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-display: swap;
+}
+
+:root {
+  --secom-blue: #366c88;
+  --secom-blue-light: #5081a0;
+  --secom-marsala: #9c5c6a;
+  --secom-marsala-dark: #7b4a55;
+  --secom-line: #cfcfcf;
+  --secom-gray: #585857;
+  --secom-font: "Open Sans Local", "Open Sans", sans-serif;
+  --site-inset: max(.9375rem, calc((100% - 60.625rem) / 2));
+}
+
+body,
+h1, h2, h3, h4, h5, h6,
+#toctitle,
+.sidebarblock > .content > .title,
+table.tableblock > caption,
+.paragraph > .title {
+  font-family: var(--secom-font);
+}
+
+body {
+  background: #fff;
+  color: #000;
+}
+
+#header > h1, h1, h2, #toctitle {
+  color: var(--secom-blue);
+  font-weight: 800;
+}
+
+h3, h4, h5, h6,
+table.tableblock > caption,
+.paragraph > .title {
+  color: var(--secom-gray);
+  font-weight: 700;
+}
+
+a, #toc a {
+  color: var(--secom-marsala);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .13em;
+}
+
+a:hover, a:focus, #toc a:hover, #toc a:focus {
+  color: var(--secom-marsala-dark);
+}
+
+hr,
+.sect1 + .sect1,
+#header > h1:first-child + #toc,
+table.tableblock,
+table.tableblock td,
+table.tableblock th {
+  border-color: var(--secom-line);
+}
+
+table.tableblock thead {
+  background: var(--secom-blue);
+}
+
+table.tableblock thead th,
+table.tableblock thead th p {
+  color: #fff;
+}
+
+.introducao, .detalhe {
+  font-weight: 600;
+}
+
+.introducao {
+  color: var(--secom-marsala);
+}
+
+.detalhe {
+  color: var(--secom-blue);
+}
+
+.site-header {
+  border-top: .25rem solid var(--secom-blue);
+  border-bottom: 1px solid var(--secom-line);
+}
+
+.site-brand {
+  padding: .75rem var(--site-inset);
+}
+
+.site-brand img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
 .site-nav {
   display: flex;
   flex-wrap: wrap;
-  gap: .5rem 1.25rem;
-  padding: .75rem max(.9375rem, calc((100% - 60.625rem) / 2));
-  background: #244d62;
+  gap: .5rem 1rem;
+  padding: .65rem var(--site-inset);
+  border-top: 1px solid var(--secom-line);
+  font-size: .875rem;
 }
 
-.site-nav a {
-  color: #fff;
+.site-nav a + a {
+  padding-inline-start: 1rem;
+  border-inline-start: 1px solid var(--secom-line);
 }
 
 .unit-directory {
@@ -19,10 +158,9 @@
 
 .unit-group,
 .group-units {
-  border: 1px solid #dbe4e9;
-  border-radius: .5rem;
+  border: 1px solid var(--secom-line);
+  border-top: 2px solid var(--secom-blue-light);
   padding: 1rem;
-  background: #f5f8fa;
 }
 
 .unit-group h2,
@@ -30,6 +168,10 @@
   margin: 0 0 .75rem;
   font-size: 1.25rem;
   line-height: 1.35;
+}
+
+.unit-group h2 a {
+  color: inherit;
 }
 
 .unit-links {
@@ -40,9 +182,7 @@
   margin-top: .4rem;
 }
 
-.site-nav a:focus-visible,
-.unit-links a:focus-visible,
-.unit-group h2 a:focus-visible {
+a:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
 }
