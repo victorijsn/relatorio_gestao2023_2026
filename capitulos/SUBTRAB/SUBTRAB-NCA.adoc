@@ -8,6 +8,7 @@
 | *Gerência ou setor* | NCA - Núcleo de Coordenação das Agências do Trabalhador
 | *Responsável* | Alcemir Luiz do Nascimento (Gerente)
 | *Contato* | subtrab@setades.es.gov.br / Telefone: (27) 3636-6816
+| *Normativos* | https://compendio-setades.baserow.site/NCA[Clique aqui para acessar os documentos do setor]
 |===
 
 '''
@@ -36,8 +37,9 @@ Nos anos de 2023 e 2024, foi executado um projeto de reestruturação dos postos
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
 - Reduzir a rotatividade dos servidores que compõem as equipes dos postos de atendimento, considerando que as substituições frequentes podem comprometer a continuidade dos serviços e demandar novos processos de orientação e capacitação.
-
 - Manter a infraestrutura física, os equipamentos e os veículos em condições adequadas de funcionamento, por meio de planejamento contínuo de manutenção e renovação.
+- Concluir a adequação da Casa do Trabalhador (SINE) de Linhares aos padrões mínimos exigidos pelo Ministério do Trabalho e Emprego (MTE), visto que o imóvel não atendeu a todas as especificações técnicas. A situação exige amplo levantamento de custos para mobiliário e intervenções complementares, nova previsibilidade financeira e orçamentária e a aprovação de aditivo ao Plano de Ação do SINE (PAS 2025) no CETER — processo que já demandou novo pedido de prorrogação para viabilizar as adequações. 
+
 
 <<<
 
