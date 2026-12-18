@@ -28,10 +28,19 @@ def write_page(route, html, group: nil)
   crumbs = [link(route, 'index.html', 'Início')]
   crumbs << link(route, group.route, group.title) if group
   crumbs << link(route, 'relatorio.html', 'Relatório completo') unless route == 'relatorio.html'
-  nav = %(<nav class="site-nav" aria-label="Navegação do relatório">#{crumbs.join}</nav>)
+  home = relative_path(route, 'index.html')
+  logo = relative_path(route, 'assets/brasao-setades.png')
+  header = <<~HTML
+    <header class="site-header">
+      <div class="site-brand">
+        <a href="#{home}"><img src="#{logo}" width="264" height="100" alt="SETADES — Governo do Estado do Espírito Santo"></a>
+      </div>
+      <nav class="site-nav" aria-label="Navegação do relatório">#{crumbs.join}</nav>
+    </header>
+  HTML
   style = relative_path(route, 'site.css')
   html = html.sub('</head>', %(<link rel="stylesheet" href="#{style}">\n</head>))
-             .sub(/<body\b[^>]*>/) { |body| "#{body}\n#{nav}" }
+             .sub(/<body\b[^>]*>/) { |body| "#{body}\n#{header}" }
   destination = OUTPUT.join(route)
   FileUtils.mkdir_p(destination.dirname)
   destination.write(html, encoding: 'UTF-8')
@@ -64,6 +73,7 @@ attributes = {
   'figure-caption' => 'Figura',
   'table-caption' => 'Tabela',
   'imagesdir' => ROOT.to_s,
+  'webfonts' => nil,
   'data-uri' => ''
 }
 options = { safe: :safe, header_footer: true, attributes: attributes }
@@ -128,5 +138,11 @@ pages.each do |route, html|
 end
 
 FileUtils.cp(ROOT.join('tema/site.css'), OUTPUT)
+assets = OUTPUT.join('assets')
+FileUtils.mkdir_p(assets)
+FileUtils.cp(ROOT.join('tema/Brasão Setades.png'), assets.join('brasao-setades.png'))
+%w[Regular Italic Semibold Bold BoldItalic ExtraBold].each do |weight|
+  FileUtils.cp(ROOT.join("tema/fonts/OpenSans-#{weight}.ttf"), assets)
+end
 logger.messages.each { |entry| warn "#{entry[:severity]}: #{entry[:message]}" }
 exit 1 if logger.max_severity && logger.max_severity >= Logger::ERROR

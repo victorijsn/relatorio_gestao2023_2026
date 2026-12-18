@@ -113,4 +113,6 @@ Abra `dist/site/index.html` no navegador. A página inicial lista as unidades po
 
 No GitHub Pages, os endereços seguem o padrão `<site>/<área>/<unidade>/`, com as siglas em minúsculas. Por exemplo, a Gerência de Proteção Social Especial fica em `<site>/subades/gpse/`. Os capítulos são publicados na ordem em que aparecem em `index.adoc`.
 
+O tema web usa como referência o manual de identidade visual da SECOM-ES em `tema/`. O brasão e as fontes Open Sans são incluídos no site durante a compilação.
+
 Depois de enviar o workflow para a branch `main`, selecione *GitHub Actions* em *Settings → Pages → Build and deployment → Source* no GitHub. Na aba *Actions*, selecione *Publicar relatório no GitHub Pages* e clique em *Run workflow* com a branch `main` selecionada. O endereço publicado aparece no ambiente `github-pages` ao fim da execução.
