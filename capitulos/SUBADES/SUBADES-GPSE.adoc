@@ -153,6 +153,7 @@ Assegurar que os investimentos realizados se traduzam em condições efetivas de
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
 A ação consiste no acompanhamento, pela Gerência de Proteção Social Especial - GPSE, da oferta do Serviço de Acolhimento Institucional em Residências Inclusivas, destinado a jovens e adultos com deficiência que não dispõem de condições para prover autonomamente sua subsistência ou de retaguarda familiar e comunitária suficiente para garantir sua proteção e cuidado.
+
 O serviço é executado pelo Instituto de Gestão Social do Terceiro Setor (IGES), por meio de parceria com a SETADES, que mantém sete Residências Inclusivas no Estado. Cabe à Organização da Sociedade Civil (OSC) a execução direta do acolhimento e do atendimento aos residentes, enquanto à Secretaria compete acompanhar o cumprimento das metas e obrigações estabelecidas no plano de trabalho, verificando as condições de oferta do serviço e a garantia dos direitos dos acolhidos.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
@@ -178,24 +179,72 @@ Também se destaca a necessidade de assegurar a continuidade da parceria e a pre
 
 <<<
 
-== Programa de Erradicação do Trabalho Infantil
-
+== Estudos das Organizações Consorciadas
 === 1. Descrição
 // Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
-A agenda do PETI articula prevenção, identificação, proteção e monitoramento das situações de trabalho infantil. No apoio aos municípios, a GPSE busca qualificar a compreensão das atribuições da assistência social e sua relação com a educação, a saúde, a fiscalização do trabalho e os órgãos de defesa de direitos.
+A iniciativa busca avaliar, em articulação com as gestões municipais, a viabilidade de organizar a oferta do Serviço de Acolhimento em Residência Inclusiva por meio de consórcios públicos intermunicipais. A proposta prioriza municípios de Pequeno Porte I e II que enfrentam dificuldades para manter unidades próprias em razão dos custos de funcionamento ou da baixa demanda local.
+
+Os estudos consideram a distribuição territorial da demanda, a capacidade de atendimento, os custos de manutenção e as distâncias que familiares e pessoas de referência precisariam percorrer para visitar os moradores. Também analisam as condições necessárias para garantir a participação e o acompanhamento da pessoa acolhida e de sua família pelo município de origem.
 
 === 2. Entregas realizadas no mandato (2023 a 2026)
 // Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
-- Ações de Combate ao Trabalho Infantil no Carnaval dos anos de 2022, 2023 e 2024.
-- Ações com os municípios litorâneos para conscientização da população entre os meses de novembro a fevereiro, período de maior movimentação turística.
-- Inserção do PETI na programação estadual de apoio técnico.
-- Na data de corte, a oficina permanece programada. Seu acompanhamento deverá registrar os municípios participantes, as dúvidas apresentadas e os encaminhamentos que possam orientar novas atividades de apoio técnico.
+A Resolução CIB/SUAS-ES nº 269, de 19 de março de 2026, instituiu a Câmara Técnica da Comissão Intergestores Bipartite (CIB), com coordenação compartilhada entre a SETADES e o Colegiado de Gestores Municipais de Assistência Social do Espírito Santo (COGEMASES), para aprofundar os estudos sobre a oferta regionalizada do serviço.
 
-Para a gestão, o valor da agenda está em fortalecer a resposta territorial: a identificação precisa ser acompanhada de providências e de acesso à rede, considerando as condições de vida das famílias. Campanhas e atividades formativas devem integrar um planejamento continuado e ter seus desdobramentos acompanhados.
+Como subsídio ao trabalho, foi elaborado um caderno preliminar com dados sobre a distribuição das residências por município, porte populacional e microrregião. O levantamento realizado em novembro de 2026 identificou 18 residências da rede municipal em dez municípios, sendo nove unidades localizadas em quatro municípios de Pequeno Porte II. Não foram identificadas unidades em municípios de Pequeno Porte I na base analisada. Essas informações permitem direcionar o aprofundamento do diagnóstico territorial e da avaliação da demanda.
+
+No campo normativo, a Gerência de Proteção Social Especial (GPSE) submeteu à análise jurídica oito minutas relacionadas à adesão dos municípios, ao rateio das despesas, ao cofinanciamento estadual e ao acompanhamento do serviço.
+
+Em reunião realizada em 11 de dezembro de 2026, a Câmara Técnica encaminhou à SETADES uma proposta de cofinanciamento para análise de viabilidade orçamentária e financeira. A proposta prevê um teto de até R$ 600 mil anuais por arranjo intermunicipal habilitado a manter uma Residência Inclusiva com capacidade para até dez pessoas, acompanhada da memória de cálculo recomendada no Parecer PGE/PPE nº 00986/2026. A medida ainda depende de análise da Secretaria e de posterior pactuação na CIB.
 
 === 3. Desafios para a continuidade da ação
 // Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
-Enfrentar a naturalização e a subnotificação do trabalho infantil, ampliar a articulação entre serviços e fortalecer os registros. O monitoramento deve permitir verificar o acompanhamento das crianças, adolescentes e famílias e a continuidade da proteção, observadas as atribuições de cada órgão.
+* Concluir o diagnóstico territorial em articulação com os municípios, verificando a demanda por acolhimento, a capacidade e a disponibilidade de vagas existentes, bem como as condições de deslocamento e visitação das famílias.
+
+* Avaliar a viabilidade dos arranjos consorciados, considerando os custos de implantação e manutenção das unidades, a distribuição das despesas e a capacidade de gestão dos municípios envolvidos.
+
+* Dar continuidade à análise jurídica e orçamentário-financeira das minutas e da proposta de cofinanciamento, avançando na definição das responsabilidades de cada ente e dos critérios para adesão, acesso e acompanhamento das pessoas acolhidas pelos municípios de origem.
+
+* Submeter os parâmetros da oferta regionalizada à pactuação nas instâncias de governança do SUAS, especialmente na CIB, para orientar a eventual implementação dos arranjos intermunicipais.
+
+== Programa de Erradicação do Trabalho Infantil - PETI
+
+=== 1. Descrição
+// Orientações: Explique o que é a iniciativa, quem ela atende (público externo, como famílias e municípios, ou áreas internas da administração) e com qual frequência acontece (contínua, anual, por edital, etc.).
+O Programa de Erradicação do Trabalho Infantil - PETI constitui uma estratégia de enfrentamento ao trabalho infantil, desenvolvida por meio de ações de informação, mobilização, identificação, prevenção, proteção social, defesa de direitos e monitoramento das situações de trabalho infantil.
+
+No âmbito estadual, a Gerência de Proteção Social Especial - GPSE atua no assessoramento técnico aos municípios, na promoção de campanhas e mobilizações educativas e na articulação intersetorial com as políticas de educação, saúde, fiscalização do trabalho e demais órgãos do Sistema de Garantia de Direitos da Criança e do Adolescente.
+
+A atuação busca fortalecer a capacidade dos municípios para identificar e interromper situações de trabalho infantil, assegurar o acompanhamento socioassistencial das crianças, dos adolescentes e de suas famílias e ampliar o acesso aos serviços e às demais políticas públicas, considerando as especificidades de cada território.
+
+=== 2. Entregas realizadas no mandato (2023 a 2026)
+// Orientações: Destaque os resultados alcançados, metas cumpridas, volume de atendimentos ou benefícios, municípios contemplados e recursos executados entre 2023 e 2026.
+* Entre 2023 e 2026, foram realizadas campanhas e mobilizações de enfrentamento ao trabalho infantil durante o Carnaval, dando continuidade à iniciativa iniciada em 2022. As ações incluíram atividades educativas em parceria com municípios litorâneos, especialmente no período de novembro a fevereiro, quando o aumento da movimentação turística amplia a exposição de crianças e adolescentes a situações de trabalho infantil.
+
+* Em 2023, foram realizadas ações educativas em parceria com a Polícia Rodoviária Federal - PRF, no Porto de Capuaba, e mobilizações do PETI Itinerante nos terminais de ônibus de Itaparica e Vila Velha, em parceria com a Ceturb-ES.
+
+* Em 2024, foi realizado o I Seminário Estadual sobre Trabalho Infantil, conjuntamente com o V Seminário do PETI Metropolitano, ampliando o espaço de discussão e mobilização sobre o tema.
+
+* Em 2025, ocorreu a quarta edição do bloco “Não pule a minha infância”, no Sambão do Povo, além de ações educativas em oito postos da PRF, com atividades voltadas à prevenção do trabalho infantil e à proteção de crianças e adolescentes contra a violência sexual.
+
+* Em 2026, o PETI participou das ações do Bloco da Proteção durante o Carnaval da Grande Vitória e promoveu atividades educativas em parceria com a PRF nos municípios da Serra e de Viana, alcançando diretamente 830 pessoas.
+
+* No âmbito da campanha Faça Bonito, em maio de 2026, foram realizadas ações em parceria com a PRF nos municípios de Cachoeiro de Itapemirim, Guarapari e Linhares, além de mobilizações nos terminais de ônibus de Campo Grande, em Cariacica, e Carapina, na Serra, com participação das gestões municipais e da rede socioassistencial.
+
+* Em novembro de 2026, o PETI foi incorporado à programação estadual de apoio técnico aos municípios, com a organização de materiais orientadores sobre as Ações Estratégicas do Programa de Erradicação do Trabalho Infantil - AEPETI, contribuindo para a orientação das equipes municipais quanto à execução das ações nos territórios.
+
+=== 3. Desafios para a continuidade da ação
+// Orientações: Aponte as principais dificuldades orçamentárias, operacionais, de pessoal ou de tecnologia que os próximos gestores precisarão enfrentar para manter ou aprimorar a ação.
+* Assegurar a continuidade da equipe estadual responsável pelas ações do PETI. Considerando que os vínculos temporários vigentes se encerram em março de 2027, é necessário planejar sua recomposição em tempo oportuno, de modo a evitar a descontinuidade das atividades, a perda do conhecimento técnico acumulado e o comprometimento do assessoramento aos municípios.
+
+* Ampliar as estratégias permanentes de informação e mobilização social para enfrentar a naturalização do trabalho infantil, especialmente concepções culturais que legitimam o trabalho precoce e dificultam seu reconhecimento como violação de direitos.
+
+* Fortalecer a identificação e o registro das situações de trabalho infantil nos municípios, buscando reduzir a subnotificação, especialmente nas formas de menor visibilidade social, como o trabalho infantil doméstico.
+
+* Consolidar a articulação intersetorial e os fluxos de atendimento entre a assistência social, a educação, a saúde, a fiscalização do trabalho e os órgãos de defesa de direitos, com definição de responsabilidades e encaminhamentos para a proteção das crianças e dos adolescentes.
+
+* Qualificar o monitoramento das ações estratégicas do PETI, aprimorando os instrumentos de registro e acompanhamento para verificar a identificação das situações, os encaminhamentos realizados, a interrupção do trabalho infantil e a continuidade da proteção socioassistencial.
+
+* Ampliar e interiorizar a execução das Ações Estratégicas do PETI, apoiando os municípios das diferentes regiões do Estado, considerando as especificidades territoriais e as diversas manifestações do trabalho infantil.
 
 <<<
 
