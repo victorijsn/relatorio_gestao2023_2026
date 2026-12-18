@@ -8,6 +8,7 @@
 | *Gerência ou setor* | NAGI - Núcleo de Avaliação e Gestão da Informação
 | *Responsável* | Victor Nunes Toscano (Gerente)
 | *Contato* | nagi@setades.es.gov.br / Telefone: 3636-6814
+| *Normativos* | https://compendio-setades.baserow.site/NAGI[Clique aqui para acessar os documentos do setor]
 |===
 
 '''
