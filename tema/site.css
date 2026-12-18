@@ -1,44 +1,15 @@
 @font-face {
-  font-family: "Open Sans Local";
-  src: url("assets/OpenSans-Regular.ttf") format("truetype");
-  font-weight: 400;
+  font-family: "Open Sans";
+  src: url("assets/open-sans-latin-normal.woff2") format("woff2");
+  font-weight: 400 800;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Open Sans Local";
-  src: url("assets/OpenSans-Italic.ttf") format("truetype");
-  font-weight: 400;
+  font-family: "Open Sans";
+  src: url("assets/open-sans-latin-italic.woff2") format("woff2");
+  font-weight: 400 800;
   font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Open Sans Local";
-  src: url("assets/OpenSans-Semibold.ttf") format("truetype");
-  font-weight: 600;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Open Sans Local";
-  src: url("assets/OpenSans-Bold.ttf") format("truetype");
-  font-weight: 700;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Open Sans Local";
-  src: url("assets/OpenSans-BoldItalic.ttf") format("truetype");
-  font-weight: 700;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Open Sans Local";
-  src: url("assets/OpenSans-ExtraBold.ttf") format("truetype");
-  font-weight: 800;
   font-display: swap;
 }
 
@@ -49,7 +20,7 @@
   --secom-marsala-dark: #7b4a55;
   --secom-line: #cfcfcf;
   --secom-gray: #585857;
-  --secom-font: "Open Sans Local", "Open Sans", sans-serif;
+  --secom-font: "Open Sans", sans-serif;
   --site-inset: max(.9375rem, calc((100% - 60.625rem) / 2));
 }
 
@@ -67,7 +38,9 @@ body {
   color: #000;
 }
 
-#header > h1, h1, h2, #toctitle {
+body #header > h1:first-child,
+#content > h1:first-child:not([class]),
+h1, h2, #toctitle {
   color: var(--secom-blue);
   font-weight: 800;
 }
@@ -147,6 +120,18 @@ table.tableblock thead th p {
 .site-nav a + a {
   padding-inline-start: 1rem;
   border-inline-start: 1px solid var(--secom-line);
+}
+
+@media (max-width: 40rem) {
+  .site-nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .site-nav a + a {
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
 }
 
 .unit-directory {

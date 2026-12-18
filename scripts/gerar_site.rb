@@ -141,8 +141,8 @@ FileUtils.cp(ROOT.join('tema/site.css'), OUTPUT)
 assets = OUTPUT.join('assets')
 FileUtils.mkdir_p(assets)
 FileUtils.cp(ROOT.join('tema/Brasão Setades.png'), assets.join('brasao-setades.png'))
-%w[Regular Italic Semibold Bold BoldItalic ExtraBold].each do |weight|
-  FileUtils.cp(ROOT.join("tema/fonts/OpenSans-#{weight}.ttf"), assets)
+%w[open-sans-latin-normal.woff2 open-sans-latin-italic.woff2 OFL.txt].each do |file|
+  FileUtils.cp(ROOT.join('tema/fonts/web', file), assets)
 end
 logger.messages.each { |entry| warn "#{entry[:severity]}: #{entry[:message]}" }
 exit 1 if logger.max_severity && logger.max_severity >= Logger::ERROR
