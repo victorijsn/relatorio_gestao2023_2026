@@ -8,6 +8,7 @@
 | *Gerência ou setor* | GEQP - Gerência de Emprego e Qualificação Profissional
 | *Responsável* | José Carlos Gomes Ferreira (Gerente)
 | *Contato* | subtrab@setades.es.gov.br / Telefone: (27) 3636-6816
+| *Normativos* | https://compendio-setades.baserow.site/GEQP[Clique aqui para acessar os documentos do setor]
 |===
 
 '''
