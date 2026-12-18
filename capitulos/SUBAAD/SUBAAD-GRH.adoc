@@ -8,6 +8,7 @@
 | *Gerência ou setor* | GRH - Grupo de Recursos Humanos
 | *Responsável* | Aurélio Simões Monteiro Júnior
 | *Contato* | grh@setades.es.gov.br / colt@setades.es.gov.br / Telefone: (27) 3636-6847
+| *Normativos* | https://compendio-setades.baserow.site/GRH[Clique aqui para acessar os documentos do setor]
 |===
 
 '''
