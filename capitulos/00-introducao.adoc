@@ -1,7 +1,7 @@
 [preface]
 == Apresentação Institucional
 
-[.introducao]#RELATÓRIO DE GESTÃO QUADRIENAL • 2023 A 2026#
+[.introducao]
 
 O presente Relatório de Gestão da Secretaria de Estado de Trabalho, Assistência e Desenvolvimento Social - SETADES reúne e sistematiza as principais ações, projetos e processos prioritários desenvolvidos no âmbito da Secretaria durante o ciclo governamental de 2023 a 2026.
 
@@ -13,7 +13,7 @@ Organizado pelo Gabinete da Secretária, pelas Subsecretarias e respectivas Ger�
 
 3. **Desafios para a continuidade da ação:** identificação de aspectos que demandam atenção ou aperfeiçoamento no próximo ciclo de gestão, considerando dimensões orçamentárias, operacionais, tecnológicas, institucionais e de gestão.
 
-Além de documentar as realizações do período, o relatório busca contribuir para a transparência da gestão pública, a preservação da memória institucional e a continuidade e o aprimoramento das políticas públicas estaduais.
+Além de documentar as realizações do período, o relatório busca contribuir para a transparência da gestão pública com apresentação das https://compendio-setades.baserow.site[normativas], a preservação da memória institucional e a continuidade e o aprimoramento das políticas públicas estaduais.
 
 .Síntese da Estrutura Mapeada no Relatório
 [cols="2,3,1,1", options="header"]
