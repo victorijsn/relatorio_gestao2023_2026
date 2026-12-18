@@ -8,6 +8,7 @@
 | *Gerência ou setor* | GPO - Grupo de Planejamento e Orçamento
 | *Responsável* | Maurício de Oliveira Silva Filho (Chefe de Grupo)
 | *Contato* | gpo@setades.es.gov.br / Telefone: (27) 3636-6834
+| *Normativos* | https://compendio-setades.baserow.site/GPO[Clique aqui para acessar os documentos do setor]
 |===
 
 '''
