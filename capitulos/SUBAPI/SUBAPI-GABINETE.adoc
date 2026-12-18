@@ -8,6 +8,7 @@
 | *Gerência ou setor* | Gabinete SUBAPI
 | *Responsável* | Elaine de Oliveira Leppaus (Chefe de Gabinete)
 | *Contato* | elaine.leppaus@setades.gov.br / Telefone: 3636-6873
+| *Normativos* | https://compendio-setades.baserow.site/Gabinete-SUBAPI[Clique aqui para acessar os documentos do setor]
 |===
 
 '''
