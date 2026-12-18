@@ -9,6 +9,7 @@
 | *Gerência ou setor* | Engenharia
 | *Responsável* | Elisangela Fantin Carneiro - Especialista em Políticas Públicas e Gestão Governamental
 | *Contato* | engenharia@setades.es.gov.br / Telefone: (27) 3636-6879
+| *Normativos* | https://compendio-setades.baserow.site/Engenharia[Link para a plataforma]
 |===
 
 '''
