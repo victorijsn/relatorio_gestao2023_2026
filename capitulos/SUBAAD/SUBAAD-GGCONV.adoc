@@ -8,6 +8,7 @@
 | *Gerência ou setor* | GGCONV – Gerência de Gestão de Convênios
 | *Responsável* | Thiago Mendes dos Santos (Gerente)
 | *Contato* | thiago.mendes@setades.es.gov.br / Telefone: (27) 3636-6804
+| *Normativos* | https://compendio-setades.baserow.site/GGCONV[Clique aqui para acessar os documentos do setor]
 |===
 
 '''
