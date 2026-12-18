@@ -44,6 +44,7 @@ Dessa forma, é de fundamental importância garantir a continuidade da equipe t�
 
 <<<
 
+= Edital para estruturação dos serviços destinados ao atendimento de Pessoas com Deficiência (PCD) e as Instituições de Longa Permanência para Idosos (ILPI´s)
 
 .Identificação da Unidade
 [cols="1,3", options="header"]
