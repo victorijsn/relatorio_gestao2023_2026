@@ -8,6 +8,7 @@
 | *Gerência ou setor* | GPSE – Gerência de Proteção Social Especial
 | *Responsável* | Douglas Mothé Rossetto
 | *Contato* | gpse@setades.es.gov.br / Telefone: (27) 3636-6845
+| *Normativos* | https://compendio-setades.baserow.site/GPSE[Clique aqui para acessar os documentos do setor]
 |===
 
 '''
